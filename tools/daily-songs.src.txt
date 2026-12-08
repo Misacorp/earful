@@ -1,0 +1,607 @@
+# Earful source list, grouped for curating. One artist per song.
+# tools/build-daily-songs.mjs --shuffle turns this into tools/daily-songs.txt (play order).
+
+# 1950s-60s
+Bill Haley & His Comets - Rock Around the Clock
+Elvis Presley - Jailhouse Rock
+Chuck Berry - Johnny B. Goode
+Little Richard - Tutti Frutti
+Jerry Lee Lewis - Great Balls of Fire
+Buddy Holly - Peggy Sue
+Fats Domino - Blueberry Hill
+The Everly Brothers - Wake Up Little Susie
+Ritchie Valens - La Bamba
+The Champs - Tequila
+Bobby Darin - Beyond the Sea
+Dean Martin - That's Amore
+Frank Sinatra - Fly Me to the Moon
+Harry Belafonte - Day-O (The Banana Boat Song)
+Ray Charles - Hit the Road Jack
+Ben E. King - Stand by Me
+Roy Orbison - Oh, Pretty Woman
+Chubby Checker - The Twist
+Little Eva - The Loco-Motion
+Dion - The Wanderer
+Booker T. & the M.G.'s - Green Onions
+Dick Dale - Misirlou
+The Kingsmen - Louie Louie
+The Isley Brothers - Shout
+The Ronettes - Be My Baby
+The Beatles - Here Comes the Sun
+The Rolling Stones - (I Can't Get No) Satisfaction
+The Beach Boys - Good Vibrations
+The Kinks - You Really Got Me
+The Who - My Generation
+The Animals - The House of the Rising Sun
+The Troggs - Wild Thing
+The Supremes - You Can't Hurry Love
+The Temptations - My Girl
+Martha and the Vandellas - Dancing in the Street
+Marvin Gaye - I Heard It Through the Grapevine
+Aretha Franklin - Respect
+Otis Redding - (Sittin' On) The Dock of the Bay
+Sam & Dave - Soul Man
+Wilson Pickett - In the Midnight Hour
+Percy Sledge - When a Man Loves a Woman
+Jackie Wilson - (Your Love Keeps Lifting Me) Higher and Higher
+James Brown - I Got You (I Feel Good)
+Etta James - At Last
+Nina Simone - Feeling Good
+Louis Armstrong - What a Wonderful World
+Nancy Sinatra - These Boots Are Made for Walkin'
+Dusty Springfield - Son of a Preacher Man
+The Righteous Brothers - You've Lost That Lovin' Feelin'
+The Four Seasons - December, 1963 (Oh, What a Night)
+Frankie Valli - Can't Take My Eyes Off You
+The Doors - Light My Fire
+The Jimi Hendrix Experience - Purple Haze
+Cream - Sunshine of Your Love
+Steppenwolf - Born to Be Wild
+Simon & Garfunkel - Mrs. Robinson
+The Mamas & the Papas - California Dreamin'
+Creedence Clearwater Revival - Fortunate Son
+The Monkees - Daydream Believer
+The Turtles - Happy Together
+The Zombies - Time of the Season
+Johnny Cash - Ring of Fire
+Patsy Cline - Crazy
+Bob Dylan - Like a Rolling Stone
+Sly & The Family Stone - Everyday People
+Kyu Sakamoto - Sukiyaki
+Stan Getz - The Girl from Ipanema
+Sérgio Mendes - Mas Que Nada
+Miriam Makeba - Pata Pata
+Dave Brubeck Quartet - Take Five
+Glenn Miller - In the Mood
+Nat King Cole - L-O-V-E
+Edith Piaf - Non, je ne regrette rien
+
+# 1970s
+Led Zeppelin - Immigrant Song
+Deep Purple - Smoke on the Water
+Black Sabbath - Paranoid
+Free - All Right Now
+Janis Joplin - Me and Bobby McGee
+Queen - Don't Stop Me Now
+ABBA - Dancing Queen
+Bee Gees - Stayin' Alive
+Gloria Gaynor - I Will Survive
+Donna Summer - Hot Stuff
+Earth, Wind & Fire - September
+Chic - Le Freak
+Sister Sledge - We Are Family
+Village People - Y.M.C.A.
+Boney M. - Rasputin
+Baccara - Yes Sir, I Can Boogie
+KC and the Sunshine Band - That's the Way (I Like It)
+The O'Jays - Love Train
+The Jackson 5 - ABC
+Stevie Wonder - Superstition
+Al Green - Let's Stay Together
+Bill Withers - Ain't No Sunshine
+Barry White - You're the First, the Last, My Everything
+Hot Chocolate - You Sexy Thing
+Isaac Hayes - Theme from Shaft
+Curtis Mayfield - Move On Up
+Edwin Starr - War
+War - Low Rider
+Chaka Khan - I'm Every Woman
+Lipps Inc. - Funkytown
+Fleetwood Mac - Dreams
+Eagles - Hotel California
+Elton John - Rocket Man
+David Bowie - Heroes
+Pink Floyd - Another Brick in the Wall, Pt. 2
+Lynyrd Skynyrd - Sweet Home Alabama
+Electric Light Orchestra - Mr. Blue Sky
+Supertramp - The Logical Song
+Billy Joel - Piano Man
+Bruce Springsteen - Born to Run
+AC/DC - Highway to Hell
+Kiss - I Was Made for Lovin' You
+Blondie - Heart of Glass
+The Clash - London Calling
+Ramones - Blitzkrieg Bop
+Sex Pistols - Anarchy in the U.K.
+Aerosmith - Sweet Emotion
+Boston - More Than a Feeling
+Thin Lizzy - The Boys Are Back in Town
+Blue Öyster Cult - (Don't Fear) The Reaper
+Kansas - Carry On Wayward Son
+Heart - Barracuda
+The Knack - My Sharona
+Cheap Trick - I Want You to Want Me
+Steve Miller Band - The Joker
+The Doobie Brothers - Listen to the Music
+America - A Horse with No Name
+Golden Earring - Radar Love
+Bachman-Turner Overdrive - You Ain't Seen Nothing Yet
+Status Quo - Rockin' All Over the World
+Mungo Jerry - In the Summertime
+T. Rex - Get It On
+Sweet - The Ballroom Blitz
+Lou Reed - Walk on the Wild Side
+Carole King - It's Too Late
+Cat Stevens - Wild World
+John Denver - Take Me Home, Country Roads
+Dolly Parton - Jolene
+Kenny Rogers - The Gambler
+Willie Nelson - On the Road Again
+Bob Marley & The Wailers - Is This Love
+Johnny Nash - I Can See Clearly Now
+Desmond Dekker - Israelites
+Jimmy Cliff - You Can Get It If You Really Want
+Kraftwerk - The Model
+Rod Stewart - Da Ya Think I'm Sexy?
+Bob Seger - Old Time Rock & Roll
+Commodores - Brick House
+Rick James - Super Freak
+
+# 1980s
+Michael Jackson - Billie Jean
+Madonna - Like a Prayer
+Prince - Kiss
+Whitney Houston - I Wanna Dance with Somebody (Who Loves Me)
+Cyndi Lauper - Girls Just Want to Have Fun
+a-ha - Take On Me
+Europe - The Final Countdown
+Roxette - The Look
+Bon Jovi - Livin' on a Prayer
+Guns N' Roses - Sweet Child O' Mine
+Def Leppard - Pour Some Sugar on Me
+Van Halen - Jump
+Survivor - Eye of the Tiger
+Bonnie Tyler - Total Eclipse of the Heart
+Tears for Fears - Everybody Wants to Rule the World
+Duran Duran - Hungry Like the Wolf
+Wham! - Wake Me Up Before You Go-Go
+George Michael - Faith
+Culture Club - Karma Chameleon
+Eurythmics - Sweet Dreams (Are Made of This)
+Depeche Mode - Just Can't Get Enough
+New Order - Blue Monday
+The Cure - Just Like Heaven
+The Smiths - This Charming Man
+Simple Minds - Don't You (Forget About Me)
+Dexys Midnight Runners - Come On Eileen
+Kenny Loggins - Footloose
+Irene Cara - Flashdance... What a Feeling
+Lionel Richie - All Night Long (All Night)
+Rick Astley - Never Gonna Give You Up
+Billy Idol - Rebel Yell
+Joan Jett & the Blackhearts - I Love Rock 'N Roll
+Pat Benatar - Hit Me with Your Best Shot
+Huey Lewis & The News - The Power of Love
+Phil Collins - Sussudio
+Genesis - Invisible Touch
+Dire Straits - Sultans of Swing
+INXS - Need You Tonight
+Talking Heads - Psycho Killer
+The B-52's - Love Shack
+Soft Cell - Tainted Love
+Spandau Ballet - True
+Frankie Goes to Hollywood - Relax
+Pet Shop Boys - West End Girls
+Erasure - A Little Respect
+Bananarama - Venus
+Belinda Carlisle - Heaven Is a Place on Earth
+Starship - We Built This City
+Kim Wilde - Kids in America
+Nena - 99 Luftballons
+Falco - Rock Me Amadeus
+Modern Talking - You're My Heart, You're My Soul
+Run-DMC - It's Tricky
+Beastie Boys - (You Gotta) Fight for Your Right (To Party!)
+Grandmaster Flash & The Furious Five - The Message
+Salt-N-Pepa - Push It
+Public Enemy - Fight the Power
+Bobby McFerrin - Don't Worry Be Happy
+Tracy Chapman - Fast Car
+Janet Jackson - Rhythm Nation
+Paula Abdul - Straight Up
+Tina Turner - The Best
+Bryan Adams - Summer of '69
+John Mellencamp - Hurts So Good
+Daryl Hall & John Oates - You Make My Dreams
+Kate Bush - Running Up That Hill (A Deal with God)
+The Bangles - Walk Like an Egyptian
+Men at Work - Down Under
+Toni Basil - Mickey
+Dead or Alive - You Spin Me Round (Like a Record)
+Yazoo - Don't Go
+Alphaville - Big in Japan
+Mötley Crüe - Kickstart My Heart
+Iron Maiden - The Trooper
+Ozzy Osbourne - Crazy Train
+Scorpions - Rock You Like a Hurricane
+Twisted Sister - We're Not Gonna Take It
+Michael Sembello - Maniac
+Ray Parker Jr. - Ghostbusters
+Billy Ocean - When the Going Gets Tough, the Tough Get Going
+Bronski Beat - Smalltown Boy
+Sade - Smooth Operator
+Robert Palmer - Addicted to Love
+Peter Gabriel - Sledgehammer
+Journey - Don't Stop Believin'
+Toto - Africa
+The Police - Every Breath You Take
+Foreigner - Hot Blooded
+Rush - Tom Sawyer
+Yes - Owner of a Lonely Heart
+The Cars - Just What I Needed
+Rick Springfield - Jessie's Girl
+Tom Petty - Runnin' Down a Dream
+ZZ Top - Sharp Dressed Man
+Diana Ross - I'm Coming Out
+The Pointer Sisters - I'm So Excited
+Laura Branigan - Gloria
+Kim Carnes - Bette Davis Eyes
+Rockwell - Somebody's Watching Me
+Eddy Grant - Electric Avenue
+Kool & The Gang - Celebration
+Madness - Our House
+Musical Youth - Pass the Dutchie
+Opus - Live Is Life
+Desireless - Voyage, voyage
+Kaoma - Lambada
+Neneh Cherry - Buffalo Stance
+Bobby Brown - My Prerogative
+Gloria Estefan - Conga
+Crowded House - Don't Dream It's Over
+Midnight Oil - Beds Are Burning
+Mory Kanté - Yé ké yé ké
+The Proclaimers - I'm Gonna Be (500 Miles)
+
+# 1990s
+Nirvana - Smells Like Teen Spirit
+Pearl Jam - Alive
+Soundgarden - Black Hole Sun
+Red Hot Chili Peppers - Give It Away
+Oasis - Wonderwall
+Blur - Song 2
+Pulp - Common People
+The Verve - Bitter Sweet Symphony
+Radiohead - Creep
+R.E.M. - Losing My Religion
+The Cranberries - Zombie
+No Doubt - Don't Speak
+Alanis Morissette - You Oughta Know
+Green Day - Basket Case
+The Offspring - Self Esteem
+Blink-182 - All the Small Things
+Weezer - Buddy Holly
+Smash Mouth - All Star
+Third Eye Blind - Semi-Charmed Life
+Goo Goo Dolls - Iris
+Hootie & the Blowfish - Only Wanna Be with You
+Sheryl Crow - All I Wanna Do
+Spice Girls - Wannabe
+Backstreet Boys - I Want It That Way
+*NSYNC - Bye Bye Bye
+Britney Spears - ...Baby One More Time
+Christina Aguilera - Genie in a Bottle
+TLC - No Scrubs
+Destiny's Child - Say My Name
+Mariah Carey - Fantasy
+Celine Dion - My Heart Will Go On
+Ace of Base - All That She Wants
+Aqua - Barbie Girl
+Haddaway - What Is Love
+Dr. Alban - It's My Life
+2 Unlimited - No Limit
+Snap! - Rhythm Is a Dancer
+Corona - The Rhythm of the Night
+Eiffel 65 - Blue (Da Ba Dee)
+Vengaboys - We Like to Party! (The Vengabus)
+Los Del Rio - Macarena
+Ricky Martin - Livin' la Vida Loca
+Lou Bega - Mambo No. 5 (A Little Bit of...)
+UB40 - Red Red Wine
+Ini Kamoze - Here Comes the Hotstepper
+Inner Circle - Bad Boys
+Dr. Dre - Still D.R.E.
+2Pac - California Love
+The Notorious B.I.G. - Hypnotize
+Coolio - Gangsta's Paradise
+Will Smith - Gettin' Jiggy Wit It
+House of Pain - Jump Around
+Vanilla Ice - Ice Ice Baby
+MC Hammer - U Can't Touch This
+Sir Mix-A-Lot - Baby Got Back
+Wu-Tang Clan - C.R.E.A.M.
+Fugees - Killing Me Softly with His Song
+Lauryn Hill - Doo Wop (That Thing)
+A Tribe Called Quest - Can I Kick It?
+Cypress Hill - Insane in the Brain
+Kris Kross - Jump
+Warren G - Regulate
+Montell Jordan - This Is How We Do It
+Mark Morrison - Return of the Mack
+Ginuwine - Pony
+En Vogue - My Lovin' (You're Never Gonna Get It)
+The Prodigy - Firestarter
+The Chemical Brothers - Hey Boy Hey Girl
+Fatboy Slim - Praise You
+Moby - Porcelain
+Massive Attack - Teardrop
+Darude - Sandstorm
+Robert Miles - Children
+ATB - 9 PM (Till I Come)
+Faithless - Insomnia
+Underworld - Born Slippy (Nuxx)
+Gala - Freed from Desire
+Alice Deejay - Better Off Alone
+Scooter - How Much Is the Fish?
+Mr. Oizo - Flat Beat
+Shania Twain - Man! I Feel Like a Woman!
+Billy Ray Cyrus - Achy Breaky Heart
+Lenny Kravitz - Are You Gonna Go My Way
+Jamiroquai - Virtual Insanity
+Seal - Kiss from a Rose
+Des'ree - You Gotta Be
+Natalie Imbruglia - Torn
+Savage Garden - I Want You
+Chumbawamba - Tubthumping
+New Radicals - You Get What You Give
+Spin Doctors - Two Princes
+4 Non Blondes - What's Up?
+Counting Crows - Mr. Jones
+Foo Fighters - Everlong
+Rage Against the Machine - Killing in the Name
+Rammstein - Du hast
+HIM - Join Me in Death
+The Cardigans - Lovefool
+Björk - Army of Me
+Cher - Believe
+Madonna - Vogue
+Metallica - Enter Sandman
+Santana - Smooth
+Khaled - Aïcha
+Youssou N'Dour - 7 Seconds
+Selena - Bidi Bidi Bom Bom
+Daler Mehndi - Tunak Tunak Tun
+Gipsy Kings - Bamboleo
+Buena Vista Social Club - Chan Chan
+Kylie Minogue - Can't Get You Out of My Head
+
+# 2000s
+Bomfunk MC's - Freestyler
+The Rasmus - In the Shadows
+Nightwish - Nemo
+Lordi - Hard Rock Hallelujah
+Linkin Park - In the End
+System of a Down - Chop Suey!
+Beyoncé - Crazy in Love
+Rihanna - Umbrella
+Usher - Yeah!
+Justin Timberlake - SexyBack
+Nelly Furtado - Promiscuous
+Gwen Stefani - Hollaback Girl
+Black Eyed Peas - I Gotta Feeling
+Lady Gaga - Bad Romance
+Katy Perry - I Kissed a Girl
+Kelly Clarkson - Since U Been Gone
+P!nk - Get the Party Started
+Avril Lavigne - Sk8er Boi
+Amy Winehouse - Rehab
+Duffy - Mercy
+Coldplay - Clocks
+Muse - Supermassive Black Hole
+The Killers - Mr. Brightside
+The Strokes - Last Nite
+The White Stripes - Seven Nation Army
+Franz Ferdinand - Take Me Out
+Arctic Monkeys - I Bet You Look Good on the Dancefloor
+Kings of Leon - Sex on Fire
+Keane - Somewhere Only We Know
+Gnarls Barkley - Crazy
+MGMT - Kids
+Gorillaz - Feel Good Inc.
+Yeah Yeah Yeahs - Heads Will Roll
+Kanye West - Gold Digger
+50 Cent - In da Club
+Nelly - Hot in Herre
+Sean Paul - Temperature
+Shakira - Hips Don't Lie
+Jennifer Lopez - Waiting for Tonight
+Alicia Keys - No One
+Mika - Grace Kelly
+James Blunt - You're Beautiful
+Jason Mraz - I'm Yours
+Train - Hey, Soul Sister
+Leona Lewis - Bleeding Love
+Sugababes - Push the Button
+Basshunter - Now You're Gone
+Eric Prydz - Call on Me
+Benny Benassi - Satisfaction
+Modjo - Lady (Hear Me Tonight)
+Stardust - Music Sounds Better with You
+Daft Punk - One More Time
+Justice - D.A.N.C.E.
+Phoenix - 1901
+Bob Sinclar - Love Generation
+Martin Solveig - Hello
+Flo Rida - Low
+Akon - Lonely
+Timbaland - The Way I Are
+Missy Elliott - Get Ur Freak On
+OutKast - Hey Ya!
+Jay-Z - 99 Problems
+Eminem - Without Me
+Snoop Dogg - Drop It Like It's Hot
+Lil Wayne - Lollipop
+DMX - X Gon' Give It to Ya
+Shaggy - It Wasn't Me
+Craig David - 7 Days
+Mary J. Blige - Family Affair
+Aaliyah - Try Again
+Sisqó - Thong Song
+Amerie - 1 Thing
+Las Ketchup - Aserejé
+Daddy Yankee - Gasolina
+Juanes - La Camisa Negra
+Manu Chao - Me Gustas Tú
+Panjabi MC - Mundian To Bach Ke
+A.R. Rahman - Jai Ho! (You Are My Destiny)
+Damian Marley - Welcome to Jamrock
+Queens of the Stone Age - No One Knows
+Jet - Are You Gonna Be My Girl
+The Darkness - I Believe in a Thing Called Love
+Evanescence - Bring Me to Life
+Paramore - Misery Business
+Fall Out Boy - Sugar, We're Goin Down
+My Chemical Romance - Helena
+Panic! At The Disco - I Write Sins Not Tragedies
+Sum 41 - Fat Lip
+Nickelback - How You Remind Me
+3 Doors Down - Kryptonite
+Kaiser Chiefs - I Predict a Riot
+The Kooks - Naive
+The Ting Tings - That's Not My Name
+Michael Bublé - Haven't Met You Yet
+Owl City - Fireflies
+Kesha - TiK ToK
+Carrie Underwood - Before He Cheats
+Lady A - Need You Now
+Dropkick Murphys - I'm Shipping Up to Boston
+Toploader - Dancing in the Moonlight
+
+# 2010s
+Adele - Rolling in the Deep
+Bruno Mars - Locked Out of Heaven
+Mark Ronson - Uptown Funk
+Pharrell Williams - Happy
+Maroon 5 - Moves Like Jagger
+OneRepublic - Counting Stars
+LMFAO - Party Rock Anthem
+Pitbull - Give Me Everything
+Carly Rae Jepsen - Call Me Maybe
+Gotye - Somebody That I Used to Know
+PSY - Gangnam Style
+fun. - We Are Young
+Imagine Dragons - Radioactive
+Florence + The Machine - Dog Days Are Over
+Lorde - Royals
+Taylor Swift - Shake It Off
+Ed Sheeran - Shape of You
+Sia - Chandelier
+Meghan Trainor - All About That Bass
+Ariana Grande - 7 rings
+Justin Bieber - Sorry
+Billie Eilish - bad guy
+Lizzo - Truth Hurts
+Lil Nas X - Old Town Road
+Post Malone - Circles
+Drake - Hotline Bling
+Kendrick Lamar - HUMBLE.
+Cardi B - I Like It
+Travis Scott - SICKO MODE
+Macklemore & Ryan Lewis - Thrift Shop
+Iggy Azalea - Fancy
+Nicki Minaj - Super Bass
+Childish Gambino - Redbone
+Luis Fonsi - Despacito
+J Balvin - Mi Gente
+Rosalía - Malamente
+Camila Cabello - Havana
+Enrique Iglesias - Bailando
+Don Omar - Danza Kuduro
+Marc Anthony - Vivir Mi Vida
+BTS - Dynamite
+BLACKPINK - DDU-DU DDU-DU
+Stromae - Alors on danse
+Robyn - Dancing On My Own
+Swedish House Mafia - Don't You Worry Child
+Avicii - Levels
+Lykke Li - I Follow Rivers
+Alan Walker - Faded
+Of Monsters and Men - Little Talks
+Lukas Graham - 7 Years
+Tove Lo - Habits (Stay High)
+Zara Larsson - Lush Life
+Icona Pop - I Love It
+Loreen - Euphoria
+Kygo - Firestone
+The Hives - Hate to Say I Told You So
+David Guetta - Titanium
+Calvin Harris - Feel So Close
+Major Lazer - Lean On
+DJ Snake - Turn Down for What
+Disclosure - Latch
+Clean Bandit - Rather Be
+The Chainsmokers - Closer
+Martin Garrix - Animals
+Lost Frequencies - Are You with Me
+Robin Schulz - Prayer in C
+Milky Chance - Stolen Dance
+Ellie Goulding - Lights
+Charli XCX - Boom Clap
+The Black Keys - Lonely Boy
+Foster the People - Pumped Up Kicks
+The Lumineers - Ho Hey
+Mumford & Sons - Little Lion Man
+Vampire Weekend - A-Punk
+Bastille - Pompeii
+Twenty One Pilots - Stressed Out
+Portugal. The Man - Feel It Still
+Tame Impala - The Less I Know the Better
+Hozier - Take Me to Church
+Vance Joy - Riptide
+Passenger - Let Her Go
+George Ezra - Budapest
+Rag'n'Bone Man - Human
+Sam Smith - Stay With Me
+Lewis Capaldi - Someone You Loved
+Tones And I - Dance Monkey
+Florida Georgia Line - Cruise
+Dua Lipa - Don't Start Now
+
+# 2020s
+The Weeknd - Blinding Lights
+Harry Styles - As It Was
+Olivia Rodrigo - good 4 u
+Doja Cat - Say So
+Glass Animals - Heat Waves
+Måneskin - Beggin'
+Miley Cyrus - Flowers
+SZA - Kill Bill
+Karol G - Tusa
+Bad Bunny - Me Porto Bonito
+Maluma - Hawái
+Burna Boy - Last Last
+CKay - love nwantiti (ah ah ah)
+Rema - Calm Down
+NewJeans - Super Shy
+YOASOBI - Idol
+ROSÉ - APT.
+Sabrina Carpenter - Espresso
+Chappell Roan - Good Luck, Babe!
+Benson Boone - Beautiful Things
+Teddy Swims - Lose Control
+Shaboozey - A Bar Song (Tipsy)
+Kenya Grace - Strangers
+Tate McRae - greedy
+Jack Harlow - First Class
+Noah Kahan - Stick Season
+Morgan Wallen - Last Night
+Käärijä - Cha Cha Cha

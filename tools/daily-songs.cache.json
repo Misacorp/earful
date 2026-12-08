@@ -1,0 +1,7010 @@
+{
+ "Nickelback - How You Remind Me": {
+  "id": 71828723,
+  "artist": "Nickelback",
+  "title": "How You Remind Me",
+  "dzArtist": "Nickelback",
+  "dzTitle": "How You Remind Me",
+  "album": "The Best of Nickelback, Vol. 1",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -9.3
+  }
+ },
+ "Cardi B - I Like It": {
+  "id": 482986842,
+  "artist": "Cardi B",
+  "title": "I Like It",
+  "dzArtist": "Cardi B",
+  "dzTitle": "I Like It",
+  "album": "Invasion of Privacy",
+  "vol": {
+   "first1s": -12.2,
+   "first3s": -12.2
+  }
+ },
+ "Madonna - Vogue": {
+  "id": 723903,
+  "artist": "Madonna",
+  "title": "Vogue",
+  "dzArtist": "Madonna",
+  "dzTitle": "Vogue",
+  "album": "The Immaculate Collection",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -14.2
+  }
+ },
+ "Toploader - Dancing in the Moonlight": {
+  "id": 10434104,
+  "artist": "Toploader",
+  "title": "Dancing in the Moonlight",
+  "dzArtist": "Toploader",
+  "dzTitle": "Dancing in the Moonlight",
+  "album": "Dancing In The Moonlight: The Best Of Toploader",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -11.2
+  }
+ },
+ "Dean Martin - That's Amore": {
+  "id": 3435056,
+  "artist": "Dean Martin",
+  "title": "That's Amore",
+  "dzArtist": "Dean Martin",
+  "dzTitle": "That's Amore (Remastered 1996)",
+  "album": "That's Amore: The Best Of Dean Martin",
+  "vol": {
+   "first1s": -22.6,
+   "first3s": -18.7
+  }
+ },
+ "Darude - Sandstorm": {
+  "id": 11390027,
+  "artist": "Darude",
+  "title": "Sandstorm",
+  "dzArtist": "Darude",
+  "dzTitle": "Sandstorm",
+  "album": "Before the Storm",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -11.8
+  }
+ },
+ "Mark Ronson - Uptown Funk": {
+  "id": 92734438,
+  "artist": "Mark Ronson",
+  "title": "Uptown Funk",
+  "dzArtist": "Mark Ronson",
+  "dzTitle": "Uptown Funk (feat. Bruno Mars)",
+  "album": "Uptown Special",
+  "vol": {
+   "first1s": -14,
+   "first3s": -14.6
+  }
+ },
+ "Smash Mouth - All Star": {
+  "id": 917717,
+  "artist": "Smash Mouth",
+  "title": "All Star",
+  "dzArtist": "Smash Mouth",
+  "dzTitle": "All Star",
+  "album": "All Star Smash Hits",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -10.8
+  }
+ },
+ "Harry Styles - As It Was": {
+  "id": 1703487577,
+  "artist": "Harry Styles",
+  "title": "As It Was",
+  "dzArtist": "Harry Styles",
+  "dzTitle": "As It Was",
+  "album": "As It Was",
+  "vol": {
+   "first1s": -7.6,
+   "first3s": -7.4
+  }
+ },
+ "Zara Larsson - Lush Life": {
+  "id": 144389048,
+  "artist": "Zara Larsson",
+  "title": "Lush Life",
+  "dzArtist": "Zara Larsson",
+  "dzTitle": "Lush Life",
+  "album": "So Good",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -9.5
+  }
+ },
+ "En Vogue - My Lovin' (You're Never Gonna Get It)": {
+  "id": 772247,
+  "artist": "En Vogue",
+  "title": "My Lovin' (You're Never Gonna Get It)",
+  "dzArtist": "En Vogue",
+  "dzTitle": "My Lovin' (You're Never Gonna Get It)",
+  "album": "The Very Best of En Vogue",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -12.2
+  }
+ },
+ "Phoenix - 1901": {
+  "id": 3026048721,
+  "artist": "Phoenix",
+  "title": "1901",
+  "dzArtist": "Phoenix",
+  "dzTitle": "1901",
+  "album": "Wolfgang Amadeus Phoenix",
+  "vol": {
+   "first1s": -10.9,
+   "first3s": -10.9
+  }
+ },
+ "Goo Goo Dolls - Iris": {
+  "id": 4290138,
+  "artist": "Goo Goo Dolls",
+  "title": "Iris",
+  "dzArtist": "The Goo Goo Dolls",
+  "dzTitle": "Iris",
+  "album": "Dizzy up the Girl",
+  "vol": {
+   "first1s": -16.3,
+   "first3s": -16.9
+  }
+ },
+ "Florida Georgia Line - Cruise": {
+  "id": 62513271,
+  "artist": "Florida Georgia Line",
+  "title": "Cruise",
+  "dzArtist": "Florida Georgia Line",
+  "dzTitle": "Cruise",
+  "album": "Here's To The Good Times",
+  "vol": {
+   "first1s": -10.1,
+   "first3s": -10
+  }
+ },
+ "Franz Ferdinand - Take Me Out": {
+  "id": 4315684,
+  "artist": "Franz Ferdinand",
+  "title": "Take Me Out",
+  "dzArtist": "Franz Ferdinand",
+  "dzTitle": "Take Me Out",
+  "album": "Franz Ferdinand",
+  "vol": {
+   "first1s": -14.5,
+   "first3s": -14.7
+  }
+ },
+ "Daryl Hall & John Oates - You Make My Dreams": {
+  "id": 546004,
+  "artist": "Daryl Hall & John Oates",
+  "title": "You Make My Dreams",
+  "dzArtist": "Daryl Hall & John Oates",
+  "dzTitle": "You Make My Dreams (Come True)",
+  "album": "Voices",
+  "vol": {
+   "first1s": -20,
+   "first3s": -19
+  }
+ },
+ "Modjo - Lady (Hear Me Tonight)": {
+  "id": 70179720,
+  "artist": "Modjo",
+  "title": "Lady (Hear Me Tonight)",
+  "dzArtist": "Modjo",
+  "dzTitle": "Lady (Hear Me Tonight)",
+  "album": "Modjo (Remastered)",
+  "vol": {
+   "first1s": -10.9,
+   "first3s": -11
+  }
+ },
+ "War - Low Rider": {
+  "id": 143042822,
+  "artist": "War",
+  "title": "Low Rider",
+  "dzArtist": "War",
+  "dzTitle": "Low Rider",
+  "album": "Anthology 1970-1974",
+  "vol": {
+   "first1s": -16.6,
+   "first3s": -16.4
+  }
+ },
+ "Sam & Dave - Soul Man": {
+  "id": 3923661,
+  "artist": "Sam & Dave",
+  "title": "Soul Man",
+  "dzArtist": "Sam & Dave",
+  "dzTitle": "Soul Man",
+  "album": "Soul Men",
+  "vol": {
+   "first1s": -21.2,
+   "first3s": -21.2
+  }
+ },
+ "Rick Astley - Never Gonna Give You Up": {
+  "id": 14408104,
+  "artist": "Rick Astley",
+  "title": "Never Gonna Give You Up",
+  "dzArtist": "Rick Astley",
+  "dzTitle": "Never Gonna Give You Up",
+  "album": "Reeling In The Decades",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -13
+  }
+ },
+ "Bob Seger - Old Time Rock & Roll": {
+  "id": 4136793741,
+  "artist": "Bob Seger",
+  "title": "Old Time Rock & Roll",
+  "dzArtist": "Bob Seger & The Silver Bullet Band",
+  "dzTitle": "Old Time Rock & Roll",
+  "album": "Stranger In Town",
+  "vol": {
+   "first1s": -12.7,
+   "first3s": -10.3
+  }
+ },
+ "fun. - We Are Young": {
+  "id": 16501728,
+  "artist": "fun.",
+  "title": "We Are Young",
+  "dzArtist": "fun.",
+  "dzTitle": "We Are Young (feat. Janelle Monáe)",
+  "album": "Some Nights",
+  "vol": {
+   "first1s": -21.4,
+   "first3s": -11.8
+  }
+ },
+ "Manu Chao - Me Gustas Tú": {
+  "id": 71608366,
+  "artist": "Manu Chao",
+  "title": "Me Gustas Tú",
+  "dzArtist": "Manu Chao",
+  "dzTitle": "Me Gustas Tu",
+  "album": "Próxima Estación: Esperanza",
+  "vol": {
+   "first1s": -12.4,
+   "first3s": -12.8
+  }
+ },
+ "Dead or Alive - You Spin Me Round (Like a Record)": {
+  "id": 1248696682,
+  "artist": "Dead or Alive",
+  "title": "You Spin Me Round (Like a Record)",
+  "dzArtist": "Dead or Alive",
+  "dzTitle": "You Spin Me Round (Like a Record) (Rip It Up Version)",
+  "album": "Rip It Up",
+  "vol": {
+   "first1s": -15.3,
+   "first3s": -15.6
+  }
+ },
+ "Lizzo - Truth Hurts": {
+  "id": 674416352,
+  "artist": "Lizzo",
+  "title": "Truth Hurts",
+  "dzArtist": "Lizzo",
+  "dzTitle": "Truth Hurts",
+  "album": "Cuz I Love You (Deluxe)",
+  "vol": {
+   "first1s": -7.3,
+   "first3s": -8.1
+  }
+ },
+ "Roxette - The Look": {
+  "id": 3092167,
+  "artist": "Roxette",
+  "title": "The Look",
+  "dzArtist": "Roxette",
+  "dzTitle": "The Look",
+  "album": "The Pop Hits",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -11.1
+  }
+ },
+ "Beyoncé - Crazy in Love": {
+  "id": 609244,
+  "artist": "Beyoncé",
+  "title": "Crazy in Love",
+  "dzArtist": "Beyoncé",
+  "dzTitle": "Crazy In Love (feat. JAŸ-Z)",
+  "album": "Dangerously In Love",
+  "vol": {
+   "first1s": -16.8,
+   "first3s": -13.6
+  }
+ },
+ "Of Monsters and Men - Little Talks": {
+  "id": 17615568,
+  "artist": "Of Monsters and Men",
+  "title": "Little Talks",
+  "dzArtist": "Of Monsters And Men",
+  "dzTitle": "Little Talks",
+  "album": "My Head Is An Animal",
+  "vol": {
+   "first1s": -13.2,
+   "first3s": -11.8
+  }
+ },
+ "Savage Garden - I Want You": {
+  "id": 117262948,
+  "artist": "Savage Garden",
+  "title": "I Want You",
+  "dzArtist": "Savage Garden",
+  "dzTitle": "I Want You",
+  "album": "Savage Garden - The Singles",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -10.3
+  }
+ },
+ "Amy Winehouse - Rehab": {
+  "id": 2176852,
+  "artist": "Amy Winehouse",
+  "title": "Rehab",
+  "dzArtist": "Amy Winehouse",
+  "dzTitle": "Rehab",
+  "album": "Back To Black",
+  "vol": {
+   "first1s": -9.9,
+   "first3s": -9.7
+  }
+ },
+ "Nat King Cole - L-O-V-E": {
+  "id": 3158377,
+  "artist": "Nat King Cole",
+  "title": "L-O-V-E",
+  "dzArtist": "Nat King Cole",
+  "dzTitle": "L-O-V-E",
+  "album": "L-O-V-E",
+  "vol": {
+   "first1s": -15.1,
+   "first3s": -15.2
+  }
+ },
+ "Carrie Underwood - Before He Cheats": {
+  "id": 90944585,
+  "artist": "Carrie Underwood",
+  "title": "Before He Cheats",
+  "dzArtist": "Carrie Underwood",
+  "dzTitle": "Before He Cheats",
+  "album": "Greatest Hits: Decade #1",
+  "vol": {
+   "first1s": -9.2,
+   "first3s": -9
+  }
+ },
+ "Toni Basil - Mickey": {
+  "id": 2970082361,
+  "artist": "Toni Basil",
+  "title": "Mickey",
+  "dzArtist": "Toni Basil",
+  "dzTitle": "Mickey",
+  "album": "Mickey",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -15.4
+  }
+ },
+ "Aaliyah - Try Again": {
+  "id": 3380594501,
+  "artist": "Aaliyah",
+  "title": "Try Again",
+  "dzArtist": "Aaliyah",
+  "dzTitle": "Try Again",
+  "album": "Aaliyah",
+  "vol": {
+   "first1s": -12,
+   "first3s": -12
+  }
+ },
+ "Bob Marley & The Wailers - Is This Love": {
+  "id": 2293791,
+  "artist": "Bob Marley & The Wailers",
+  "title": "Is This Love",
+  "dzArtist": "Bob Marley & The Wailers",
+  "dzTitle": "Is This Love",
+  "album": "Kaya",
+  "vol": {
+   "first1s": -18,
+   "first3s": -18.5
+  }
+ },
+ "MGMT - Kids": {
+  "id": 536485,
+  "artist": "MGMT",
+  "title": "Kids",
+  "dzArtist": "MGMT",
+  "dzTitle": "Kids",
+  "album": "Oracular Spectacular",
+  "vol": {
+   "first1s": -9.1,
+   "first3s": -9.1
+  }
+ },
+ "Steve Miller Band - The Joker": {
+  "id": 82159934,
+  "artist": "Steve Miller Band",
+  "title": "The Joker",
+  "dzArtist": "Steve Miller Band",
+  "dzTitle": "The Joker",
+  "album": "The Joker",
+  "vol": {
+   "first1s": -14.8,
+   "first3s": -14.6
+  }
+ },
+ "Kendrick Lamar - HUMBLE.": {
+  "id": 350171311,
+  "artist": "Kendrick Lamar",
+  "title": "HUMBLE.",
+  "dzArtist": "Kendrick Lamar",
+  "dzTitle": "HUMBLE.",
+  "album": "DAMN.",
+  "vol": {
+   "first1s": -18.3,
+   "first3s": -10.5
+  }
+ },
+ "Amerie - 1 Thing": {
+  "id": 2553109,
+  "artist": "Amerie",
+  "title": "1 Thing",
+  "dzArtist": "Amerie",
+  "dzTitle": "1 Thing",
+  "album": "Playlist: The Very Best Of Amerie",
+  "vol": {
+   "first1s": -11.3,
+   "first3s": -12.5
+  }
+ },
+ "Earth, Wind & Fire - September": {
+  "id": 487484142,
+  "artist": "Earth, Wind & Fire",
+  "title": "September",
+  "dzArtist": "Earth, Wind & Fire",
+  "dzTitle": "September",
+  "album": "September",
+  "vol": {
+   "first1s": -18,
+   "first3s": -17
+  }
+ },
+ "Sam Smith - Stay With Me": {
+  "id": 111780376,
+  "artist": "Sam Smith",
+  "title": "Stay With Me",
+  "dzArtist": "Sam Smith",
+  "dzTitle": "Stay With Me",
+  "album": "In The Lonely Hour (Drowning Shadows Edition)",
+  "vol": {
+   "first1s": -8.5,
+   "first3s": -9.3
+  }
+ },
+ "Britney Spears - ...Baby One More Time": {
+  "id": 540175,
+  "artist": "Britney Spears",
+  "title": "...Baby One More Time",
+  "dzArtist": "Britney Spears",
+  "dzTitle": "...Baby One More Time",
+  "album": "...Baby One More Time (Digital Deluxe Version)",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -13.3
+  }
+ },
+ "Kansas - Carry On Wayward Son": {
+  "id": 4006895,
+  "artist": "Kansas",
+  "title": "Carry On Wayward Son",
+  "dzArtist": "Kansas",
+  "dzTitle": "Carry on Wayward Son",
+  "album": "Leftoverture (Expanded Edition)",
+  "vol": {
+   "first1s": -12.1,
+   "first3s": -12
+  }
+ },
+ "Bonnie Tyler - Total Eclipse of the Heart": {
+  "id": 532349,
+  "artist": "Bonnie Tyler",
+  "title": "Total Eclipse of the Heart",
+  "dzArtist": "Bonnie Tyler",
+  "dzTitle": "Total Eclipse of the Heart",
+  "album": "Heaven & Hell",
+  "vol": {
+   "first1s": -18.6,
+   "first3s": -17.9
+  }
+ },
+ "The Mamas & the Papas - California Dreamin'": {
+  "id": 2321278,
+  "artist": "The Mamas & the Papas",
+  "title": "California Dreamin'",
+  "dzArtist": "The Mamas & The Papas",
+  "dzTitle": "California Dreamin' (Single Version)",
+  "album": "If You Can Believe Your Eyes & Ears",
+  "vol": {
+   "first1s": -18.9,
+   "first3s": -17.8
+  }
+ },
+ "Weezer - Buddy Holly": {
+  "id": 2542117,
+  "artist": "Weezer",
+  "title": "Buddy Holly",
+  "dzArtist": "Weezer",
+  "dzTitle": "Buddy Holly",
+  "album": "Weezer (Blue Album)",
+  "vol": {
+   "first1s": -12.8,
+   "first3s": -12.5
+  }
+ },
+ "Charli XCX - Boom Clap": {
+  "id": 79590714,
+  "artist": "Charli XCX",
+  "title": "Boom Clap",
+  "dzArtist": "Charli xcx",
+  "dzTitle": "Boom Clap",
+  "album": "Boom Clap",
+  "vol": {
+   "first1s": -8.2,
+   "first3s": -8
+  }
+ },
+ "Green Day - Basket Case": {
+  "id": 678044,
+  "artist": "Green Day",
+  "title": "Basket Case",
+  "dzArtist": "Green Day",
+  "dzTitle": "Basket Case",
+  "album": "Dookie",
+  "vol": {
+   "first1s": -9.2,
+   "first3s": -9.4
+  }
+ },
+ "Survivor - Eye of the Tiger": {
+  "id": 576431,
+  "artist": "Survivor",
+  "title": "Eye of the Tiger",
+  "dzArtist": "Survivor",
+  "dzTitle": "Eye of the Tiger",
+  "album": "Rocky IV",
+  "vol": {
+   "first1s": -18,
+   "first3s": -17.1
+  }
+ },
+ "Nicki Minaj - Super Bass": {
+  "id": 412843352,
+  "artist": "Nicki Minaj",
+  "title": "Super Bass",
+  "dzArtist": "Nicki Minaj",
+  "dzTitle": "Super Bass",
+  "album": "Pink Friday (Deluxe Edition)",
+  "vol": {
+   "first1s": -8.9,
+   "first3s": -9.5
+  }
+ },
+ "Diana Ross - I'm Coming Out": {
+  "id": 4677575,
+  "artist": "Diana Ross",
+  "title": "I'm Coming Out",
+  "dzArtist": "Diana Ross",
+  "dzTitle": "I'm Coming Out",
+  "album": "Diana",
+  "vol": {
+   "first1s": -13.3,
+   "first3s": -15.5
+  }
+ },
+ "Gorillaz - Feel Good Inc.": {
+  "id": 3129407,
+  "artist": "Gorillaz",
+  "title": "Feel Good Inc.",
+  "dzArtist": "Gorillaz",
+  "dzTitle": "Feel Good Inc.",
+  "album": "Demon Days",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -11.6
+  }
+ },
+ "The Champs - Tequila": {
+  "id": 10677778,
+  "artist": "The Champs",
+  "title": "Tequila",
+  "dzArtist": "Champs",
+  "dzTitle": "Tequila",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -25.9,
+   "first3s": -26
+  }
+ },
+ "Drake - Hotline Bling": {
+  "id": 124603286,
+  "artist": "Drake",
+  "title": "Hotline Bling",
+  "dzArtist": "Drake",
+  "dzTitle": "Hotline Bling",
+  "album": "Views",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -8.4
+  }
+ },
+ "Seal - Kiss from a Rose": {
+  "id": 730428,
+  "artist": "Seal",
+  "title": "Kiss from a Rose",
+  "dzArtist": "Seal",
+  "dzTitle": "Kiss from a Rose",
+  "album": "Best 1991 - 2004",
+  "vol": {
+   "first1s": -12.4,
+   "first3s": -13.5
+  }
+ },
+ "Neneh Cherry - Buffalo Stance": {
+  "id": 3324536,
+  "artist": "Neneh Cherry",
+  "title": "Buffalo Stance",
+  "dzArtist": "Neneh Cherry",
+  "dzTitle": "Buffalo Stance",
+  "album": "Raw Like Sushi",
+  "vol": {
+   "first1s": -18.9,
+   "first3s": -18.7
+  }
+ },
+ "Iggy Azalea - Fancy": {
+  "id": 77349246,
+  "artist": "Iggy Azalea",
+  "title": "Fancy",
+  "dzArtist": "Iggy Azalea",
+  "dzTitle": "Fancy",
+  "album": "The New Classic (Deluxe Version)",
+  "vol": {
+   "first1s": -7.8,
+   "first3s": -9.6
+  }
+ },
+ "Donna Summer - Hot Stuff": {
+  "id": 538706952,
+  "artist": "Donna Summer",
+  "title": "Hot Stuff",
+  "dzArtist": "Donna Summer",
+  "dzTitle": "Hot Stuff",
+  "album": "Bad Girls",
+  "vol": {
+   "first1s": -18.4,
+   "first3s": -19.7
+  }
+ },
+ "SZA - Kill Bill": {
+  "id": 2055292027,
+  "artist": "SZA",
+  "title": "Kill Bill",
+  "dzArtist": "SZA",
+  "dzTitle": "Kill Bill",
+  "album": "SOS",
+  "vol": {
+   "first1s": -9,
+   "first3s": -8.9
+  }
+ },
+ "The Pointer Sisters - I'm So Excited": {
+  "id": 346967941,
+  "artist": "The Pointer Sisters",
+  "title": "I'm So Excited",
+  "dzArtist": "The Pointer Sisters",
+  "dzTitle": "I'm So Excited",
+  "album": "So Excited! (Expanded Edition)",
+  "vol": {
+   "first1s": -13.9,
+   "first3s": -13.8
+  }
+ },
+ "Kylie Minogue - Can't Get You Out of My Head": {
+  "id": 3098100,
+  "artist": "Kylie Minogue",
+  "title": "Can't Get You Out of My Head",
+  "dzArtist": "Kylie Minogue",
+  "dzTitle": "Can't Get You out of My Head",
+  "album": "Fever",
+  "vol": {
+   "first1s": -11.7,
+   "first3s": -11.6
+  }
+ },
+ "Michael Jackson - Billie Jean": {
+  "id": 4603408,
+  "artist": "Michael Jackson",
+  "title": "Billie Jean",
+  "dzArtist": "Michael Jackson",
+  "dzTitle": "Billie Jean",
+  "album": "Michael Jackson's This Is It",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -11.4
+  }
+ },
+ "Fatboy Slim - Praise You": {
+  "id": 3806160462,
+  "artist": "Fatboy Slim",
+  "title": "Praise You",
+  "dzArtist": "Fatboy Slim",
+  "dzTitle": "Praise You (Full \"Hit\" Version)",
+  "album": "You've Come a Long Way Baby (10th Anniversary Edition)",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -15.8
+  }
+ },
+ "Bastille - Pompeii": {
+  "id": 63034985,
+  "artist": "Bastille",
+  "title": "Pompeii",
+  "dzArtist": "Bastille",
+  "dzTitle": "Pompeii",
+  "album": "Pompeii",
+  "vol": {
+   "first1s": -13.7,
+   "first3s": -11.9
+  }
+ },
+ "The Zombies - Time of the Season": {
+  "id": 120349892,
+  "artist": "The Zombies",
+  "title": "Time of the Season",
+  "dzArtist": "Zombies",
+  "dzTitle": "Time of the Season",
+  "album": "Burning Love 2",
+  "vol": {
+   "first1s": -19.8,
+   "first3s": -17.5
+  }
+ },
+ "Billy Ocean - When the Going Gets Tough, the Tough Get Going": {
+  "id": 6071028,
+  "artist": "Billy Ocean",
+  "title": "When the Going Gets Tough, the Tough Get Going",
+  "dzArtist": "Billy Ocean",
+  "dzTitle": "When the Going Gets Tough, The Tough Get Going",
+  "album": "The Very Best of Billy Ocean",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.1
+  }
+ },
+ "Shakira - Hips Don't Lie": {
+  "id": 88897841,
+  "artist": "Shakira",
+  "title": "Hips Don't Lie",
+  "dzArtist": "Shakira",
+  "dzTitle": "Hips Don't Lie (feat. Wyclef Jean)",
+  "album": "Filtr presents R&B Party",
+  "vol": {
+   "first1s": -13.4,
+   "first3s": -15.1
+  }
+ },
+ "Underworld - Born Slippy (Nuxx)": {
+  "id": 82265248,
+  "artist": "Underworld",
+  "title": "Born Slippy (Nuxx)",
+  "dzArtist": "Underworld",
+  "dzTitle": "Born Slippy (Nuxx)",
+  "album": "1992 - 2012",
+  "vol": {
+   "first1s": -18.1,
+   "first3s": -16.7
+  }
+ },
+ "Toto - Africa": {
+  "id": 1079668,
+  "artist": "Toto",
+  "title": "Africa",
+  "dzArtist": "Toto",
+  "dzTitle": "Africa",
+  "album": "Toto IV",
+  "vol": {
+   "first1s": -22.7,
+   "first3s": -23.5
+  }
+ },
+ "The White Stripes - Seven Nation Army": {
+  "id": 1153182282,
+  "artist": "The White Stripes",
+  "title": "Seven Nation Army",
+  "dzArtist": "The White Stripes",
+  "dzTitle": "Seven Nation Army",
+  "album": "The White Stripes Greatest Hits",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -12.9
+  }
+ },
+ "Daler Mehndi - Tunak Tunak Tun": {
+  "id": 64927344,
+  "artist": "Daler Mehndi",
+  "title": "Tunak Tunak Tun",
+  "dzArtist": "Daler Mehndi",
+  "dzTitle": "Tunak Tunak Tun",
+  "album": "Tunak Tunak Tun",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -15.8
+  }
+ },
+ "The Troggs - Wild Thing": {
+  "id": 729595152,
+  "artist": "The Troggs",
+  "title": "Wild Thing",
+  "dzArtist": "The Troggs",
+  "dzTitle": "Wild Thing",
+  "album": "From Nowhere",
+  "vol": {
+   "first1s": -21.9,
+   "first3s": -22.3
+  }
+ },
+ "50 Cent - In da Club": {
+  "id": 1141668,
+  "artist": "50 Cent",
+  "title": "In da Club",
+  "dzArtist": "50 Cent",
+  "dzTitle": "In Da Club",
+  "album": "Get Rich Or Die Tryin'",
+  "vol": {
+   "first1s": -9.2,
+   "first3s": -10
+  }
+ },
+ "Camila Cabello - Havana": {
+  "id": 447098092,
+  "artist": "Camila Cabello",
+  "title": "Havana",
+  "dzArtist": "Camila Cabello",
+  "dzTitle": "Havana (feat. Young Thug)",
+  "album": "Camila",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -13.2
+  }
+ },
+ "Craig David - 7 Days": {
+  "id": 143169102,
+  "artist": "Craig David",
+  "title": "7 Days",
+  "dzArtist": "Craig David",
+  "dzTitle": "7 Days",
+  "album": "Born to Do It",
+  "vol": {
+   "first1s": -13.9,
+   "first3s": -12.7
+  }
+ },
+ "Rag'n'Bone Man - Human": {
+  "id": 140869461,
+  "artist": "Rag'n'Bone Man",
+  "title": "Human",
+  "dzArtist": "Rag'n'Bone Man",
+  "dzTitle": "Human",
+  "album": "Human (Deluxe)",
+  "vol": {
+   "first1s": -10.2,
+   "first3s": -11.2
+  }
+ },
+ "Marvin Gaye - I Heard It Through the Grapevine": {
+  "id": 132196486,
+  "artist": "Marvin Gaye",
+  "title": "I Heard It Through the Grapevine",
+  "dzArtist": "Marvin Gaye",
+  "dzTitle": "I Heard It Through The Grapevine",
+  "album": "Bridget Jones’s Baby (Original Motion Picture Soundtrack)",
+  "vol": {
+   "first1s": -16.6,
+   "first3s": -14
+  }
+ },
+ "Buena Vista Social Club - Chan Chan": {
+  "id": 3750650202,
+  "artist": "Buena Vista Social Club",
+  "title": "Chan Chan",
+  "dzArtist": "Buena Vista Social Club",
+  "dzTitle": "Chan Chan",
+  "album": "Buena Vista Social Club",
+  "vol": {
+   "first1s": -16.8,
+   "first3s": -17.3
+  }
+ },
+ "Europe - The Final Countdown": {
+  "id": 858371,
+  "artist": "Europe",
+  "title": "The Final Countdown",
+  "dzArtist": "Europe",
+  "dzTitle": "The Final Countdown",
+  "album": "The Final Countdown (Expanded Edition)",
+  "vol": {
+   "first1s": -20.2,
+   "first3s": -19
+  }
+ },
+ "Bomfunk MC's - Freestyler": {
+  "id": 5363024,
+  "artist": "Bomfunk MC's",
+  "title": "Freestyler",
+  "dzArtist": "Bomfunk MC's",
+  "dzTitle": "Freestyler",
+  "album": "Freestyler",
+  "vol": {
+   "first1s": -17.1,
+   "first3s": -17.4
+  }
+ },
+ "Christina Aguilera - Genie in a Bottle": {
+  "id": 15627386,
+  "artist": "Christina Aguilera",
+  "title": "Genie in a Bottle",
+  "dzArtist": "Christina Aguilera",
+  "dzTitle": "Genie In a Bottle",
+  "album": "Christina Aguilera (Expanded Edition)",
+  "vol": {
+   "first1s": -13.5,
+   "first3s": -13.1
+  }
+ },
+ "David Bowie - Heroes": {
+  "id": 461043312,
+  "artist": "David Bowie",
+  "title": "Heroes",
+  "dzArtist": "David Bowie",
+  "dzTitle": "\"Heroes\" (2017 Remaster)",
+  "album": "\"Heroes\" (2017 Remaster)",
+  "vol": {
+   "first1s": -15,
+   "first3s": -13.7
+  }
+ },
+ "Phil Collins - Sussudio": {
+  "id": 122014992,
+  "artist": "Phil Collins",
+  "title": "Sussudio",
+  "dzArtist": "Phil Collins",
+  "dzTitle": "Sussudio (2016 Remaster)",
+  "album": "No Jacket Required (2016 Remaster)",
+  "vol": {
+   "first1s": -14,
+   "first3s": -14.1
+  }
+ },
+ "Aqua - Barbie Girl": {
+  "id": 1115044,
+  "artist": "Aqua",
+  "title": "Barbie Girl",
+  "dzArtist": "Aqua",
+  "dzTitle": "Barbie Girl",
+  "album": "Aquarium",
+  "vol": {
+   "first1s": -12,
+   "first3s": -11.9
+  }
+ },
+ "Eagles - Hotel California": {
+  "id": 426703682,
+  "artist": "Eagles",
+  "title": "Hotel California",
+  "dzArtist": "Eagles",
+  "dzTitle": "Hotel California (2013 Remaster)",
+  "album": "Hotel California (40th Anniversary Expanded Edition)",
+  "vol": {
+   "first1s": -28.6,
+   "first3s": -25.8
+  }
+ },
+ "Kenny Loggins - Footloose": {
+  "id": 541848,
+  "artist": "Kenny Loggins",
+  "title": "Footloose",
+  "dzArtist": "Kenny Loggins",
+  "dzTitle": "Footloose",
+  "album": "The Best Of The 80's",
+  "vol": {
+   "first1s": -12.8,
+   "first3s": -12.2
+  }
+ },
+ "Sheryl Crow - All I Wanna Do": {
+  "id": 922014,
+  "artist": "Sheryl Crow",
+  "title": "All I Wanna Do",
+  "dzArtist": "Sheryl Crow",
+  "dzTitle": "All I Wanna Do",
+  "album": "Tuesday Night Music Club",
+  "vol": {
+   "first1s": -18.4,
+   "first3s": -18.4
+  }
+ },
+ "Duran Duran - Hungry Like the Wolf": {
+  "id": 3130433,
+  "artist": "Duran Duran",
+  "title": "Hungry Like the Wolf",
+  "dzArtist": "Duran Duran",
+  "dzTitle": "Hungry Like the Wolf",
+  "album": "Greatest",
+  "vol": {
+   "first1s": -13.6,
+   "first3s": -13.1
+  }
+ },
+ "Gwen Stefani - Hollaback Girl": {
+  "id": 983450,
+  "artist": "Gwen Stefani",
+  "title": "Hollaback Girl",
+  "dzArtist": "Gwen Stefani",
+  "dzTitle": "Hollaback Girl",
+  "album": "Love. Angel. Music. Baby.",
+  "vol": {
+   "first1s": -11,
+   "first3s": -10.7
+  }
+ },
+ "ATB - 9 PM (Till I Come)": {
+  "id": 61639580,
+  "artist": "ATB",
+  "title": "9 PM (Till I Come)",
+  "dzArtist": "ATB",
+  "dzTitle": "9 Pm - Till I Come",
+  "album": "9 PM (Till I Come)",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -14.6
+  }
+ },
+ "James Brown - I Got You (I Feel Good)": {
+  "id": 598055772,
+  "artist": "James Brown",
+  "title": "I Got You (I Feel Good)",
+  "dzArtist": "James Brown",
+  "dzTitle": "I Got You (I Feel Good)",
+  "album": "20th Century Masters: The Millennium Collection: The Best of James Brown",
+  "vol": {
+   "first1s": -15,
+   "first3s": -13.9
+  }
+ },
+ "Käärijä - Cha Cha Cha": {
+  "id": 2080403567,
+  "artist": "Käärijä",
+  "title": "Cha Cha Cha",
+  "dzArtist": "Käärijä",
+  "dzTitle": "Cha Cha Cha",
+  "album": "Cha Cha Cha",
+  "vol": {
+   "first1s": -10,
+   "first3s": -9.4
+  }
+ },
+ "Cypress Hill - Insane in the Brain": {
+  "id": 1015862,
+  "artist": "Cypress Hill",
+  "title": "Insane in the Brain",
+  "dzArtist": "Cypress Hill",
+  "dzTitle": "Insane in the Brain",
+  "album": "Black Sunday",
+  "vol": {
+   "first1s": -17.3,
+   "first3s": -16.3
+  }
+ },
+ "Isaac Hayes - Theme from Shaft": {
+  "id": 4639913,
+  "artist": "Isaac Hayes",
+  "title": "Theme from Shaft",
+  "dzArtist": "Isaac Hayes",
+  "dzTitle": "Theme From Shaft (Remastered 2009)",
+  "album": "Shaft (Deluxe Edition)",
+  "vol": {
+   "first1s": -24.2,
+   "first3s": -24.8
+  }
+ },
+ "Leona Lewis - Bleeding Love": {
+  "id": 365067,
+  "artist": "Leona Lewis",
+  "title": "Bleeding Love",
+  "dzArtist": "Leona Lewis",
+  "dzTitle": "Bleeding Love",
+  "album": "Spirit",
+  "vol": {
+   "first1s": -14.1,
+   "first3s": -13.5
+  }
+ },
+ "Buddy Holly - Peggy Sue": {
+  "id": 4002674,
+  "artist": "Buddy Holly",
+  "title": "Peggy Sue",
+  "dzArtist": "Buddy Holly",
+  "dzTitle": "Peggy Sue",
+  "album": "Rock 'n ' Roll Diner  Volume 2",
+  "vol": {
+   "first1s": -16.4,
+   "first3s": -15.5
+  }
+ },
+ "Taylor Swift - Shake It Off": {
+  "id": 89077555,
+  "artist": "Taylor Swift",
+  "title": "Shake It Off",
+  "dzArtist": "Taylor Swift",
+  "dzTitle": "Shake It Off",
+  "album": "1989 (Deluxe)",
+  "vol": {
+   "first1s": -9.4,
+   "first3s": -9.9
+  }
+ },
+ "Sister Sledge - We Are Family": {
+  "id": 846327,
+  "artist": "Sister Sledge",
+  "title": "We Are Family",
+  "dzArtist": "Sister Sledge",
+  "dzTitle": "We Are Family (1995 Remaster)",
+  "album": "The Best of Sister Sledge (1973-1985)",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -14.7
+  }
+ },
+ "No Doubt - Don't Speak": {
+  "id": 24246391,
+  "artist": "No Doubt",
+  "title": "Don't Speak",
+  "dzArtist": "No Doubt",
+  "dzTitle": "Don't Speak",
+  "album": "The Singles Collection",
+  "vol": {
+   "first1s": -12,
+   "first3s": -11.5
+  }
+ },
+ "Ray Charles - Hit the Road Jack": {
+  "id": 62882810,
+  "artist": "Ray Charles",
+  "title": "Hit the Road Jack",
+  "dzArtist": "Ray Charles",
+  "dzTitle": "Hit the Road Jack",
+  "album": "Greatest Hits, Vol.1",
+  "vol": {
+   "first1s": -16.7,
+   "first3s": -15.5
+  }
+ },
+ "Lipps Inc. - Funkytown": {
+  "id": 906566,
+  "artist": "Lipps Inc.",
+  "title": "Funkytown",
+  "dzArtist": "Lipps Inc.",
+  "dzTitle": "Funkytown (Single Version)",
+  "album": "Dance #1's",
+  "vol": {
+   "first1s": -19.7,
+   "first3s": -20.1
+  }
+ },
+ "The Darkness - I Believe in a Thing Called Love": {
+  "id": 822750,
+  "artist": "The Darkness",
+  "title": "I Believe in a Thing Called Love",
+  "dzArtist": "The Darkness",
+  "dzTitle": "I Believe in a Thing Called Love (Single Version)",
+  "album": "I Believe in a Thing Called Love",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -9.6
+  }
+ },
+ "The Lumineers - Ho Hey": {
+  "id": 2864019852,
+  "artist": "The Lumineers",
+  "title": "Ho Hey",
+  "dzArtist": "The Lumineers",
+  "dzTitle": "Ho Hey",
+  "album": "Ho Hey",
+  "vol": {
+   "first1s": -16,
+   "first3s": -15.7
+  }
+ },
+ "Rick James - Super Freak": {
+  "id": 543150512,
+  "artist": "Rick James",
+  "title": "Super Freak",
+  "dzArtist": "Rick James",
+  "dzTitle": "Super Freak",
+  "album": "Street Songs (Expanded Edition)",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -15.4
+  }
+ },
+ "Owl City - Fireflies": {
+  "id": 4188437,
+  "artist": "Owl City",
+  "title": "Fireflies",
+  "dzArtist": "Owl City",
+  "dzTitle": "Fireflies",
+  "album": "Ocean Eyes",
+  "vol": {
+   "first1s": -22.2,
+   "first3s": -23.3
+  }
+ },
+ "The Everly Brothers - Wake Up Little Susie": {
+  "id": 691215,
+  "artist": "The Everly Brothers",
+  "title": "Wake Up Little Susie",
+  "dzArtist": "The Everly Brothers",
+  "dzTitle": "Wake up Little Susie (Single Version; 2006 Remaster)",
+  "album": "Definitive Pop: The Everly Brothers",
+  "vol": {
+   "first1s": -15.4,
+   "first3s": -15
+  }
+ },
+ "Kim Wilde - Kids in America": {
+  "id": 2891799832,
+  "artist": "Kim Wilde",
+  "title": "Kids in America",
+  "dzArtist": "Kim Wilde",
+  "dzTitle": "Kids In America",
+  "album": "Kim Wilde",
+  "vol": {
+   "first1s": -16.5,
+   "first3s": -16.3
+  }
+ },
+ "Bob Sinclar - Love Generation": {
+  "id": 3420337401,
+  "artist": "Bob Sinclar",
+  "title": "Love Generation",
+  "dzArtist": "Bob Sinclar",
+  "dzTitle": "Love Generation",
+  "album": "Western Dream",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -15.2
+  }
+ },
+ "Bruce Springsteen - Born to Run": {
+  "id": 132635408,
+  "artist": "Bruce Springsteen",
+  "title": "Born to Run",
+  "dzArtist": "Bruce Springsteen",
+  "dzTitle": "Born to Run",
+  "album": "Chapter and Verse",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -11.5
+  }
+ },
+ "Enrique Iglesias - Bailando": {
+  "id": 765849012,
+  "artist": "Enrique Iglesias",
+  "title": "Bailando",
+  "dzArtist": "Enrique Iglesias",
+  "dzTitle": "Bailando (Spanish Version)",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -9.7
+  }
+ },
+ "Nightwish - Nemo": {
+  "id": 1388825212,
+  "artist": "Nightwish",
+  "title": "Nemo",
+  "dzArtist": "Nightwish",
+  "dzTitle": "Nemo (Remastered)",
+  "album": "Once (Remastered)",
+  "vol": {
+   "first1s": -31,
+   "first3s": -26.4
+  }
+ },
+ "The Rolling Stones - (I Can't Get No) Satisfaction": {
+  "id": 7677778,
+  "artist": "The Rolling Stones",
+  "title": "(I Can't Get No) Satisfaction",
+  "dzArtist": "The Rolling Stones",
+  "dzTitle": "(I Can't Get No) Satisfaction (Mono)",
+  "album": "Singles 1965-1967",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -14.8
+  }
+ },
+ "Portugal. The Man - Feel It Still": {
+  "id": 371593461,
+  "artist": "Portugal. The Man",
+  "title": "Feel It Still",
+  "dzArtist": "Portugal. The Man",
+  "dzTitle": "Feel It Still",
+  "album": "Woodstock",
+  "vol": {
+   "first1s": -11.2,
+   "first3s": -11.2
+  }
+ },
+ "Akon - Lonely": {
+  "id": 78869181,
+  "artist": "Akon",
+  "title": "Lonely",
+  "dzArtist": "Akon",
+  "dzTitle": "Lonely",
+  "album": "Trouble",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -13.2
+  }
+ },
+ "Martha and the Vandellas - Dancing in the Street": {
+  "id": 1761799607,
+  "artist": "Martha and the Vandellas",
+  "title": "Dancing in the Street",
+  "dzArtist": "Martha & The Vandellas",
+  "dzTitle": "Dancing In The Street",
+  "album": "A Collection Of 16 Original Big Hits Vol. 3",
+  "vol": {
+   "first1s": -18.5,
+   "first3s": -18.2
+  }
+ },
+ "Calvin Harris - Feel So Close": {
+  "id": 61142285,
+  "artist": "Calvin Harris",
+  "title": "Feel So Close",
+  "dzArtist": "Calvin Harris",
+  "dzTitle": "Feel So Close (Radio Edit)",
+  "album": "18 Months",
+  "vol": {
+   "first1s": -7.7,
+   "first3s": -7.6
+  }
+ },
+ "ROSÉ - APT.": {
+  "id": 3050380851,
+  "artist": "ROSÉ",
+  "title": "APT.",
+  "dzArtist": "ROSÉ",
+  "dzTitle": "APT.",
+  "album": "APT.",
+  "vol": {
+   "first1s": -10.2,
+   "first3s": -11.1
+  }
+ },
+ "Etta James - At Last": {
+  "id": 2171224,
+  "artist": "Etta James",
+  "title": "At Last",
+  "dzArtist": "Etta James",
+  "dzTitle": "At Last",
+  "album": "At Last!",
+  "vol": {
+   "first1s": -16.7,
+   "first3s": -16.8
+  }
+ },
+ "4 Non Blondes - What's Up?": {
+  "id": 2184743,
+  "artist": "4 Non Blondes",
+  "title": "What's Up?",
+  "dzArtist": "4 Non Blondes",
+  "dzTitle": "What's Up?",
+  "album": "Bigger, Better, Faster, More !",
+  "vol": {
+   "first1s": -18.8,
+   "first3s": -17.9
+  }
+ },
+ "Irene Cara - Flashdance... What a Feeling": {
+  "id": 906571,
+  "artist": "Irene Cara",
+  "title": "Flashdance... What a Feeling",
+  "dzArtist": "Irene Cara",
+  "dzTitle": "Flashdance... What A Feeling ('95 Version)",
+  "album": "Dance #1's",
+  "vol": {
+   "first1s": -20.5,
+   "first3s": -20.1
+  }
+ },
+ "Adele - Rolling in the Deep": {
+  "id": 8086126,
+  "artist": "Adele",
+  "title": "Rolling in the Deep",
+  "dzArtist": "Adele",
+  "dzTitle": "Rolling in the Deep",
+  "album": "21",
+  "vol": {
+   "first1s": -16.7,
+   "first3s": -16.2
+  }
+ },
+ "John Denver - Take Me Home, Country Roads": {
+  "id": 82697686,
+  "artist": "John Denver",
+  "title": "Take Me Home, Country Roads",
+  "dzArtist": "John Denver",
+  "dzTitle": "Take Me Home, Country Roads (Original Version)",
+  "album": "Poems, Prayers and Promises",
+  "vol": {
+   "first1s": -16.4,
+   "first3s": -17.1
+  }
+ },
+ "Falco - Rock Me Amadeus": {
+  "id": 542016,
+  "artist": "Falco",
+  "title": "Rock Me Amadeus",
+  "dzArtist": "Falco",
+  "dzTitle": "Rock Me Amadeus",
+  "album": "The Definitive 80's (eighties)",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -9.8
+  }
+ },
+ "The Cranberries - Zombie": {
+  "id": 952788,
+  "artist": "The Cranberries",
+  "title": "Zombie",
+  "dzArtist": "The Cranberries",
+  "dzTitle": "Zombie",
+  "album": "Girls And Guitars",
+  "vol": {
+   "first1s": -18.2,
+   "first3s": -17.6
+  }
+ },
+ "Elton John - Rocket Man": {
+  "id": 1144863,
+  "artist": "Elton John",
+  "title": "Rocket Man",
+  "dzArtist": "Elton John",
+  "dzTitle": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+  "album": "Honky Chateau",
+  "vol": {
+   "first1s": -21.9,
+   "first3s": -19.8
+  }
+ },
+ "Eiffel 65 - Blue (Da Ba Dee)": {
+  "id": 89629797,
+  "artist": "Eiffel 65",
+  "title": "Blue (Da Ba Dee)",
+  "dzArtist": "Eiffel 65",
+  "dzTitle": "Blue (Da Ba Dee) (Video Edit)",
+  "album": "Blue (Da Ba Dee)",
+  "vol": {
+   "first1s": -19.6,
+   "first3s": -15.2
+  }
+ },
+ "Avicii - Levels": {
+  "id": 14383881,
+  "artist": "Avicii",
+  "title": "Levels",
+  "dzArtist": "Avicii",
+  "dzTitle": "Levels (Original Version)",
+  "album": "Levels",
+  "vol": {
+   "first1s": -9.7,
+   "first3s": -9.7
+  }
+ },
+ "Kraftwerk - The Model": {
+  "id": 4262789,
+  "artist": "Kraftwerk",
+  "title": "The Model",
+  "dzArtist": "Kraftwerk",
+  "dzTitle": "The Model (2009 Remaster)",
+  "album": "The Man-Machine (2009 Remaster)",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -13.9
+  }
+ },
+ "Ben E. King - Stand by Me": {
+  "id": 136710424,
+  "artist": "Ben E. King",
+  "title": "Stand by Me",
+  "dzArtist": "Ben E. King",
+  "dzTitle": "Stand By Me",
+  "album": "Stand By Me",
+  "vol": {
+   "first1s": -11.8,
+   "first3s": -10.9
+  }
+ },
+ "The Ting Tings - That's Not My Name": {
+  "id": 901069,
+  "artist": "The Ting Tings",
+  "title": "That's Not My Name",
+  "dzArtist": "The Ting Tings",
+  "dzTitle": "That's Not My Name",
+  "album": "We Started Nothing",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -10
+  }
+ },
+ "Janis Joplin - Me and Bobby McGee": {
+  "id": 1040945,
+  "artist": "Janis Joplin",
+  "title": "Me and Bobby McGee",
+  "dzArtist": "Janis Joplin",
+  "dzTitle": "Me and Bobby McGee",
+  "album": "Pearl (Legacy Edition)",
+  "vol": {
+   "first1s": -17.6,
+   "first3s": -18.4
+  }
+ },
+ "Prince - Kiss": {
+  "id": 664178,
+  "artist": "Prince",
+  "title": "Kiss",
+  "dzArtist": "Prince",
+  "dzTitle": "Kiss",
+  "album": "Parade - Music from the Motion Picture Under the Cherry Moon",
+  "vol": {
+   "first1s": -17.9,
+   "first3s": -18.1
+  }
+ },
+ "Måneskin - Beggin'": {
+  "id": 437046332,
+  "artist": "Måneskin",
+  "title": "Beggin'",
+  "dzArtist": "Måneskin",
+  "dzTitle": "Beggin'",
+  "album": "Chosen",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -10.6
+  }
+ },
+ "Curtis Mayfield - Move On Up": {
+  "id": 903466,
+  "artist": "Curtis Mayfield",
+  "title": "Move On Up",
+  "dzArtist": "Curtis Mayfield",
+  "dzTitle": "Move on Up (Extended Version)",
+  "album": "Curtis (Expanded Edition)",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -16.1
+  }
+ },
+ "Nancy Sinatra - These Boots Are Made for Walkin'": {
+  "id": 71323824,
+  "artist": "Nancy Sinatra",
+  "title": "These Boots Are Made for Walkin'",
+  "dzArtist": "Nancy Sinatra",
+  "dzTitle": "These Boots Are Made for Walkin'",
+  "album": "Kid Stuff",
+  "vol": {
+   "first1s": -17.6,
+   "first3s": -17.4
+  }
+ },
+ "The Cure - Just Like Heaven": {
+  "id": 1143636,
+  "artist": "The Cure",
+  "title": "Just Like Heaven",
+  "dzArtist": "The Cure",
+  "dzTitle": "Just Like Heaven",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -10.7
+  }
+ },
+ "KC and the Sunshine Band - That's the Way (I Like It)": {
+  "id": 3151321,
+  "artist": "KC and the Sunshine Band",
+  "title": "That's the Way (I Like It)",
+  "dzArtist": "Kc & The Sunshine Band",
+  "dzTitle": "That's the Way (I Like It)",
+  "album": "The Best of KC & the Sunshine Band",
+  "vol": {
+   "first1s": -16.1,
+   "first3s": -15.5
+  }
+ },
+ "Björk - Army of Me": {
+  "id": 2629694162,
+  "artist": "Björk",
+  "title": "Army of Me",
+  "dzArtist": "Björk",
+  "dzTitle": "Army Of Me",
+  "album": "Post",
+  "vol": {
+   "first1s": -28.8,
+   "first3s": -24.6
+  }
+ },
+ "Scorpions - Rock You Like a Hurricane": {
+  "id": 3807039752,
+  "artist": "Scorpions",
+  "title": "Rock You Like a Hurricane",
+  "dzArtist": "Scorpions",
+  "dzTitle": "Rock You Like a Hurricane (Remastered 2015)",
+  "album": "Love At First Sting",
+  "vol": {
+   "first1s": -10.8,
+   "first3s": -10.3
+  }
+ },
+ "Las Ketchup - Aserejé": {
+  "id": 578032122,
+  "artist": "Las Ketchup",
+  "title": "Aserejé",
+  "dzArtist": "Las Ketchup",
+  "dzTitle": "Aserejé (2018 Radio Mix)",
+  "album": "Aserejé (2018 Radio Mix)",
+  "vol": {
+   "first1s": -8.2,
+   "first3s": -8.8
+  }
+ },
+ "Scooter - How Much Is the Fish?": {
+  "id": 2168791217,
+  "artist": "Scooter",
+  "title": "How Much Is the Fish?",
+  "dzArtist": "Scooter",
+  "dzTitle": "How Much Is The Fish?",
+  "album": "20 Years Of Hardcore (Remastered)",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -14.6
+  }
+ },
+ "AC/DC - Highway to Hell": {
+  "id": 92719900,
+  "artist": "AC/DC",
+  "title": "Highway to Hell",
+  "dzArtist": "AC/DC",
+  "dzTitle": "Highway to Hell",
+  "album": "Highway to Hell",
+  "vol": {
+   "first1s": -13.7,
+   "first3s": -12.8
+  }
+ },
+ "Madness - Our House": {
+  "id": 3069973981,
+  "artist": "Madness",
+  "title": "Our House",
+  "dzArtist": "Madness",
+  "dzTitle": "Our House",
+  "album": "A Guided Tour of Madness",
+  "vol": {
+   "first1s": -11.7,
+   "first3s": -11.8
+  }
+ },
+ "Lenny Kravitz - Are You Gonna Go My Way": {
+  "id": 3107395,
+  "artist": "Lenny Kravitz",
+  "title": "Are You Gonna Go My Way",
+  "dzArtist": "Lenny Kravitz",
+  "dzTitle": "Are You Gonna Go My Way",
+  "album": "Are You Gonna Go My Way",
+  "vol": {
+   "first1s": -16,
+   "first3s": -16.1
+  }
+ },
+ "Simple Minds - Don't You (Forget About Me)": {
+  "id": 3158150,
+  "artist": "Simple Minds",
+  "title": "Don't You (Forget About Me)",
+  "dzArtist": "Simple Minds",
+  "dzTitle": "Don't You (Forget About Me) (2001 Remastered Version)",
+  "album": "Driving",
+  "vol": {
+   "first1s": -17.3,
+   "first3s": -17.1
+  }
+ },
+ "Blur - Song 2": {
+  "id": 3102130,
+  "artist": "Blur",
+  "title": "Song 2",
+  "dzArtist": "Blur",
+  "dzTitle": "Song 2",
+  "album": "Blur: The Best Of",
+  "vol": {
+   "first1s": -10.8,
+   "first3s": -11
+  }
+ },
+ "Eddy Grant - Electric Avenue": {
+  "id": 2542092631,
+  "artist": "Eddy Grant",
+  "title": "Electric Avenue",
+  "dzArtist": "Eddy Grant",
+  "dzTitle": "Electric Avenue",
+  "album": "Killer On The Rampage",
+  "vol": {
+   "first1s": -19.2,
+   "first3s": -18.9
+  }
+ },
+ "A Tribe Called Quest - Can I Kick It?": {
+  "id": 3311319751,
+  "artist": "A Tribe Called Quest",
+  "title": "Can I Kick It?",
+  "dzArtist": "A Tribe Called Quest",
+  "dzTitle": "Can I Kick It?",
+  "album": "People's Instinctive Travels and the Paths of Rhythm (25th Anniversary Edition)",
+  "vol": {
+   "first1s": -11.4,
+   "first3s": -11.2
+  }
+ },
+ "Hot Chocolate - You Sexy Thing": {
+  "id": 3851861,
+  "artist": "Hot Chocolate",
+  "title": "You Sexy Thing",
+  "dzArtist": "Hot Chocolate",
+  "dzTitle": "You Sexy Thing (7'' Version)",
+  "album": "Hot Chocolate",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -12.6
+  }
+ },
+ "Twisted Sister - We're Not Gonna Take It": {
+  "id": 3803466302,
+  "artist": "Twisted Sister",
+  "title": "We're Not Gonna Take It",
+  "dzArtist": "Twisted Sister",
+  "dzTitle": "We're Not Gonna Take It",
+  "album": "Stay Hungry",
+  "vol": {
+   "first1s": -12.7,
+   "first3s": -12.5
+  }
+ },
+ "Billie Eilish - bad guy": {
+  "id": 655095912,
+  "artist": "Billie Eilish",
+  "title": "bad guy",
+  "dzArtist": "Billie Eilish",
+  "dzTitle": "bad guy",
+  "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+  "vol": {
+   "first1s": -10.8,
+   "first3s": -10.9
+  }
+ },
+ "Nena - 99 Luftballons": {
+  "id": 3786206112,
+  "artist": "Nena",
+  "title": "99 Luftballons",
+  "dzArtist": "Nena",
+  "dzTitle": "99 Luftballons",
+  "album": "99 Luftballons",
+  "vol": {
+   "first1s": -23.5,
+   "first3s": -22.7
+  }
+ },
+ "Daddy Yankee - Gasolina": {
+  "id": 3165861441,
+  "artist": "Daddy Yankee",
+  "title": "Gasolina",
+  "dzArtist": "Daddy Yankee",
+  "dzTitle": "Gasolina",
+  "album": "Barrio Fino (Bonus Track Version)",
+  "vol": {
+   "first1s": -12.7,
+   "first3s": -13.4
+  }
+ },
+ "Travis Scott - SICKO MODE": {
+  "id": 536421002,
+  "artist": "Travis Scott",
+  "title": "SICKO MODE",
+  "dzArtist": "Travis Scott",
+  "dzTitle": "SICKO MODE",
+  "album": "ASTROWORLD",
+  "vol": {
+   "first1s": -12.6,
+   "first3s": -13.7
+  }
+ },
+ "The Weeknd - Blinding Lights": {
+  "id": 908604612,
+  "artist": "The Weeknd",
+  "title": "Blinding Lights",
+  "dzArtist": "The Weeknd",
+  "dzTitle": "Blinding Lights",
+  "album": "After Hours",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -9.6
+  }
+ },
+ "Michael Sembello - Maniac": {
+  "id": 540168502,
+  "artist": "Michael Sembello",
+  "title": "Maniac",
+  "dzArtist": "Michael Sembello",
+  "dzTitle": "Maniac",
+  "album": "Flashdance (Original Soundtrack From The Motion Picture)",
+  "vol": {
+   "first1s": -19.5,
+   "first3s": -18.8
+  }
+ },
+ "T. Rex - Get It On": {
+  "id": 25003811,
+  "artist": "T. Rex",
+  "title": "Get It On",
+  "dzArtist": "T. Rex",
+  "dzTitle": "Get It On",
+  "album": "Electric Warrior",
+  "vol": {
+   "first1s": -11.2,
+   "first3s": -10.8
+  }
+ },
+ "The Jimi Hendrix Experience - Purple Haze": {
+  "id": 4952885,
+  "artist": "The Jimi Hendrix Experience",
+  "title": "Purple Haze",
+  "dzArtist": "Jimi Hendrix",
+  "dzTitle": "Purple Haze",
+  "album": "Experience Hendrix: The Best Of Jimi Hendrix",
+  "vol": {
+   "first1s": -13.7,
+   "first3s": -13.3
+  }
+ },
+ "Crowded House - Don't Dream It's Over": {
+  "id": 133577580,
+  "artist": "Crowded House",
+  "title": "Don't Dream It's Over",
+  "dzArtist": "Crowded House",
+  "dzTitle": "Don't Dream It's Over",
+  "album": "Crowded House",
+  "vol": {
+   "first1s": -22.6,
+   "first3s": -22.5
+  }
+ },
+ "DMX - X Gon' Give It to Ya": {
+  "id": 2251072,
+  "artist": "DMX",
+  "title": "X Gon' Give It to Ya",
+  "dzArtist": "DMX",
+  "dzTitle": "X Gon' Give It To Ya",
+  "album": "Cradle 2 The Grave",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -8
+  }
+ },
+ "Spin Doctors - Two Princes": {
+  "id": 831294,
+  "artist": "Spin Doctors",
+  "title": "Two Princes",
+  "dzArtist": "Spin Doctors",
+  "dzTitle": "Two Princes",
+  "album": "Just Go Ahead Now: A Retrospective",
+  "vol": {
+   "first1s": -14,
+   "first3s": -14.1
+  }
+ },
+ "Nina Simone - Feeling Good": {
+  "id": 709830092,
+  "artist": "Nina Simone",
+  "title": "Feeling Good",
+  "dzArtist": "Nina Simone",
+  "dzTitle": "Feeling Good",
+  "album": "Feeling Good: The Very Best Of Nina Simone",
+  "vol": {
+   "first1s": -18.3,
+   "first3s": -18.5
+  }
+ },
+ "Miley Cyrus - Flowers": {
+  "id": 2105158337,
+  "artist": "Miley Cyrus",
+  "title": "Flowers",
+  "dzArtist": "Miley Cyrus",
+  "dzTitle": "Flowers",
+  "album": "Flowers",
+  "vol": {
+   "first1s": -14.5,
+   "first3s": -14.1
+  }
+ },
+ "Run-DMC - It's Tricky": {
+  "id": 994699,
+  "artist": "Run-DMC",
+  "title": "It's Tricky",
+  "dzArtist": "Run-DMC",
+  "dzTitle": "It's Tricky",
+  "album": "RUN DMC \"High Profile: The Original Rhymes\"",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -14.2
+  }
+ },
+ "Tove Lo - Habits (Stay High)": {
+  "id": 84669141,
+  "artist": "Tove Lo",
+  "title": "Habits (Stay High)",
+  "dzArtist": "Tove Lo",
+  "dzTitle": "Habits (Stay High)",
+  "album": "Queen Of The Clouds",
+  "vol": {
+   "first1s": -8.2,
+   "first3s": -7.9
+  }
+ },
+ "Usher - Yeah!": {
+  "id": 13783449,
+  "artist": "Usher",
+  "title": "Yeah!",
+  "dzArtist": "Usher",
+  "dzTitle": "Yeah! (feat. Lil Jon & Ludacris)",
+  "album": "Confessions (Expanded Edition)",
+  "vol": {
+   "first1s": -9.2,
+   "first3s": -9.2
+  }
+ },
+ "Fugees - Killing Me Softly with His Song": {
+  "id": 869548,
+  "artist": "Fugees",
+  "title": "Killing Me Softly with His Song",
+  "dzArtist": "Fugees",
+  "dzTitle": "Killing Me Softly With His Song",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -16.1
+  }
+ },
+ "Willie Nelson - On the Road Again": {
+  "id": 72789516,
+  "artist": "Willie Nelson",
+  "title": "On the Road Again",
+  "dzArtist": "Willie Nelson",
+  "dzTitle": "On the Road Again",
+  "album": "Willie Nelson The Collection",
+  "vol": {
+   "first1s": -16.5,
+   "first3s": -16
+  }
+ },
+ "Chuck Berry - Johnny B. Goode": {
+  "id": 2689636,
+  "artist": "Chuck Berry",
+  "title": "Johnny B. Goode",
+  "dzArtist": "Chuck Berry",
+  "dzTitle": "Johnny B. Goode",
+  "album": "Chuck Berry",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.8
+  }
+ },
+ "Olivia Rodrigo - good 4 u": {
+  "id": 1378342622,
+  "artist": "Olivia Rodrigo",
+  "title": "good 4 u",
+  "dzArtist": "Olivia Rodrigo",
+  "dzTitle": "good 4 u",
+  "album": "SOUR",
+  "vol": {
+   "first1s": -9.1,
+   "first3s": -9
+  }
+ },
+ "Jerry Lee Lewis - Great Balls of Fire": {
+  "id": 105121570,
+  "artist": "Jerry Lee Lewis",
+  "title": "Great Balls of Fire",
+  "dzArtist": "Jerry Lee Lewis",
+  "dzTitle": "Great Balls of Fire",
+  "album": "Up Through The Years 1956-1963",
+  "vol": {
+   "first1s": -16.5,
+   "first3s": -16.1
+  }
+ },
+ "The Rasmus - In the Shadows": {
+  "id": 61914316,
+  "artist": "The Rasmus",
+  "title": "In the Shadows",
+  "dzArtist": "The Rasmus",
+  "dzTitle": "In the Shadows",
+  "album": "Dead Letters",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -9.7
+  }
+ },
+ "Kyu Sakamoto - Sukiyaki": {
+  "id": 688445922,
+  "artist": "Kyu Sakamoto",
+  "title": "Sukiyaki",
+  "dzArtist": "Kyu Sakamoto",
+  "dzTitle": "Sukiyaki",
+  "album": "Sukiyaki　",
+  "vol": {
+   "first1s": -15.4,
+   "first3s": -15.3
+  }
+ },
+ "The Hives - Hate to Say I Told You So": {
+  "id": 378310131,
+  "artist": "The Hives",
+  "title": "Hate to Say I Told You So",
+  "dzArtist": "The Hives",
+  "dzTitle": "Hate To Say I Told You So",
+  "album": "Your New Favourite Band",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -9.9
+  }
+ },
+ "Coolio - Gangsta's Paradise": {
+  "id": 1584416372,
+  "artist": "Coolio",
+  "title": "Gangsta's Paradise",
+  "dzArtist": "Coolio",
+  "dzTitle": "Gangsta's Paradise",
+  "album": "Gangsta's Paradise",
+  "vol": {
+   "first1s": -15.9,
+   "first3s": -18.8
+  }
+ },
+ "Gotye - Somebody That I Used to Know": {
+  "id": 14993990,
+  "artist": "Gotye",
+  "title": "Somebody That I Used to Know",
+  "dzArtist": "Gotye",
+  "dzTitle": "Somebody That I Used To Know",
+  "album": "Making Mirrors",
+  "vol": {
+   "first1s": -13,
+   "first3s": -15.7
+  }
+ },
+ "Bad Bunny - Me Porto Bonito": {
+  "id": 1741494307,
+  "artist": "Bad Bunny",
+  "title": "Me Porto Bonito",
+  "dzArtist": "Bad Bunny",
+  "dzTitle": "Me Porto Bonito",
+  "album": "Un Verano Sin Ti",
+  "vol": {
+   "first1s": -21.8,
+   "first3s": -23
+  }
+ },
+ "Eminem - Without Me": {
+  "id": 916424,
+  "artist": "Eminem",
+  "title": "Without Me",
+  "dzArtist": "Eminem",
+  "dzTitle": "Without Me",
+  "album": "The Eminem Show",
+  "vol": {
+   "first1s": -10.7,
+   "first3s": -10.4
+  }
+ },
+ "Sia - Chandelier": {
+  "id": 79587580,
+  "artist": "Sia",
+  "title": "Chandelier",
+  "dzArtist": "Sia",
+  "dzTitle": "Chandelier",
+  "album": "1000 Forms Of Fear",
+  "vol": {
+   "first1s": -7.7,
+   "first3s": -7.3
+  }
+ },
+ "A.R. Rahman - Jai Ho! (You Are My Destiny)": {
+  "id": 2947119,
+  "artist": "A.R. Rahman",
+  "title": "Jai Ho! (You Are My Destiny)",
+  "dzArtist": "A. R. Rahman",
+  "dzTitle": "Jai Ho! (You Are My Destiny)",
+  "album": "Jai Ho! (You Are My Destiny)",
+  "vol": {
+   "first1s": -12.2,
+   "first3s": -11.8
+  }
+ },
+ "Mark Morrison - Return of the Mack": {
+  "id": 703748,
+  "artist": "Mark Morrison",
+  "title": "Return of the Mack",
+  "dzArtist": "Mark Morrison",
+  "dzTitle": "Return of the Mack",
+  "album": "Return of the Mack",
+  "vol": {
+   "first1s": -11,
+   "first3s": -10.3
+  }
+ },
+ "Beastie Boys - (You Gotta) Fight for Your Right (To Party!)": {
+  "id": 3119537,
+  "artist": "Beastie Boys",
+  "title": "(You Gotta) Fight for Your Right (To Party!)",
+  "dzArtist": "Beastie Boys",
+  "dzTitle": "(You Gotta) Fight For Your Right (To Party!)",
+  "album": "Solid Gold Hits",
+  "vol": {
+   "first1s": -11.5,
+   "first3s": -11.8
+  }
+ },
+ "Cream - Sunshine of Your Love": {
+  "id": 1175615,
+  "artist": "Cream",
+  "title": "Sunshine of Your Love",
+  "dzArtist": "Cream",
+  "dzTitle": "Sunshine Of Your Love",
+  "album": "The Cream Of Clapton",
+  "vol": {
+   "first1s": -18.3,
+   "first3s": -18.2
+  }
+ },
+ "Blue Öyster Cult - (Don't Fear) The Reaper": {
+  "id": 82692320,
+  "artist": "Blue Öyster Cult",
+  "title": "(Don't Fear) The Reaper",
+  "dzArtist": "Blue Öyster Cult",
+  "dzTitle": "(Don't Fear) The Reaper",
+  "album": "The Essential Blue Öyster Cult",
+  "vol": {
+   "first1s": -12.4,
+   "first3s": -12.6
+  }
+ },
+ "Sum 41 - Fat Lip": {
+  "id": 1125079,
+  "artist": "Sum 41",
+  "title": "Fat Lip",
+  "dzArtist": "Sum 41",
+  "dzTitle": "Fat Lip",
+  "album": "All Killer, No Filler",
+  "vol": {
+   "first1s": -9.4,
+   "first3s": -9.5
+  }
+ },
+ "Robert Miles - Children": {
+  "id": 91348522,
+  "artist": "Robert Miles",
+  "title": "Children",
+  "dzArtist": "Robert Miles",
+  "dzTitle": "Children",
+  "album": "2gether 90 (Années 90)",
+  "vol": {
+   "first1s": -24.7,
+   "first3s": -21.7
+  }
+ },
+ "The Black Keys - Lonely Boy": {
+  "id": 14932098,
+  "artist": "The Black Keys",
+  "title": "Lonely Boy",
+  "dzArtist": "The Black Keys",
+  "dzTitle": "Lonely Boy",
+  "album": "El Camino",
+  "vol": {
+   "first1s": -14,
+   "first3s": -13.8
+  }
+ },
+ "Steppenwolf - Born to Be Wild": {
+  "id": 540202122,
+  "artist": "Steppenwolf",
+  "title": "Born to Be Wild",
+  "dzArtist": "Steppenwolf",
+  "dzTitle": "Born To Be Wild",
+  "album": "Born To Be Wild (Best Of....)",
+  "vol": {
+   "first1s": -20,
+   "first3s": -18.4
+  }
+ },
+ "Blondie - Heart of Glass": {
+  "id": 3121608,
+  "artist": "Blondie",
+  "title": "Heart of Glass",
+  "dzArtist": "Blondie",
+  "dzTitle": "Heart Of Glass (Single Version / Remastered)",
+  "album": "Heart Of Glass",
+  "vol": {
+   "first1s": -14.8,
+   "first3s": -14.2
+  }
+ },
+ "David Guetta - Titanium": {
+  "id": 62847142,
+  "artist": "David Guetta",
+  "title": "Titanium",
+  "dzArtist": "David Guetta",
+  "dzTitle": "Titanium (feat. Sia)",
+  "album": "Nothing but the Beat (Ultimate Edition)",
+  "vol": {
+   "first1s": -10.6,
+   "first3s": -10.7
+  }
+ },
+ "Dion - The Wanderer": {
+  "id": 3121437,
+  "artist": "Dion",
+  "title": "The Wanderer",
+  "dzArtist": "Dion",
+  "dzTitle": "The Wanderer",
+  "album": "The Best Of Dion & The Belmonts",
+  "vol": {
+   "first1s": -19.9,
+   "first3s": -19.4
+  }
+ },
+ "Dr. Dre - Still D.R.E.": {
+  "id": 128743581,
+  "artist": "Dr. Dre",
+  "title": "Still D.R.E.",
+  "dzArtist": "Dr. Dre",
+  "dzTitle": "Still D.R.E.",
+  "album": "2001",
+  "vol": {
+   "first1s": -12.1,
+   "first3s": -11.5
+  }
+ },
+ "Desireless - Voyage, voyage": {
+  "id": 4298172,
+  "artist": "Desireless",
+  "title": "Voyage, voyage",
+  "dzArtist": "Desireless",
+  "dzTitle": "Voyage voyage",
+  "album": "François",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -12.9
+  }
+ },
+ "Imagine Dragons - Radioactive": {
+  "id": 63510358,
+  "artist": "Imagine Dragons",
+  "title": "Radioactive",
+  "dzArtist": "Imagine Dragons",
+  "dzTitle": "Radioactive",
+  "album": "Night Visions",
+  "vol": {
+   "first1s": -9.4,
+   "first3s": -8.2
+  }
+ },
+ "Pulp - Common People": {
+  "id": 910074,
+  "artist": "Pulp",
+  "title": "Common People",
+  "dzArtist": "Pulp",
+  "dzTitle": "Common People (Full Length Version)",
+  "album": "Different Class / Deluxe Edition",
+  "vol": {
+   "first1s": -15.1,
+   "first3s": -15.6
+  }
+ },
+ "Ariana Grande - 7 rings": {
+  "id": 629899842,
+  "artist": "Ariana Grande",
+  "title": "7 rings",
+  "dzArtist": "Ariana Grande",
+  "dzTitle": "7 rings",
+  "album": "thank u, next",
+  "vol": {
+   "first1s": -9.4,
+   "first3s": -10.6
+  }
+ },
+ "The Doors - Light My Fire": {
+  "id": 3614129,
+  "artist": "The Doors",
+  "title": "Light My Fire",
+  "dzArtist": "The Doors",
+  "dzTitle": "Light My Fire",
+  "album": "The Doors",
+  "vol": {
+   "first1s": -13.8,
+   "first3s": -13.2
+  }
+ },
+ "MC Hammer - U Can't Touch This": {
+  "id": 3136389,
+  "artist": "MC Hammer",
+  "title": "U Can't Touch This",
+  "dzArtist": "MC Hammer",
+  "dzTitle": "U Can't Touch This",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -13.3,
+   "first3s": -14
+  }
+ },
+ "Fall Out Boy - Sugar, We're Goin Down": {
+  "id": 1138247,
+  "artist": "Fall Out Boy",
+  "title": "Sugar, We're Goin Down",
+  "dzArtist": "Fall Out Boy",
+  "dzTitle": "Sugar, We're Goin Down",
+  "album": "From Under The Cork Tree",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -11.7
+  }
+ },
+ "Kim Carnes - Bette Davis Eyes": {
+  "id": 3153065,
+  "artist": "Kim Carnes",
+  "title": "Bette Davis Eyes",
+  "dzArtist": "Kim Carnes",
+  "dzTitle": "Bette Davis Eyes",
+  "album": "Gypsy Honeymoon: The Best Of Kim Carnes",
+  "vol": {
+   "first1s": -16.3,
+   "first3s": -17
+  }
+ },
+ "Mumford & Sons - Little Lion Man": {
+  "id": 4307640,
+  "artist": "Mumford & Sons",
+  "title": "Little Lion Man",
+  "dzArtist": "Mumford & Sons",
+  "dzTitle": "Little Lion Man",
+  "album": "Sigh No More",
+  "vol": {
+   "first1s": -18.3,
+   "first3s": -18.2
+  }
+ },
+ "Flo Rida - Low": {
+  "id": 717358,
+  "artist": "Flo Rida",
+  "title": "Low",
+  "dzArtist": "Flo Rida",
+  "dzTitle": "Low (feat. T-Pain)",
+  "album": "Low (feat. T-Pain)",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -9.8
+  }
+ },
+ "Tracy Chapman - Fast Car": {
+  "id": 2271563,
+  "artist": "Tracy Chapman",
+  "title": "Fast Car",
+  "dzArtist": "Tracy Chapman",
+  "dzTitle": "Fast Car",
+  "album": "Tracy Chapman",
+  "vol": {
+   "first1s": -25.1,
+   "first3s": -24.4
+  }
+ },
+ "Gnarls Barkley - Crazy": {
+  "id": 2794160,
+  "artist": "Gnarls Barkley",
+  "title": "Crazy",
+  "dzArtist": "Gnarls Barkley",
+  "dzTitle": "Crazy",
+  "album": "St. Elsewhere",
+  "vol": {
+   "first1s": -10.2,
+   "first3s": -9.3
+  }
+ },
+ "Dire Straits - Sultans of Swing": {
+  "id": 2263033,
+  "artist": "Dire Straits",
+  "title": "Sultans of Swing",
+  "dzArtist": "Dire Straits",
+  "dzTitle": "Sultans Of Swing",
+  "album": "Dire Straits",
+  "vol": {
+   "first1s": -17.6,
+   "first3s": -16.5
+  }
+ },
+ "Creedence Clearwater Revival - Fortunate Son": {
+  "id": 883648,
+  "artist": "Creedence Clearwater Revival",
+  "title": "Fortunate Son",
+  "dzArtist": "Creedence Clearwater Revival",
+  "dzTitle": "Fortunate Son",
+  "album": "Creedence Clearwater Revival - Best Of",
+  "vol": {
+   "first1s": -11.2,
+   "first3s": -11.4
+  }
+ },
+ "Opus - Live Is Life": {
+  "id": 873727,
+  "artist": "Opus",
+  "title": "Live Is Life",
+  "dzArtist": "Opus",
+  "dzTitle": "Live Is Life (Rock Version 2008)",
+  "album": "Back to Future",
+  "vol": {
+   "first1s": -10.6,
+   "first3s": -11.2
+  }
+ },
+ "Glass Animals - Heat Waves": {
+  "id": 1040154662,
+  "artist": "Glass Animals",
+  "title": "Heat Waves",
+  "dzArtist": "Glass Animals",
+  "dzTitle": "Heat Waves",
+  "album": "Dreamland",
+  "vol": {
+   "first1s": -8.9,
+   "first3s": -7.5
+  }
+ },
+ "Mariah Carey - Fantasy": {
+  "id": 1013792,
+  "artist": "Mariah Carey",
+  "title": "Fantasy",
+  "dzArtist": "Mariah Carey",
+  "dzTitle": "Fantasy",
+  "album": "Daydream",
+  "vol": {
+   "first1s": -16.5,
+   "first3s": -15.1
+  }
+ },
+ "Train - Hey, Soul Sister": {
+  "id": 563683852,
+  "artist": "Train",
+  "title": "Hey, Soul Sister",
+  "dzArtist": "Train",
+  "dzTitle": "Hey, Soul Sister",
+  "album": "Save Me, San Francisco (Golden Gate Edition)",
+  "vol": {
+   "first1s": -13.6,
+   "first3s": -13.7
+  }
+ },
+ "Soft Cell - Tainted Love": {
+  "id": 1173622,
+  "artist": "Soft Cell",
+  "title": "Tainted Love",
+  "dzArtist": "Soft Cell",
+  "dzTitle": "Tainted Love",
+  "album": "The Very Best Of Soft Cell",
+  "vol": {
+   "first1s": -11.9,
+   "first3s": -11.6
+  }
+ },
+ "Vengaboys - We Like to Party! (The Vengabus)": {
+  "id": 1802244617,
+  "artist": "Vengaboys",
+  "title": "We Like to Party! (The Vengabus)",
+  "dzArtist": "Vengaboys",
+  "dzTitle": "We Like To Party! (The Vengabus)",
+  "album": "The Party Album!",
+  "vol": {
+   "first1s": -10.1,
+   "first3s": -9.5
+  }
+ },
+ "Black Sabbath - Paranoid": {
+  "id": 3788156052,
+  "artist": "Black Sabbath",
+  "title": "Paranoid",
+  "dzArtist": "Black Sabbath",
+  "dzTitle": "Paranoid (Remastered 2009)",
+  "album": "Paranoid",
+  "vol": {
+   "first1s": -14.5,
+   "first3s": -14.1
+  }
+ },
+ "Will Smith - Gettin' Jiggy Wit It": {
+  "id": 626418,
+  "artist": "Will Smith",
+  "title": "Gettin' Jiggy Wit It",
+  "dzArtist": "Will Smith",
+  "dzTitle": "Gettin' Jiggy Wit It",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -12.3
+  }
+ },
+ "Kings of Leon - Sex on Fire": {
+  "id": 15531170,
+  "artist": "Kings of Leon",
+  "title": "Sex on Fire",
+  "dzArtist": "Kings of Leon",
+  "dzTitle": "Sex on Fire",
+  "album": "Only By The Night",
+  "vol": {
+   "first1s": -10.8,
+   "first3s": -11
+  }
+ },
+ "Youssou N'Dour - 7 Seconds": {
+  "id": 1015065,
+  "artist": "Youssou N'Dour",
+  "title": "7 Seconds",
+  "dzArtist": "Youssou N'Dour",
+  "dzTitle": "7 Seconds (feat. Neneh Cherry)",
+  "album": "The Guide (Wommat)",
+  "vol": {
+   "first1s": -15,
+   "first3s": -14.9
+  }
+ },
+ "OneRepublic - Counting Stars": {
+  "id": 78527795,
+  "artist": "OneRepublic",
+  "title": "Counting Stars",
+  "dzArtist": "OneRepublic",
+  "dzTitle": "Counting Stars",
+  "album": "Native",
+  "vol": {
+   "first1s": -11.5,
+   "first3s": -11.6
+  }
+ },
+ "New Radicals - You Get What You Give": {
+  "id": 2441438,
+  "artist": "New Radicals",
+  "title": "You Get What You Give",
+  "dzArtist": "New Radicals",
+  "dzTitle": "You Get What You Give",
+  "album": "Maybe You've Been Brainwashed Too",
+  "vol": {
+   "first1s": -13.8,
+   "first3s": -13.4
+  }
+ },
+ "The Smiths - This Charming Man": {
+  "id": 5093604,
+  "artist": "The Smiths",
+  "title": "This Charming Man",
+  "dzArtist": "The Smiths",
+  "dzTitle": "This Charming Man (Single Version; 2008 Remaster)",
+  "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
+  "vol": {
+   "first1s": -13.5,
+   "first3s": -13.2
+  }
+ },
+ "Jackie Wilson - (Your Love Keeps Lifting Me) Higher and Higher": {
+  "id": 116860346,
+  "artist": "Jackie Wilson",
+  "title": "(Your Love Keeps Lifting Me) Higher and Higher",
+  "dzArtist": "Jackie Wilson",
+  "dzTitle": "(Your Love Keeps Lifting Me) Higher & Higher",
+  "album": "Higher And Higher",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -14.4
+  }
+ },
+ "Chumbawamba - Tubthumping": {
+  "id": 3154917,
+  "artist": "Chumbawamba",
+  "title": "Tubthumping",
+  "dzArtist": "Chumbawamba",
+  "dzTitle": "Tubthumping",
+  "album": "Tubthumper",
+  "vol": {
+   "first1s": -11.7,
+   "first3s": -11.8
+  }
+ },
+ "Rema - Calm Down": {
+  "id": 1873297197,
+  "artist": "Rema",
+  "title": "Calm Down",
+  "dzArtist": "Rema",
+  "dzTitle": "Calm Down",
+  "album": "Calm Down",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -9.7
+  }
+ },
+ "Snoop Dogg - Drop It Like It's Hot": {
+  "id": 429125352,
+  "artist": "Snoop Dogg",
+  "title": "Drop It Like It's Hot",
+  "dzArtist": "Snoop Dogg",
+  "dzTitle": "Drop It Like It's Hot",
+  "album": "Hip Hop 2000",
+  "vol": {
+   "first1s": -11.8,
+   "first3s": -11
+  }
+ },
+ "Cher - Believe": {
+  "id": 786717,
+  "artist": "Cher",
+  "title": "Believe",
+  "dzArtist": "Cher",
+  "dzTitle": "Believe",
+  "album": "Believe",
+  "vol": {
+   "first1s": -13.8,
+   "first3s": -13.8
+  }
+ },
+ "Sabrina Carpenter - Espresso": {
+  "id": 2743578151,
+  "artist": "Sabrina Carpenter",
+  "title": "Espresso",
+  "dzArtist": "Sabrina Carpenter",
+  "dzTitle": "Espresso",
+  "album": "Espresso",
+  "vol": {
+   "first1s": -11,
+   "first3s": -10.2
+  }
+ },
+ "The Jackson 5 - ABC": {
+  "id": 920082,
+  "artist": "The Jackson 5",
+  "title": "ABC",
+  "dzArtist": "Jackson 5",
+  "dzTitle": "ABC",
+  "album": "The Ultimate Collection: Jackson 5",
+  "vol": {
+   "first1s": -15.4,
+   "first3s": -15
+  }
+ },
+ "The Police - Every Breath You Take": {
+  "id": 2525864,
+  "artist": "The Police",
+  "title": "Every Breath You Take",
+  "dzArtist": "The Police",
+  "dzTitle": "Every Breath You Take",
+  "album": "The Very Best Of Sting And The Police",
+  "vol": {
+   "first1s": -17.1,
+   "first3s": -15.3
+  }
+ },
+ "Edwin Starr - War": {
+  "id": 646312932,
+  "artist": "Edwin Starr",
+  "title": "War",
+  "dzArtist": "Edwin Starr",
+  "dzTitle": "War",
+  "album": "War And Peace",
+  "vol": {
+   "first1s": -18.3,
+   "first3s": -19.2
+  }
+ },
+ "Pearl Jam - Alive": {
+  "id": 7675130,
+  "artist": "Pearl Jam",
+  "title": "Alive",
+  "dzArtist": "Pearl Jam",
+  "dzTitle": "Alive",
+  "album": "Ten",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -14.6
+  }
+ },
+ "Commodores - Brick House": {
+  "id": 1119126,
+  "artist": "Commodores",
+  "title": "Brick House",
+  "dzArtist": "Commodores",
+  "dzTitle": "Brick House",
+  "album": "The Very Best Of The Commodores",
+  "vol": {
+   "first1s": -17.9,
+   "first3s": -18.9
+  }
+ },
+ "Fats Domino - Blueberry Hill": {
+  "id": 3092103,
+  "artist": "Fats Domino",
+  "title": "Blueberry Hill",
+  "dzArtist": "Fats Domino",
+  "dzTitle": "Blueberry Hill",
+  "album": "Essential",
+  "vol": {
+   "first1s": -17.1,
+   "first3s": -18.2
+  }
+ },
+ "Carole King - It's Too Late": {
+  "id": 119819702,
+  "artist": "Carole King",
+  "title": "It's Too Late",
+  "dzArtist": "Carole King",
+  "dzTitle": "It's Too Late",
+  "album": "Tapestry",
+  "vol": {
+   "first1s": -27,
+   "first3s": -22.6
+  }
+ },
+ "Lordi - Hard Rock Hallelujah": {
+  "id": 562246,
+  "artist": "Lordi",
+  "title": "Hard Rock Hallelujah",
+  "dzArtist": "Lordi",
+  "dzTitle": "Hard Rock Hallelujah",
+  "album": "Hard Rock Hallelujah",
+  "vol": {
+   "first1s": -14.8,
+   "first3s": -13.4
+  }
+ },
+ "Lou Reed - Walk on the Wild Side": {
+  "id": 97081744,
+  "artist": "Lou Reed",
+  "title": "Walk on the Wild Side",
+  "dzArtist": "Lou Reed",
+  "dzTitle": "Walk On the Wild Side",
+  "album": "Transformer",
+  "vol": {
+   "first1s": -26.2,
+   "first3s": -23
+  }
+ },
+ "Paramore - Misery Business": {
+  "id": 3829140,
+  "artist": "Paramore",
+  "title": "Misery Business",
+  "dzArtist": "Paramore",
+  "dzTitle": "Misery Business",
+  "album": "Riot!",
+  "vol": {
+   "first1s": -11,
+   "first3s": -10.3
+  }
+ },
+ "Khaled - Aïcha": {
+  "id": 921886,
+  "artist": "Khaled",
+  "title": "Aïcha",
+  "dzArtist": "Khaled",
+  "dzTitle": "Aïcha (Version Mixte)",
+  "album": "Sahra",
+  "vol": {
+   "first1s": -18.6,
+   "first3s": -19.7
+  }
+ },
+ "Lil Nas X - Old Town Road": {
+  "id": 699056262,
+  "artist": "Lil Nas X",
+  "title": "Old Town Road",
+  "dzArtist": "Lil Nas X",
+  "dzTitle": "Old Town Road",
+  "album": "7",
+  "vol": {
+   "first1s": -7.8,
+   "first3s": -8.1
+  }
+ },
+ "Boney M. - Rasputin": {
+  "id": 364962,
+  "artist": "Boney M.",
+  "title": "Rasputin",
+  "dzArtist": "Boney M.",
+  "dzTitle": "Rasputin",
+  "album": "Nightflight to Venus",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -13.5
+  }
+ },
+ "Basshunter - Now You're Gone": {
+  "id": 746387,
+  "artist": "Basshunter",
+  "title": "Now You're Gone",
+  "dzArtist": "Basshunter",
+  "dzTitle": "Now You're Gone (feat. DJ Mental Theos Bazzheadz) (Radio Edit)",
+  "album": "Now You're Gone",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -10.3
+  }
+ },
+ "Icona Pop - I Love It": {
+  "id": 54420921,
+  "artist": "Icona Pop",
+  "title": "I Love It",
+  "dzArtist": "Icona Pop",
+  "dzTitle": "I Love It (feat. Charli XCX) (Original Version)",
+  "album": "I Love It (feat. Charli XCX)",
+  "vol": {
+   "first1s": -7.9,
+   "first3s": -7.8
+  }
+ },
+ "Heart - Barracuda": {
+  "id": 1080638,
+  "artist": "Heart",
+  "title": "Barracuda",
+  "dzArtist": "Heart",
+  "dzTitle": "Barracuda",
+  "album": "Little Queen",
+  "vol": {
+   "first1s": -21.1,
+   "first3s": -20.2
+  }
+ },
+ "Foo Fighters - Everlong": {
+  "id": 4762041,
+  "artist": "Foo Fighters",
+  "title": "Everlong",
+  "dzArtist": "Foo Fighters",
+  "dzTitle": "Everlong",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -10.7,
+   "first3s": -10.4
+  }
+ },
+ "The Kinks - You Really Got Me": {
+  "id": 2319655705,
+  "artist": "The Kinks",
+  "title": "You Really Got Me",
+  "dzArtist": "Kinks",
+  "dzTitle": "You Really Got Me",
+  "album": "You Really Got Me - Kinks - Best",
+  "vol": {
+   "first1s": -27.8,
+   "first3s": -27.3
+  }
+ },
+ "Billy Ray Cyrus - Achy Breaky Heart": {
+  "id": 1179250352,
+  "artist": "Billy Ray Cyrus",
+  "title": "Achy Breaky Heart",
+  "dzArtist": "Billy Ray Cyrus",
+  "dzTitle": "Achy Breaky Heart",
+  "album": "Country Hits",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -13.6
+  }
+ },
+ "Genesis - Invisible Touch": {
+  "id": 14637100,
+  "artist": "Genesis",
+  "title": "Invisible Touch",
+  "dzArtist": "Genesis",
+  "dzTitle": "Invisible Touch (2007 Remaster)",
+  "album": "Invisible Touch (2007 Remaster)",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -14.7
+  }
+ },
+ "Elvis Presley - Jailhouse Rock": {
+  "id": 6596867,
+  "artist": "Elvis Presley",
+  "title": "Jailhouse Rock",
+  "dzArtist": "Elvis Presley",
+  "dzTitle": "Jailhouse Rock",
+  "album": "The Essential Elvis Presley 3.0",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -15.1
+  }
+ },
+ "James Blunt - You're Beautiful": {
+  "id": 2659940,
+  "artist": "James Blunt",
+  "title": "You're Beautiful",
+  "dzArtist": "James Blunt",
+  "dzTitle": "You're Beautiful",
+  "album": "Back to Bedlam",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -14.2
+  }
+ },
+ "Bobby Darin - Beyond the Sea": {
+  "id": 3613860,
+  "artist": "Bobby Darin",
+  "title": "Beyond the Sea",
+  "dzArtist": "Bobby Darin",
+  "dzTitle": "Beyond the Sea",
+  "album": "Sing & Swing with Bobby Darin",
+  "vol": {
+   "first1s": -11.7,
+   "first3s": -13.4
+  }
+ },
+ "Foster the People - Pumped Up Kicks": {
+  "id": 15546830,
+  "artist": "Foster the People",
+  "title": "Pumped Up Kicks",
+  "dzArtist": "Foster the People",
+  "dzTitle": "Pumped Up Kicks",
+  "album": "Torches",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -10.9
+  }
+ },
+ "Rockwell - Somebody's Watching Me": {
+  "id": 1484703292,
+  "artist": "Rockwell",
+  "title": "Somebody's Watching Me",
+  "dzArtist": "Rockwell",
+  "dzTitle": "Somebody's Watching Me",
+  "album": "Somebody's Watching Me",
+  "vol": {
+   "first1s": -19.3,
+   "first3s": -19.1
+  }
+ },
+ "Ini Kamoze - Here Comes the Hotstepper": {
+  "id": 13211888,
+  "artist": "Ini Kamoze",
+  "title": "Here Comes the Hotstepper",
+  "dzArtist": "Ini Kamoze",
+  "dzTitle": "Here Comes the Hotstepper (Heartical Mix)",
+  "album": "Here Comes The Hotstepper",
+  "vol": {
+   "first1s": -16,
+   "first3s": -14.9
+  }
+ },
+ "Swedish House Mafia - Don't You Worry Child": {
+  "id": 60842360,
+  "artist": "Swedish House Mafia",
+  "title": "Don't You Worry Child",
+  "dzArtist": "Swedish House Mafia",
+  "dzTitle": "Don't You Worry Child",
+  "album": "Don't You Worry Child",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -12.2
+  }
+ },
+ "The Righteous Brothers - You've Lost That Lovin' Feelin'": {
+  "id": 2534041,
+  "artist": "The Righteous Brothers",
+  "title": "You've Lost That Lovin' Feelin'",
+  "dzArtist": "The Righteous Brothers",
+  "dzTitle": "You've Lost That Lovin' Feelin' (Single Version)",
+  "album": "You've Lost That Lovin' Feelin'",
+  "vol": {
+   "first1s": -15.3,
+   "first3s": -16.4
+  }
+ },
+ "Justice - D.A.N.C.E.": {
+  "id": 10284909,
+  "artist": "Justice",
+  "title": "D.A.N.C.E.",
+  "dzArtist": "Justice",
+  "dzTitle": "D.A.N.C.E.",
+  "album": "Justice",
+  "vol": {
+   "first1s": -11.3,
+   "first3s": -10.5
+  }
+ },
+ "Tones And I - Dance Monkey": {
+  "id": 739870792,
+  "artist": "Tones And I",
+  "title": "Dance Monkey",
+  "dzArtist": "Tones and I",
+  "dzTitle": "Dance Monkey",
+  "album": "The Kids Are Coming",
+  "vol": {
+   "first1s": -19.9,
+   "first3s": -13.5
+  }
+ },
+ "Depeche Mode - Just Can't Get Enough": {
+  "id": 68513610,
+  "artist": "Depeche Mode",
+  "title": "Just Can't Get Enough",
+  "dzArtist": "Depeche Mode",
+  "dzTitle": "Just Can't Get Enough",
+  "album": "The Best of Depeche Mode, Vol. 1 (Deluxe)",
+  "vol": {
+   "first1s": -13.5,
+   "first3s": -14
+  }
+ },
+ "Pharrell Williams - Happy": {
+  "id": 394338442,
+  "artist": "Pharrell Williams",
+  "title": "Happy",
+  "dzArtist": "Pharrell Williams",
+  "dzTitle": "Happy",
+  "album": "Until the morning 2",
+  "vol": {
+   "first1s": -13,
+   "first3s": -12.6
+  }
+ },
+ "Spice Girls - Wannabe": {
+  "id": 3133738,
+  "artist": "Spice Girls",
+  "title": "Wannabe",
+  "dzArtist": "Spice Girls",
+  "dzTitle": "Wannabe",
+  "album": "Spice",
+  "vol": {
+   "first1s": -12,
+   "first3s": -11.7
+  }
+ },
+ "Vance Joy - Riptide": {
+  "id": 83841464,
+  "artist": "Vance Joy",
+  "title": "Riptide",
+  "dzArtist": "Vance Joy",
+  "dzTitle": "Riptide",
+  "album": "Dream Your Life Away",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -10.9
+  }
+ },
+ "Ozzy Osbourne - Crazy Train": {
+  "id": 83919189,
+  "artist": "Ozzy Osbourne",
+  "title": "Crazy Train",
+  "dzArtist": "Ozzy Osbourne",
+  "dzTitle": "Crazy Train",
+  "album": "Memoirs of a Madman",
+  "vol": {
+   "first1s": -12.8,
+   "first3s": -11.3
+  }
+ },
+ "Jamiroquai - Virtual Insanity": {
+  "id": 1884719637,
+  "artist": "Jamiroquai",
+  "title": "Virtual Insanity",
+  "dzArtist": "Jamiroquai",
+  "dzTitle": "Virtual Insanity",
+  "album": "High Times: Singles 1992-2006",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -11.7
+  }
+ },
+ "The Monkees - Daydream Believer": {
+  "id": 5093933,
+  "artist": "The Monkees",
+  "title": "Daydream Believer",
+  "dzArtist": "The Monkees",
+  "dzTitle": "Daydream Believer",
+  "album": "The Best of The Monkees",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -14.5
+  }
+ },
+ "Paula Abdul - Straight Up": {
+  "id": 3109328,
+  "artist": "Paula Abdul",
+  "title": "Straight Up",
+  "dzArtist": "Paula Abdul",
+  "dzTitle": "Straight Up",
+  "album": "Greatest Hits - Straight Up!",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -9.8
+  }
+ },
+ "Oasis - Wonderwall": {
+  "id": 985745702,
+  "artist": "Oasis",
+  "title": "Wonderwall",
+  "dzArtist": "Oasis",
+  "dzTitle": "Wonderwall",
+  "album": "(What's The Story) Morning Glory?",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -12.5
+  }
+ },
+ "Status Quo - Rockin' All Over the World": {
+  "id": 2718504,
+  "artist": "Status Quo",
+  "title": "Rockin' All Over the World",
+  "dzArtist": "Status Quo",
+  "dzTitle": "Rockin' All Over The World",
+  "album": "Rockin' All Over The World",
+  "vol": {
+   "first1s": -13.2,
+   "first3s": -13.4
+  }
+ },
+ "Nelly - Hot in Herre": {
+  "id": 2447436,
+  "artist": "Nelly",
+  "title": "Hot in Herre",
+  "dzArtist": "Nelly",
+  "dzTitle": "Hot In Herre",
+  "album": "Nellyville",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -13.2
+  }
+ },
+ "Lionel Richie - All Night Long (All Night)": {
+  "id": 920062,
+  "artist": "Lionel Richie",
+  "title": "All Night Long (All Night)",
+  "dzArtist": "Lionel Richie",
+  "dzTitle": "All Night Long (All Night)",
+  "album": "Can't Slow Down",
+  "vol": {
+   "first1s": -21.1,
+   "first3s": -22.3
+  }
+ },
+ "Hozier - Take Me to Church": {
+  "id": 84791735,
+  "artist": "Hozier",
+  "title": "Take Me to Church",
+  "dzArtist": "Hozier",
+  "dzTitle": "Take Me To Church",
+  "album": "Hozier",
+  "vol": {
+   "first1s": -13.2,
+   "first3s": -14.6
+  }
+ },
+ "2 Unlimited - No Limit": {
+  "id": 134706074,
+  "artist": "2 Unlimited",
+  "title": "No Limit",
+  "dzArtist": "2 Unlimited",
+  "dzTitle": "No Limit",
+  "album": "No Limits",
+  "vol": {
+   "first1s": -20.6,
+   "first3s": -20.2
+  }
+ },
+ "Passenger - Let Her Go": {
+  "id": 64482460,
+  "artist": "Passenger",
+  "title": "Let Her Go",
+  "dzArtist": "Passenger",
+  "dzTitle": "Let Her Go",
+  "album": "Let Her Go",
+  "vol": {
+   "first1s": -19.4,
+   "first3s": -23
+  }
+ },
+ "Coldplay - Clocks": {
+  "id": 3098841,
+  "artist": "Coldplay",
+  "title": "Clocks",
+  "dzArtist": "Coldplay",
+  "dzTitle": "Clocks",
+  "album": "A Rush of Blood to the Head",
+  "vol": {
+   "first1s": -13.4,
+   "first3s": -12.3
+  }
+ },
+ "Lost Frequencies - Are You with Me": {
+  "id": 81300218,
+  "artist": "Lost Frequencies",
+  "title": "Are You with Me",
+  "dzArtist": "Lost Frequencies",
+  "dzTitle": "Are You With Me",
+  "album": "Are You With Me",
+  "vol": {
+   "first1s": -22.5,
+   "first3s": -22.3
+  }
+ },
+ "Billy Joel - Piano Man": {
+  "id": 6596707,
+  "artist": "Billy Joel",
+  "title": "Piano Man",
+  "dzArtist": "Billy Joel",
+  "dzTitle": "Piano Man",
+  "album": "The Essential Billy Joel 3.0",
+  "vol": {
+   "first1s": -22.5,
+   "first3s": -21.9
+  }
+ },
+ "Kris Kross - Jump": {
+  "id": 1056838,
+  "artist": "Kris Kross",
+  "title": "Jump",
+  "dzArtist": "Kris Kross",
+  "dzTitle": "Jump",
+  "album": "Totally Krossed Out",
+  "vol": {
+   "first1s": -16,
+   "first3s": -16
+  }
+ },
+ "Lorde - Royals": {
+  "id": 70403437,
+  "artist": "Lorde",
+  "title": "Royals",
+  "dzArtist": "Lorde",
+  "dzTitle": "Royals",
+  "album": "Pure Heroine",
+  "vol": {
+   "first1s": -12.8,
+   "first3s": -10.2
+  }
+ },
+ "The Beatles - Here Comes the Sun": {
+  "id": 116348464,
+  "artist": "The Beatles",
+  "title": "Here Comes the Sun",
+  "dzArtist": "The Beatles",
+  "dzTitle": "Here Comes The Sun (Remastered 2009)",
+  "album": "Abbey Road (Remastered 2009)",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.2
+  }
+ },
+ "Ginuwine - Pony": {
+  "id": 82524066,
+  "artist": "Ginuwine",
+  "title": "Pony",
+  "dzArtist": "Ginuwine",
+  "dzTitle": "Pony",
+  "album": "Ginuwine... The Bachelor",
+  "vol": {
+   "first1s": -19,
+   "first3s": -12.9
+  }
+ },
+ "CKay - love nwantiti (ah ah ah)": {
+  "id": 752155092,
+  "artist": "CKay",
+  "title": "love nwantiti (ah ah ah)",
+  "dzArtist": "CKay",
+  "dzTitle": "love nwantiti (ah ah ah)",
+  "album": "CKay The First",
+  "vol": {
+   "first1s": -11.3,
+   "first3s": -10.1
+  }
+ },
+ "Led Zeppelin - Immigrant Song": {
+  "id": 78652582,
+  "artist": "Led Zeppelin",
+  "title": "Immigrant Song",
+  "dzArtist": "Led Zeppelin",
+  "dzTitle": "Immigrant Song (Remaster)",
+  "album": "Led Zeppelin III (Deluxe Edition)",
+  "vol": {
+   "first1s": -15,
+   "first3s": -14.5
+  }
+ },
+ "Peter Gabriel - Sledgehammer": {
+  "id": 540503442,
+  "artist": "Peter Gabriel",
+  "title": "Sledgehammer",
+  "dzArtist": "Peter Gabriel",
+  "dzTitle": "Sledgehammer",
+  "album": "So (Remastered)",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -11.8
+  }
+ },
+ "Stevie Wonder - Superstition": {
+  "id": 596034702,
+  "artist": "Stevie Wonder",
+  "title": "Superstition",
+  "dzArtist": "Stevie Wonder",
+  "dzTitle": "Superstition",
+  "album": "Number 1's",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -13.1
+  }
+ },
+ "Pitbull - Give Me Everything": {
+  "id": 10308117,
+  "artist": "Pitbull",
+  "title": "Give Me Everything",
+  "dzArtist": "Pitbull",
+  "dzTitle": "Give Me Everything (feat. Nayer)",
+  "album": "Give Me Everything (feat. Nayer)",
+  "vol": {
+   "first1s": -7.9,
+   "first3s": -7.7
+  }
+ },
+ "Warren G - Regulate": {
+  "id": 953902,
+  "artist": "Warren G",
+  "title": "Regulate",
+  "dzArtist": "Warren G",
+  "dzTitle": "Regulate",
+  "album": "Regulate… G Funk Era",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -13.9
+  }
+ },
+ "Culture Club - Karma Chameleon": {
+  "id": 3152791,
+  "artist": "Culture Club",
+  "title": "Karma Chameleon",
+  "dzArtist": "Culture Club",
+  "dzTitle": "Karma Chameleon",
+  "album": "Spin Dazzle - The Best Of Boy George And Culture Club",
+  "vol": {
+   "first1s": -18.4,
+   "first3s": -16.8
+  }
+ },
+ "Selena - Bidi Bidi Bom Bom": {
+  "id": 5422294,
+  "artist": "Selena",
+  "title": "Bidi Bidi Bom Bom",
+  "dzArtist": "Selena",
+  "dzTitle": "Bidi Bidi Bom Bom",
+  "album": "La Leyenda (Version Super Deluxe)",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -13.5
+  }
+ },
+ "Desmond Dekker - Israelites": {
+  "id": 71647395,
+  "artist": "Desmond Dekker",
+  "title": "Israelites",
+  "dzArtist": "Desmond Dekker",
+  "dzTitle": "Israelites",
+  "album": "Desmond Dekker - The Israelites, All The Hits",
+  "vol": {
+   "first1s": -17.9,
+   "first3s": -17.1
+  }
+ },
+ "Martin Solveig - Hello": {
+  "id": 3803035232,
+  "artist": "Martin Solveig",
+  "title": "Hello",
+  "dzArtist": "Martin Solveig",
+  "dzTitle": "Hello (Single Edit)",
+  "album": "Smash",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -11.7
+  }
+ },
+ "Johnny Cash - Ring of Fire": {
+  "id": 856630,
+  "artist": "Johnny Cash",
+  "title": "Ring of Fire",
+  "dzArtist": "Johnny Cash",
+  "dzTitle": "Ring of Fire",
+  "album": "The Essential Johnny Cash",
+  "vol": {
+   "first1s": -16.2,
+   "first3s": -15.6
+  }
+ },
+ "Ramones - Blitzkrieg Bop": {
+  "id": 131744724,
+  "artist": "Ramones",
+  "title": "Blitzkrieg Bop",
+  "dzArtist": "Ramones",
+  "dzTitle": "Blitzkrieg Bop (2016 Remaster)",
+  "album": "Ramones (40th Anniversary Deluxe Edition; 2016 Remaster)",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -9.8
+  }
+ },
+ "Justin Bieber - Sorry": {
+  "id": 112662366,
+  "artist": "Justin Bieber",
+  "title": "Sorry",
+  "dzArtist": "Justin Bieber",
+  "dzTitle": "Sorry",
+  "album": "Purpose (Deluxe)",
+  "vol": {
+   "first1s": -10.1,
+   "first3s": -9.2
+  }
+ },
+ "YOASOBI - Idol": {
+  "id": 2287882757,
+  "artist": "YOASOBI",
+  "title": "Idol",
+  "dzArtist": "YOASOBI",
+  "dzTitle": "Idol",
+  "album": "Idol",
+  "vol": {
+   "first1s": -9.4,
+   "first3s": -9.8
+  }
+ },
+ "Kesha - TiK ToK": {
+  "id": 4764905,
+  "artist": "Kesha",
+  "title": "TiK ToK",
+  "dzArtist": "Kesha",
+  "dzTitle": "TiK ToK",
+  "album": "TiK-Tok - Remixes",
+  "vol": {
+   "first1s": -7.7,
+   "first3s": -8.3
+  }
+ },
+ "Kygo - Firestone": {
+  "id": 90726629,
+  "artist": "Kygo",
+  "title": "Firestone",
+  "dzArtist": "Kygo",
+  "dzTitle": "Firestone",
+  "album": "Firestone",
+  "vol": {
+   "first1s": -20.3,
+   "first3s": -22.8
+  }
+ },
+ "The Clash - London Calling": {
+  "id": 69924599,
+  "artist": "The Clash",
+  "title": "London Calling",
+  "dzArtist": "The Clash",
+  "dzTitle": "London Calling (Remastered)",
+  "album": "London Calling (Remastered)",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -14.1
+  }
+ },
+ "Ace of Base - All That She Wants": {
+  "id": 94676692,
+  "artist": "Ace of Base",
+  "title": "All That She Wants",
+  "dzArtist": "Ace of Base",
+  "dzTitle": "All That She Wants",
+  "album": "Happy Nation (U.S. Version) (Remastered)",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -12.6
+  }
+ },
+ "Nelly Furtado - Promiscuous": {
+  "id": 2430338,
+  "artist": "Nelly Furtado",
+  "title": "Promiscuous",
+  "dzArtist": "Nelly Furtado",
+  "dzTitle": "Promiscuous",
+  "album": "Loose",
+  "vol": {
+   "first1s": -9.3,
+   "first3s": -8.9
+  }
+ },
+ "Sweet - The Ballroom Blitz": {
+  "id": 2565717,
+  "artist": "Sweet",
+  "title": "The Ballroom Blitz",
+  "dzArtist": "Sweet",
+  "dzTitle": "Ballroom Blitz",
+  "album": "Shaun White Snowboarding: Official Soundtrack",
+  "vol": {
+   "first1s": -13.2,
+   "first3s": -13.3
+  }
+ },
+ "Montell Jordan - This Is How We Do It": {
+  "id": 2522953,
+  "artist": "Montell Jordan",
+  "title": "This Is How We Do It",
+  "dzArtist": "Montell Jordan",
+  "dzTitle": "This Is How We Do It",
+  "album": "This Is How We Do It",
+  "vol": {
+   "first1s": -17.2,
+   "first3s": -16.3
+  }
+ },
+ "Cheap Trick - I Want You to Want Me": {
+  "id": 104760756,
+  "artist": "Cheap Trick",
+  "title": "I Want You to Want Me",
+  "dzArtist": "Cheap Trick",
+  "dzTitle": "I Want You to Want Me",
+  "album": "In Color",
+  "vol": {
+   "first1s": -17.3,
+   "first3s": -16.7
+  }
+ },
+ "Shania Twain - Man! I Feel Like a Woman!": {
+  "id": 537991732,
+  "artist": "Shania Twain",
+  "title": "Man! I Feel Like a Woman!",
+  "dzArtist": "Shania Twain",
+  "dzTitle": "Man! I Feel Like A Woman!",
+  "album": "Come On Over",
+  "vol": {
+   "first1s": -15.5,
+   "first3s": -15.2
+  }
+ },
+ "Jay-Z - 99 Problems": {
+  "id": 2950441,
+  "artist": "Jay-Z",
+  "title": "99 Problems",
+  "dzArtist": "JAY Z",
+  "dzTitle": "99 Problems",
+  "album": "The Black Album",
+  "vol": {
+   "first1s": -8.2,
+   "first3s": -8.8
+  }
+ },
+ "Snap! - Rhythm Is a Dancer": {
+  "id": 3785942552,
+  "artist": "Snap!",
+  "title": "Rhythm Is a Dancer",
+  "dzArtist": "Snap!",
+  "dzTitle": "Rhythm Is a Dancer",
+  "album": "The Madman's Return",
+  "vol": {
+   "first1s": -19.1,
+   "first3s": -19.3
+  }
+ },
+ "Iron Maiden - The Trooper": {
+  "id": 3155089,
+  "artist": "Iron Maiden",
+  "title": "The Trooper",
+  "dzArtist": "Iron Maiden",
+  "dzTitle": "The Trooper (1998 Remaster)",
+  "album": "Ed Hunter",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -12.2
+  }
+ },
+ "*NSYNC - Bye Bye Bye": {
+  "id": 632447,
+  "artist": "*NSYNC",
+  "title": "Bye Bye Bye",
+  "dzArtist": "*NSYNC",
+  "dzTitle": "Bye Bye Bye",
+  "album": "No Strings Attached",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -15.1
+  }
+ },
+ "Guns N' Roses - Sweet Child O' Mine": {
+  "id": 518458172,
+  "artist": "Guns N' Roses",
+  "title": "Sweet Child O' Mine",
+  "dzArtist": "Guns N' Roses",
+  "dzTitle": "Sweet Child O' Mine",
+  "album": "Appetite For Destruction (Super Deluxe Edition)",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.2
+  }
+ },
+ "Dusty Springfield - Son of a Preacher Man": {
+  "id": 1104538,
+  "artist": "Dusty Springfield",
+  "title": "Son of a Preacher Man",
+  "dzArtist": "Dusty Springfield",
+  "dzTitle": "Son Of A Preacher Man",
+  "album": "Dusty In Memphis",
+  "vol": {
+   "first1s": -19,
+   "first3s": -18.6
+  }
+ },
+ "Destiny's Child - Say My Name": {
+  "id": 580936,
+  "artist": "Destiny's Child",
+  "title": "Say My Name",
+  "dzArtist": "Destiny's Child",
+  "dzTitle": "Say My Name",
+  "album": "The Writing's On The Wall",
+  "vol": {
+   "first1s": -13.9,
+   "first3s": -12.6
+  }
+ },
+ "Avril Lavigne - Sk8er Boi": {
+  "id": 15587466,
+  "artist": "Avril Lavigne",
+  "title": "Sk8er Boi",
+  "dzArtist": "Avril Lavigne",
+  "dzTitle": "Sk8er Boi",
+  "album": "Let Go",
+  "vol": {
+   "first1s": -10.6,
+   "first3s": -10.5
+  }
+ },
+ "The Temptations - My Girl": {
+  "id": 729585822,
+  "artist": "The Temptations",
+  "title": "My Girl",
+  "dzArtist": "The Temptations",
+  "dzTitle": "My Girl (Single Version)",
+  "album": "Motown Greatest Hits",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -13.9
+  }
+ },
+ "Dropkick Murphys - I'm Shipping Up to Boston": {
+  "id": 378350101,
+  "artist": "Dropkick Murphys",
+  "title": "I'm Shipping Up to Boston",
+  "dzArtist": "Dropkick Murphys",
+  "dzTitle": "I'm Shipping Up To Boston",
+  "album": "The Warrior's Code",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -9.5
+  }
+ },
+ "Rod Stewart - Da Ya Think I'm Sexy?": {
+  "id": 2550736,
+  "artist": "Rod Stewart",
+  "title": "Da Ya Think I'm Sexy?",
+  "dzArtist": "Rod Stewart",
+  "dzTitle": "Da Ya Think I'm Sexy?",
+  "album": "Blondes Have More Fun",
+  "vol": {
+   "first1s": -15.5,
+   "first3s": -15.5
+  }
+ },
+ "Booker T. & the M.G.'s - Green Onions": {
+  "id": 358680521,
+  "artist": "Booker T. & the M.G.'s",
+  "title": "Green Onions",
+  "dzArtist": "Booker T. & the M.G.'s",
+  "dzTitle": "Green Onions",
+  "album": "Stax Classics",
+  "vol": {
+   "first1s": -16.4,
+   "first3s": -15.7
+  }
+ },
+ "Whitney Houston - I Wanna Dance with Somebody (Who Loves Me)": {
+  "id": 75981528,
+  "artist": "Whitney Houston",
+  "title": "I Wanna Dance with Somebody (Who Loves Me)",
+  "dzArtist": "Whitney Houston",
+  "dzTitle": "I Wanna Dance with Somebody (Who Loves Me)",
+  "album": "Whitney",
+  "vol": {
+   "first1s": -16.4,
+   "first3s": -15.7
+  }
+ },
+ "Morgan Wallen - Last Night": {
+  "id": 3398329531,
+  "artist": "Morgan Wallen",
+  "title": "Last Night",
+  "dzArtist": "Morgan Wallen",
+  "dzTitle": "Last Night",
+  "album": "One Thing At A Time",
+  "vol": {
+   "first1s": -10.8,
+   "first3s": -11.2
+  }
+ },
+ "Stan Getz - The Girl from Ipanema": {
+  "id": 602454222,
+  "artist": "Stan Getz",
+  "title": "The Girl from Ipanema",
+  "dzArtist": "Stan Getz",
+  "dzTitle": "The Girl From Ipanema",
+  "album": "Stan Getz: The Bossa Nova Albums",
+  "vol": {
+   "first1s": -18.7,
+   "first3s": -19
+  }
+ },
+ "Kool & The Gang - Celebration": {
+  "id": 95873824,
+  "artist": "Kool & The Gang",
+  "title": "Celebration",
+  "dzArtist": "Kool & The Gang",
+  "dzTitle": "Celebration",
+  "album": "Celebrate!",
+  "vol": {
+   "first1s": -18.7,
+   "first3s": -19.3
+  }
+ },
+ "Boston - More Than a Feeling": {
+  "id": 1037414,
+  "artist": "Boston",
+  "title": "More Than a Feeling",
+  "dzArtist": "Boston",
+  "dzTitle": "More Than a Feeling",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -16.3,
+   "first3s": -15.1
+  }
+ },
+ "Sir Mix-A-Lot - Baby Got Back": {
+  "id": 61548256,
+  "artist": "Sir Mix-A-Lot",
+  "title": "Baby Got Back",
+  "dzArtist": "Sir Mix-A-Lot",
+  "dzTitle": "Baby Got Back",
+  "album": "\"I Like Big Butts\"",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -16.1
+  }
+ },
+ "PSY - Gangnam Style": {
+  "id": 60726278,
+  "artist": "PSY",
+  "title": "Gangnam Style",
+  "dzArtist": "Psy",
+  "dzTitle": "Gangnam Style (강남스타일)",
+  "album": "Gangnam Style (강남스타일)",
+  "vol": {
+   "first1s": -9.2,
+   "first3s": -9.7
+  }
+ },
+ "Yazoo - Don't Go": {
+  "id": 12650195,
+  "artist": "Yazoo",
+  "title": "Don't Go",
+  "dzArtist": "Yazoo",
+  "dzTitle": "Don't Go (2008 Remaster)",
+  "album": "Essential: Eighties",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -15.2
+  }
+ },
+ "Milky Chance - Stolen Dance": {
+  "id": 1645426722,
+  "artist": "Milky Chance",
+  "title": "Stolen Dance",
+  "dzArtist": "Milky Chance",
+  "dzTitle": "Stolen Dance",
+  "album": "Sadnecessary",
+  "vol": {
+   "first1s": -34.8,
+   "first3s": -33.9
+  }
+ },
+ "Barry White - You're the First, the Last, My Everything": {
+  "id": 537995772,
+  "artist": "Barry White",
+  "title": "You're the First, the Last, My Everything",
+  "dzArtist": "Barry White",
+  "dzTitle": "You're The First, The Last, My Everything",
+  "album": "Barry White's Greatest Hits",
+  "vol": {
+   "first1s": -24.9,
+   "first3s": -25
+  }
+ },
+ "Janet Jackson - Rhythm Nation": {
+  "id": 2459635,
+  "artist": "Janet Jackson",
+  "title": "Rhythm Nation",
+  "dzArtist": "Janet Jackson",
+  "dzTitle": "Rhythm Nation",
+  "album": "Rhythm Nation 1814",
+  "vol": {
+   "first1s": -14.9,
+   "first3s": -16.5
+  }
+ },
+ "The O'Jays - Love Train": {
+  "id": 13183903,
+  "artist": "The O'Jays",
+  "title": "Love Train",
+  "dzArtist": "The O'Jays",
+  "dzTitle": "Love Train",
+  "album": "Back Stabbers",
+  "vol": {
+   "first1s": -18.1,
+   "first3s": -16.2
+  }
+ },
+ "Kelly Clarkson - Since U Been Gone": {
+  "id": 62118993,
+  "artist": "Kelly Clarkson",
+  "title": "Since U Been Gone",
+  "dzArtist": "Kelly Clarkson",
+  "dzTitle": "Since U Been Gone",
+  "album": "Greatest Hits - Chapter One",
+  "vol": {
+   "first1s": -9.9,
+   "first3s": -9.6
+  }
+ },
+ "The Cars - Just What I Needed": {
+  "id": 404618712,
+  "artist": "The Cars",
+  "title": "Just What I Needed",
+  "dzArtist": "The Cars",
+  "dzTitle": "Just What I Needed",
+  "album": "The Cars (Deluxe Edition)",
+  "vol": {
+   "first1s": -14.9,
+   "first3s": -15.5
+  }
+ },
+ "Gala - Freed from Desire": {
+  "id": 6907156,
+  "artist": "Gala",
+  "title": "Freed from Desire",
+  "dzArtist": "Gala",
+  "dzTitle": "Freed From Desire",
+  "album": "Come Into My Life (The Album)",
+  "vol": {
+   "first1s": -12.4,
+   "first3s": -12.5
+  }
+ },
+ "Black Eyed Peas - I Gotta Feeling": {
+  "id": 4619466,
+  "artist": "Black Eyed Peas",
+  "title": "I Gotta Feeling",
+  "dzArtist": "Black Eyed Peas",
+  "dzTitle": "I Gotta Feeling",
+  "album": "THE E.N.D. (THE ENERGY NEVER DIES) (Deluxe Version)",
+  "vol": {
+   "first1s": -16.2,
+   "first3s": -16
+  }
+ },
+ "Musical Youth - Pass the Dutchie": {
+  "id": 2234298,
+  "artist": "Musical Youth",
+  "title": "Pass the Dutchie",
+  "dzArtist": "Musical Youth",
+  "dzTitle": "Pass The Dutchie",
+  "album": "Classic 80's",
+  "vol": {
+   "first1s": -18.9,
+   "first3s": -17
+  }
+ },
+ "Florence + The Machine - Dog Days Are Over": {
+  "id": 7561772,
+  "artist": "Florence + The Machine",
+  "title": "Dog Days Are Over",
+  "dzArtist": "Florence + The Machine",
+  "dzTitle": "Dog Days Are Over",
+  "album": "Between Two Lungs",
+  "vol": {
+   "first1s": -16.1,
+   "first3s": -15.3
+  }
+ },
+ "Hootie & the Blowfish - Only Wanna Be with You": {
+  "id": 4086676,
+  "artist": "Hootie & the Blowfish",
+  "title": "Only Wanna Be with You",
+  "dzArtist": "Hootie & the Blowfish",
+  "dzTitle": "Only Wanna Be With You",
+  "album": "Cracked Rear View",
+  "vol": {
+   "first1s": -12.6,
+   "first3s": -12.6
+  }
+ },
+ "Bronski Beat - Smalltown Boy": {
+  "id": 428735732,
+  "artist": "Bronski Beat",
+  "title": "Smalltown Boy",
+  "dzArtist": "Bronski Beat",
+  "dzTitle": "Smalltown Boy",
+  "album": "The Very Best Of Jimmy Somerville, Bronski Beat & The Communards",
+  "vol": {
+   "first1s": -16.5,
+   "first3s": -15.4
+  }
+ },
+ "Queens of the Stone Age - No One Knows": {
+  "id": 7179758,
+  "artist": "Queens of the Stone Age",
+  "title": "No One Knows",
+  "dzArtist": "Queens of the Stone Age",
+  "dzTitle": "No One Knows",
+  "album": "Songs For The Deaf",
+  "vol": {
+   "first1s": -10,
+   "first3s": -10
+  }
+ },
+ "Corona - The Rhythm of the Night": {
+  "id": 3413806581,
+  "artist": "Corona",
+  "title": "The Rhythm of the Night",
+  "dzArtist": "Corona",
+  "dzTitle": "The Rhythm Of The Night",
+  "album": "The Rhythm of the Night",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -16.5
+  }
+ },
+ "Dexys Midnight Runners - Come On Eileen": {
+  "id": 106344460,
+  "artist": "Dexys Midnight Runners",
+  "title": "Come On Eileen",
+  "dzArtist": "Dexys Midnight Runners",
+  "dzTitle": "Come On Eileen",
+  "album": "Too Rye Ay",
+  "vol": {
+   "first1s": -16.6,
+   "first3s": -16
+  }
+ },
+ "Bill Withers - Ain't No Sunshine": {
+  "id": 2312047,
+  "artist": "Bill Withers",
+  "title": "Ain't No Sunshine",
+  "dzArtist": "Bill Withers",
+  "dzTitle": "Ain't No Sunshine",
+  "album": "Just As I Am",
+  "vol": {
+   "first1s": -17.9,
+   "first3s": -17.5
+  }
+ },
+ "Twenty One Pilots - Stressed Out": {
+  "id": 99976952,
+  "artist": "Twenty One Pilots",
+  "title": "Stressed Out",
+  "dzArtist": "Twenty One Pilots",
+  "dzTitle": "Stressed Out",
+  "album": "Blurryface",
+  "vol": {
+   "first1s": -10.7,
+   "first3s": -11.3
+  }
+ },
+ "INXS - Need You Tonight": {
+  "id": 11282931,
+  "artist": "INXS",
+  "title": "Need You Tonight",
+  "dzArtist": "INXS",
+  "dzTitle": "Need You Tonight",
+  "album": "Kick (Remastered 2011)",
+  "vol": {
+   "first1s": -14.5,
+   "first3s": -14.5
+  }
+ },
+ "Aerosmith - Sweet Emotion": {
+  "id": 2061076857,
+  "artist": "Aerosmith",
+  "title": "Sweet Emotion",
+  "dzArtist": "Aerosmith",
+  "dzTitle": "Sweet Emotion",
+  "album": "Toys In The Attic",
+  "vol": {
+   "first1s": -17.5,
+   "first3s": -17.3
+  }
+ },
+ "Bon Jovi - Livin' on a Prayer": {
+  "id": 538660022,
+  "artist": "Bon Jovi",
+  "title": "Livin' on a Prayer",
+  "dzArtist": "Bon Jovi",
+  "dzTitle": "Livin' On A Prayer",
+  "album": "Slippery When Wet",
+  "vol": {
+   "first1s": -12.8,
+   "first3s": -12.8
+  }
+ },
+ "Doja Cat - Say So": {
+  "id": 797228462,
+  "artist": "Doja Cat",
+  "title": "Say So",
+  "dzArtist": "Doja Cat",
+  "dzTitle": "Say So",
+  "album": "Hot Pink",
+  "vol": {
+   "first1s": -9.7,
+   "first3s": -9.6
+  }
+ },
+ "Missy Elliott - Get Ur Freak On": {
+  "id": 671140,
+  "artist": "Missy Elliott",
+  "title": "Get Ur Freak On",
+  "dzArtist": "Missy Elliott",
+  "dzTitle": "Get Ur Freak On",
+  "album": "Miss E... So Addictive",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -12.5
+  }
+ },
+ "Kaoma - Lambada": {
+  "id": 309174,
+  "artist": "Kaoma",
+  "title": "Lambada",
+  "dzArtist": "Kaoma",
+  "dzTitle": "Lambada (Original Version 1989)",
+  "album": "Lambada - Les originaux No. 1 de l'été (Original 1989)",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -14.5
+  }
+ },
+ "Mungo Jerry - In the Summertime": {
+  "id": 1164759652,
+  "artist": "Mungo Jerry",
+  "title": "In the Summertime",
+  "dzArtist": "Mungo Jerry",
+  "dzTitle": "In the Summertime",
+  "album": "In the Summertime with Mungo Jerry",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -15.9
+  }
+ },
+ "Public Enemy - Fight the Power": {
+  "id": 2120901,
+  "artist": "Public Enemy",
+  "title": "Fight the Power",
+  "dzArtist": "Public Enemy",
+  "dzTitle": "Fight The Power",
+  "album": "Fear Of A Black Planet",
+  "vol": {
+   "first1s": -17.9,
+   "first3s": -17.9
+  }
+ },
+ "Johnny Nash - I Can See Clearly Now": {
+  "id": 13784672,
+  "artist": "Johnny Nash",
+  "title": "I Can See Clearly Now",
+  "dzArtist": "Johnny Nash",
+  "dzTitle": "I Can See Clearly Now",
+  "album": "I Can See Clearly Now (Expanded Edition)",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.1
+  }
+ },
+ "Cyndi Lauper - Girls Just Want to Have Fun": {
+  "id": 72194071,
+  "artist": "Cyndi Lauper",
+  "title": "Girls Just Want to Have Fun",
+  "dzArtist": "Cyndi Lauper",
+  "dzTitle": "Girls Just Want to Have Fun",
+  "album": "She's So Unusual",
+  "vol": {
+   "first1s": -13.7,
+   "first3s": -12.4
+  }
+ },
+ "Blink-182 - All the Small Things": {
+  "id": 127354207,
+  "artist": "Blink-182",
+  "title": "All the Small Things",
+  "dzArtist": "blink-182",
+  "dzTitle": "All The Small Things",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -11.5
+  }
+ },
+ "Bryan Adams - Summer of '69": {
+  "id": 88902741,
+  "artist": "Bryan Adams",
+  "title": "Summer of '69",
+  "dzArtist": "Bryan Adams",
+  "dzTitle": "Summer Of '69",
+  "album": "Reckless",
+  "vol": {
+   "first1s": -13.6,
+   "first3s": -13.1
+  }
+ },
+ "2Pac - California Love": {
+  "id": 87960517,
+  "artist": "2Pac",
+  "title": "California Love",
+  "dzArtist": "2Pac",
+  "dzTitle": "California Love (Original Version)",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -12.8,
+   "first3s": -12.1
+  }
+ },
+ "Talking Heads - Psycho Killer": {
+  "id": 747527,
+  "artist": "Talking Heads",
+  "title": "Psycho Killer",
+  "dzArtist": "Talking Heads",
+  "dzTitle": "Psycho Killer (2003 Remaster)",
+  "album": "The Best of Talking Heads",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -14.5
+  }
+ },
+ "Duffy - Mercy": {
+  "id": 2606173,
+  "artist": "Duffy",
+  "title": "Mercy",
+  "dzArtist": "Duffy",
+  "dzTitle": "Mercy",
+  "album": "Rockferry",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -10.7
+  }
+ },
+ "Erasure - A Little Respect": {
+  "id": 61774152,
+  "artist": "Erasure",
+  "title": "A Little Respect",
+  "dzArtist": "Erasure",
+  "dzTitle": "A Little Respect",
+  "album": "The Greatest 80s Party!",
+  "vol": {
+   "first1s": -15.8,
+   "first3s": -16.2
+  }
+ },
+ "Chappell Roan - Good Luck, Babe!": {
+  "id": 2728070371,
+  "artist": "Chappell Roan",
+  "title": "Good Luck, Babe!",
+  "dzArtist": "Chappell Roan",
+  "dzTitle": "Good Luck, Babe!",
+  "album": "Good Luck, Babe!",
+  "vol": {
+   "first1s": -11,
+   "first3s": -11
+  }
+ },
+ "Salt-N-Pepa - Push It": {
+  "id": 537989342,
+  "artist": "Salt-N-Pepa",
+  "title": "Push It",
+  "dzArtist": "Salt-N-Pepa",
+  "dzTitle": "Push It",
+  "album": "Hot, Cool & Vicious",
+  "vol": {
+   "first1s": -20.9,
+   "first3s": -19.8
+  }
+ },
+ "Vampire Weekend - A-Punk": {
+  "id": 937332,
+  "artist": "Vampire Weekend",
+  "title": "A-Punk",
+  "dzArtist": "Vampire Weekend",
+  "dzTitle": "A-Punk",
+  "album": "Vampire Weekend",
+  "vol": {
+   "first1s": -9.3,
+   "first3s": -8.8
+  }
+ },
+ "Kate Bush - Running Up That Hill (A Deal with God)": {
+  "id": 2173954687,
+  "artist": "Kate Bush",
+  "title": "Running Up That Hill (A Deal with God)",
+  "dzArtist": "Kate Bush",
+  "dzTitle": "Running Up That Hill (A Deal With God)",
+  "album": "Hounds Of Love",
+  "vol": {
+   "first1s": -19.6,
+   "first3s": -21.4
+  }
+ },
+ "Dick Dale - Misirlou": {
+  "id": 1006625212,
+  "artist": "Dick Dale",
+  "title": "Misirlou",
+  "dzArtist": "Dick Dale & His Del-tones",
+  "dzTitle": "Misirlou",
+  "album": "Misirlou",
+  "vol": {
+   "first1s": -15.1,
+   "first3s": -15.1
+  }
+ },
+ "Midnight Oil - Beds Are Burning": {
+  "id": 13158212,
+  "artist": "Midnight Oil",
+  "title": "Beds Are Burning",
+  "dzArtist": "Midnight Oil",
+  "dzTitle": "Beds Are Burning (Remastered)",
+  "album": "Diesel And Dust",
+  "vol": {
+   "first1s": -17,
+   "first3s": -16.2
+  }
+ },
+ "The Isley Brothers - Shout": {
+  "id": 450043572,
+  "artist": "The Isley Brothers",
+  "title": "Shout",
+  "dzArtist": "The Isley Brothers",
+  "dzTitle": "Shout",
+  "album": "Juke Box Classics - The Wanderers",
+  "vol": {
+   "first1s": -20.4,
+   "first3s": -19.3
+  }
+ },
+ "Belinda Carlisle - Heaven Is a Place on Earth": {
+  "id": 3808827462,
+  "artist": "Belinda Carlisle",
+  "title": "Heaven Is a Place on Earth",
+  "dzArtist": "Belinda Carlisle",
+  "dzTitle": "Heaven Is A Place On Earth",
+  "album": "Heaven Is a Place on Earth",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -13.7
+  }
+ },
+ "America - A Horse with No Name": {
+  "id": 727720,
+  "artist": "America",
+  "title": "A Horse with No Name",
+  "dzArtist": "America",
+  "dzTitle": "A Horse with No Name",
+  "album": "America's Greatest Hits - History",
+  "vol": {
+   "first1s": -20.2,
+   "first3s": -20.8
+  }
+ },
+ "Joan Jett & the Blackhearts - I Love Rock 'N Roll": {
+  "id": 3795205892,
+  "artist": "Joan Jett & the Blackhearts",
+  "title": "I Love Rock 'N Roll",
+  "dzArtist": "Joan Jett and the Blackhearts",
+  "dzTitle": "I Love Rock 'N Roll",
+  "album": "I Love Rock 'N' Roll (Expanded Edition)",
+  "vol": {
+   "first1s": -11.7,
+   "first3s": -12.1
+  }
+ },
+ "Sex Pistols - Anarchy in the U.K.": {
+  "id": 15927083,
+  "artist": "Sex Pistols",
+  "title": "Anarchy in the U.K.",
+  "dzArtist": "Sex Pistols",
+  "dzTitle": "Anarchy in the U.K.",
+  "album": "God Save the Queen",
+  "vol": {
+   "first1s": -9.5,
+   "first3s": -9
+  }
+ },
+ "Billy Idol - Rebel Yell": {
+  "id": 353398301,
+  "artist": "Billy Idol",
+  "title": "Rebel Yell",
+  "dzArtist": "Billy Idol",
+  "dzTitle": "Rebel Yell",
+  "album": "Rebel Yell",
+  "vol": {
+   "first1s": -10.6,
+   "first3s": -10.6
+  }
+ },
+ "TLC - No Scrubs": {
+  "id": 1075781,
+  "artist": "TLC",
+  "title": "No Scrubs",
+  "dzArtist": "TLC",
+  "dzTitle": "No Scrubs",
+  "album": "Fanmail",
+  "vol": {
+   "first1s": -11,
+   "first3s": -10.6
+  }
+ },
+ "Muse - Supermassive Black Hole": {
+  "id": 3590186,
+  "artist": "Muse",
+  "title": "Supermassive Black Hole",
+  "dzArtist": "Muse",
+  "dzTitle": "Supermassive Black Hole",
+  "album": "Black Holes and Revelations",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -10.3
+  }
+ },
+ "Tom Petty - Runnin' Down a Dream": {
+  "id": 588236372,
+  "artist": "Tom Petty",
+  "title": "Runnin' Down a Dream",
+  "dzArtist": "Tom Petty",
+  "dzTitle": "Runnin' Down A Dream",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -17.9,
+   "first3s": -17.7
+  }
+ },
+ "Kanye West - Gold Digger": {
+  "id": 1184309,
+  "artist": "Kanye West",
+  "title": "Gold Digger",
+  "dzArtist": "Kanye West",
+  "dzTitle": "Gold Digger",
+  "album": "Late Registration",
+  "vol": {
+   "first1s": -9.2,
+   "first3s": -9.2
+  }
+ },
+ "HIM - Join Me in Death": {
+  "id": 15590625,
+  "artist": "HIM",
+  "title": "Join Me in Death",
+  "dzArtist": "HIM",
+  "dzTitle": "Join Me in Death",
+  "album": "Super Movie Hits",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -15
+  }
+ },
+ "The Beach Boys - Good Vibrations": {
+  "id": 3091992,
+  "artist": "The Beach Boys",
+  "title": "Good Vibrations",
+  "dzArtist": "The Beach Boys",
+  "dzTitle": "Good Vibrations (Remastered 2001)",
+  "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+  "vol": {
+   "first1s": -15.4,
+   "first3s": -16.6
+  }
+ },
+ "Wham! - Wake Me Up Before You Go-Go": {
+  "id": 15194531,
+  "artist": "Wham!",
+  "title": "Wake Me Up Before You Go-Go",
+  "dzArtist": "Wham!",
+  "dzTitle": "Wake Me Up Before You Go-Go",
+  "album": "Make It Big",
+  "vol": {
+   "first1s": -21.3,
+   "first3s": -20
+  }
+ },
+ "Timbaland - The Way I Are": {
+  "id": 4685514,
+  "artist": "Timbaland",
+  "title": "The Way I Are",
+  "dzArtist": "Timbaland",
+  "dzTitle": "The Way I Are",
+  "album": "Shock Value",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -10.1
+  }
+ },
+ "The Who - My Generation": {
+  "id": 136341550,
+  "artist": "The Who",
+  "title": "My Generation",
+  "dzArtist": "The Who",
+  "dzTitle": "My Generation",
+  "album": "My Generation (50th Anniversary / Super Deluxe)",
+  "vol": {
+   "first1s": -12.1,
+   "first3s": -11.8
+  }
+ },
+ "Pet Shop Boys - West End Girls": {
+  "id": 462775272,
+  "artist": "Pet Shop Boys",
+  "title": "West End Girls",
+  "dzArtist": "Pet Shop Boys",
+  "dzTitle": "West End Girls (2018 Remaster)",
+  "album": "Please: Further Listening 1984 - 1986 (2018 Remaster)",
+  "vol": {
+   "first1s": -17.7,
+   "first3s": -15.8
+  }
+ },
+ "Jason Mraz - I'm Yours": {
+  "id": 2686140,
+  "artist": "Jason Mraz",
+  "title": "I'm Yours",
+  "dzArtist": "Jason Mraz",
+  "dzTitle": "I'm Yours",
+  "album": "We Sing. We Dance. We Steal Things. (Bonus Tracks Version)",
+  "vol": {
+   "first1s": -15.4,
+   "first3s": -15.8
+  }
+ },
+ "Miriam Makeba - Pata Pata": {
+  "id": 103006776,
+  "artist": "Miriam Makeba",
+  "title": "Pata Pata",
+  "dzArtist": "Miriam Makeba",
+  "dzTitle": "Pata pata",
+  "album": "Golden voices of Africa",
+  "vol": {
+   "first1s": -12.7,
+   "first3s": -12.4
+  }
+ },
+ "Grandmaster Flash & The Furious Five - The Message": {
+  "id": 3801443842,
+  "artist": "Grandmaster Flash & The Furious Five",
+  "title": "The Message",
+  "dzArtist": "Grandmaster Flash & The Furious Five",
+  "dzTitle": "The Message (Extended Version)",
+  "album": "The Message (Expanded Edition)",
+  "vol": {
+   "first1s": -14.8,
+   "first3s": -15.6
+  }
+ },
+ "NewJeans - Super Shy": {
+  "id": 2354707745,
+  "artist": "NewJeans",
+  "title": "Super Shy",
+  "dzArtist": "NewJeans",
+  "dzTitle": "Super Shy",
+  "album": "NewJeans 'Super Shy'",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -10.6
+  }
+ },
+ "The Chemical Brothers - Hey Boy Hey Girl": {
+  "id": 3135034,
+  "artist": "The Chemical Brothers",
+  "title": "Hey Boy Hey Girl",
+  "dzArtist": "The Chemical Brothers",
+  "dzTitle": "Hey Boy Hey Girl",
+  "album": "Surrender",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -11.7
+  }
+ },
+ "Loreen - Euphoria": {
+  "id": 67466760,
+  "artist": "Loreen",
+  "title": "Euphoria",
+  "dzArtist": "Loreen",
+  "dzTitle": "Euphoria",
+  "album": "Heal (2013 Edition)",
+  "vol": {
+   "first1s": -16,
+   "first3s": -15.9
+  }
+ },
+ "The Strokes - Last Nite": {
+  "id": 958109,
+  "artist": "The Strokes",
+  "title": "Last Nite",
+  "dzArtist": "The Strokes",
+  "dzTitle": "Last Nite",
+  "album": "Is This It",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -12.3
+  }
+ },
+ "Haddaway - What Is Love": {
+  "id": 3801343542,
+  "artist": "Haddaway",
+  "title": "What Is Love",
+  "dzArtist": "Haddaway",
+  "dzTitle": "What Is Love - Reloaded (Radio Edit)",
+  "album": "What Is Love (>Reloaded<)",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -11
+  }
+ },
+ "Gloria Estefan - Conga": {
+  "id": 1016626,
+  "artist": "Gloria Estefan",
+  "title": "Conga",
+  "dzArtist": "Gloria Estefan",
+  "dzTitle": "Conga",
+  "album": "Exitos de gloria estefan",
+  "vol": {
+   "first1s": -18.1,
+   "first3s": -18.2
+  }
+ },
+ "The Offspring - Self Esteem": {
+  "id": 378299601,
+  "artist": "The Offspring",
+  "title": "Self Esteem",
+  "dzArtist": "The Offspring",
+  "dzTitle": "Self Esteem (2008 Remaster)",
+  "album": "Smash (2008 Remaster)",
+  "vol": {
+   "first1s": -11,
+   "first3s": -11.2
+  }
+ },
+ "Burna Boy - Last Last": {
+  "id": 1748190317,
+  "artist": "Burna Boy",
+  "title": "Last Last",
+  "dzArtist": "Burna Boy",
+  "dzTitle": "Last Last",
+  "album": "Last Last",
+  "vol": {
+   "first1s": -13.3,
+   "first3s": -10.9
+  }
+ },
+ "Nirvana - Smells Like Teen Spirit": {
+  "id": 13791930,
+  "artist": "Nirvana",
+  "title": "Smells Like Teen Spirit",
+  "dzArtist": "Nirvana",
+  "dzTitle": "Smells Like Teen Spirit",
+  "album": "Nevermind (Remastered)",
+  "vol": {
+   "first1s": -13.4,
+   "first3s": -13.4
+  }
+ },
+ "Tears for Fears - Everybody Wants to Rule the World": {
+  "id": 2234314,
+  "artist": "Tears for Fears",
+  "title": "Everybody Wants to Rule the World",
+  "dzArtist": "Tears for Fears",
+  "dzTitle": "Everybody Wants To Rule The World",
+  "album": "Classic 80's",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -15.3
+  }
+ },
+ "Red Hot Chili Peppers - Give It Away": {
+  "id": 725837,
+  "artist": "Red Hot Chili Peppers",
+  "title": "Give It Away",
+  "dzArtist": "Red Hot Chili Peppers",
+  "dzTitle": "Give It Away",
+  "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+  "vol": {
+   "first1s": -17.7,
+   "first3s": -17.8
+  }
+ },
+ "Huey Lewis & The News - The Power of Love": {
+  "id": 3116046,
+  "artist": "Huey Lewis & The News",
+  "title": "The Power of Love",
+  "dzArtist": "Huey Lewis & The News",
+  "dzTitle": "The Power Of Love",
+  "album": "Greatest Hits: Huey Lewis And The News",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -12.7
+  }
+ },
+ "3 Doors Down - Kryptonite": {
+  "id": 2511224,
+  "artist": "3 Doors Down",
+  "title": "Kryptonite",
+  "dzArtist": "3 Doors Down",
+  "dzTitle": "Kryptonite",
+  "album": "The Better Life",
+  "vol": {
+   "first1s": -11.3,
+   "first3s": -11.6
+  }
+ },
+ "Moby - Porcelain": {
+  "id": 3786204992,
+  "artist": "Moby",
+  "title": "Porcelain",
+  "dzArtist": "Moby",
+  "dzTitle": "Porcelain",
+  "album": "Play",
+  "vol": {
+   "first1s": -12,
+   "first3s": -11.9
+  }
+ },
+ "Alicia Keys - No One": {
+  "id": 2466262,
+  "artist": "Alicia Keys",
+  "title": "No One",
+  "dzArtist": "Alicia Keys",
+  "dzTitle": "No One",
+  "album": "As I Am (Expanded Edition)",
+  "vol": {
+   "first1s": -9.9,
+   "first3s": -10.2
+  }
+ },
+ "Electric Light Orchestra - Mr. Blue Sky": {
+  "id": 112662184,
+  "artist": "Electric Light Orchestra",
+  "title": "Mr. Blue Sky",
+  "dzArtist": "Electric Light Orchestra",
+  "dzTitle": "Mr. Blue Sky",
+  "album": "Out of the Blue",
+  "vol": {
+   "first1s": -17.2,
+   "first3s": -16.6
+  }
+ },
+ "Major Lazer - Lean On": {
+  "id": 113876568,
+  "artist": "Major Lazer",
+  "title": "Lean On",
+  "dzArtist": "Major Lazer",
+  "dzTitle": "Lean On",
+  "album": "Peace Is The Mission : Extended",
+  "vol": {
+   "first1s": -16.2,
+   "first3s": -11
+  }
+ },
+ "Sade - Smooth Operator": {
+  "id": 10686127,
+  "artist": "Sade",
+  "title": "Smooth Operator",
+  "dzArtist": "Sade",
+  "dzTitle": "Smooth Operator (2011 Remastered)",
+  "album": "The Ultimate Collection",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -12.9
+  }
+ },
+ "Arctic Monkeys - I Bet You Look Good on the Dancefloor": {
+  "id": 4315310,
+  "artist": "Arctic Monkeys",
+  "title": "I Bet You Look Good on the Dancefloor",
+  "dzArtist": "Arctic Monkeys",
+  "dzTitle": "I Bet You Look Good On The Dancefloor",
+  "album": "Whatever People Say I Am, That's What I'm Not",
+  "vol": {
+   "first1s": -10.1,
+   "first3s": -10.1
+  }
+ },
+ "Robyn - Dancing On My Own": {
+  "id": 942969782,
+  "artist": "Robyn",
+  "title": "Dancing On My Own",
+  "dzArtist": "Robyn",
+  "dzTitle": "Dancing on My Own",
+  "album": "Body Talk",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -9.5
+  }
+ },
+ "The Supremes - You Can't Hurry Love": {
+  "id": 79621446,
+  "artist": "The Supremes",
+  "title": "You Can't Hurry Love",
+  "dzArtist": "The Supremes",
+  "dzTitle": "You Can't Hurry Love",
+  "album": "Supremes A Go Go",
+  "vol": {
+   "first1s": -18.9,
+   "first3s": -17.8
+  }
+ },
+ "Radiohead - Creep": {
+  "id": 138547415,
+  "artist": "Radiohead",
+  "title": "Creep",
+  "dzArtist": "Radiohead",
+  "dzTitle": "Creep",
+  "album": "Pablo Honey",
+  "vol": {
+   "first1s": -19.3,
+   "first3s": -19.9
+  }
+ },
+ "Supertramp - The Logical Song": {
+  "id": 2503274,
+  "artist": "Supertramp",
+  "title": "The Logical Song",
+  "dzArtist": "Supertramp",
+  "dzTitle": "The Logical Song",
+  "album": "The Very Best Of Supertramp",
+  "vol": {
+   "first1s": -18.7,
+   "first3s": -18.6
+  }
+ },
+ "The Bangles - Walk Like an Egyptian": {
+  "id": 1056919,
+  "artist": "The Bangles",
+  "title": "Walk Like an Egyptian",
+  "dzArtist": "The Bangles",
+  "dzTitle": "Walk Like An Egyptian",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -14.7,
+   "first3s": -15
+  }
+ },
+ "Marc Anthony - Vivir Mi Vida": {
+  "id": 68771815,
+  "artist": "Marc Anthony",
+  "title": "Vivir Mi Vida",
+  "dzArtist": "Marc Anthony",
+  "dzTitle": "Vivir Mi Vida",
+  "album": "3.0",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -12.5
+  }
+ },
+ "Mr. Oizo - Flat Beat": {
+  "id": 3748159,
+  "artist": "Mr. Oizo",
+  "title": "Flat Beat",
+  "dzArtist": "Mr. Oizo",
+  "dzTitle": "Flat Beat",
+  "album": "Flat Beat",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -18
+  }
+ },
+ "Ed Sheeran - Shape of You": {
+  "id": 139470659,
+  "artist": "Ed Sheeran",
+  "title": "Shape of You",
+  "dzArtist": "Ed Sheeran",
+  "dzTitle": "Shape of You",
+  "album": "Shape of You",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -10.8
+  }
+ },
+ "Madonna - Like a Prayer": {
+  "id": 664507,
+  "artist": "Madonna",
+  "title": "Like a Prayer",
+  "dzArtist": "Madonna",
+  "dzTitle": "Like a Prayer",
+  "album": "Like a Prayer",
+  "vol": {
+   "first1s": -21,
+   "first3s": -20.9
+  }
+ },
+ "Jennifer Lopez - Waiting for Tonight": {
+  "id": 15476035,
+  "artist": "Jennifer Lopez",
+  "title": "Waiting for Tonight",
+  "dzArtist": "Jennifer Lopez",
+  "dzTitle": "Waiting for Tonight",
+  "album": "On The 6",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -13
+  }
+ },
+ "Robert Palmer - Addicted to Love": {
+  "id": 2461767,
+  "artist": "Robert Palmer",
+  "title": "Addicted to Love",
+  "dzArtist": "Robert Palmer",
+  "dzTitle": "Addicted To Love",
+  "album": "Riptide",
+  "vol": {
+   "first1s": -20.7,
+   "first3s": -19.9
+  }
+ },
+ "Martin Garrix - Animals": {
+  "id": 2102633427,
+  "artist": "Martin Garrix",
+  "title": "Animals",
+  "dzArtist": "Martin Garrix",
+  "dzTitle": "Animals",
+  "album": "Animals",
+  "vol": {
+   "first1s": -8.8,
+   "first3s": -8.7
+  }
+ },
+ "Jet - Are You Gonna Be My Girl": {
+  "id": 62166723,
+  "artist": "Jet",
+  "title": "Are You Gonna Be My Girl",
+  "dzArtist": "Jet",
+  "dzTitle": "Are You Gonna Be My Girl",
+  "album": "Born To Rock - 60 Tracks of Classic Rock",
+  "vol": {
+   "first1s": -14.6,
+   "first3s": -10.9
+  }
+ },
+ "LMFAO - Party Rock Anthem": {
+  "id": 12565420,
+  "artist": "LMFAO",
+  "title": "Party Rock Anthem",
+  "dzArtist": "LMFAO",
+  "dzTitle": "Party Rock Anthem",
+  "album": "Sorry For Party Rocking",
+  "vol": {
+   "first1s": -8.3,
+   "first3s": -8.3
+  }
+ },
+ "System of a Down - Chop Suey!": {
+  "id": 859699,
+  "artist": "System of a Down",
+  "title": "Chop Suey!",
+  "dzArtist": "System of a Down",
+  "dzTitle": "Chop Suey!",
+  "album": "Chop Suey!",
+  "vol": {
+   "first1s": -11.6,
+   "first3s": -12.2
+  }
+ },
+ "Yes - Owner of a Lonely Heart": {
+  "id": 3613215,
+  "artist": "Yes",
+  "title": "Owner of a Lonely Heart",
+  "dzArtist": "Yes",
+  "dzTitle": "Owner of a Lonely Heart",
+  "album": "90125 (Deluxe Version)",
+  "vol": {
+   "first1s": -14.5,
+   "first3s": -14.9
+  }
+ },
+ "Santana - Smooth": {
+  "id": 82241402,
+  "artist": "Santana",
+  "title": "Smooth",
+  "dzArtist": "Santana",
+  "dzTitle": "Smooth (feat. Rob Thomas)",
+  "album": "Supernatural (Legacy Edition)",
+  "vol": {
+   "first1s": -11.2,
+   "first3s": -10.7
+  }
+ },
+ "Deep Purple - Smoke on the Water": {
+  "id": 60840057,
+  "artist": "Deep Purple",
+  "title": "Smoke on the Water",
+  "dzArtist": "Deep Purple",
+  "dzTitle": "Smoke On The Water (Remastered 2012)",
+  "album": "Machine Head (Remastered)",
+  "vol": {
+   "first1s": -15.9,
+   "first3s": -14.7
+  }
+ },
+ "Men at Work - Down Under": {
+  "id": 1030221,
+  "artist": "Men at Work",
+  "title": "Down Under",
+  "dzArtist": "Men at Work",
+  "dzTitle": "Down Under",
+  "album": "The Best Of Men At Work: Contraband",
+  "vol": {
+   "first1s": -13.2,
+   "first3s": -13.1
+  }
+ },
+ "Louis Armstrong - What a Wonderful World": {
+  "id": 906625,
+  "artist": "Louis Armstrong",
+  "title": "What a Wonderful World",
+  "dzArtist": "Louis Armstrong",
+  "dzTitle": "What A Wonderful World",
+  "album": "Jazz #1's",
+  "vol": {
+   "first1s": -28.5,
+   "first3s": -26.3
+  }
+ },
+ "Free - All Right Now": {
+  "id": 929222,
+  "artist": "Free",
+  "title": "All Right Now",
+  "dzArtist": "Free",
+  "dzTitle": "All Right Now",
+  "album": "Fire And Water (Deluxe Edition)",
+  "vol": {
+   "first1s": -19.4,
+   "first3s": -16
+  }
+ },
+ "Mötley Crüe - Kickstart My Heart": {
+  "id": 3788403482,
+  "artist": "Mötley Crüe",
+  "title": "Kickstart My Heart",
+  "dzArtist": "Mötley Crüe",
+  "dzTitle": "Kickstart My Heart",
+  "album": "The Dirt Soundtrack",
+  "vol": {
+   "first1s": -12.2,
+   "first3s": -12
+  }
+ },
+ "Teddy Swims - Lose Control": {
+  "id": 2319265555,
+  "artist": "Teddy Swims",
+  "title": "Lose Control",
+  "dzArtist": "Teddy Swims",
+  "dzTitle": "Lose Control",
+  "album": "I've Tried Everything But Therapy (Part 1)",
+  "vol": {
+   "first1s": -10.7,
+   "first3s": -8.7
+  }
+ },
+ "Disclosure - Latch": {
+  "id": 75526535,
+  "artist": "Disclosure",
+  "title": "Latch",
+  "dzArtist": "Disclosure",
+  "dzTitle": "Latch",
+  "album": "Settle (Special Edition)",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -13.1
+  }
+ },
+ "Bananarama - Venus": {
+  "id": 420143322,
+  "artist": "Bananarama",
+  "title": "Venus",
+  "dzArtist": "Bananarama",
+  "dzTitle": "Venus",
+  "album": "True Confessions (Collector's Edition)",
+  "vol": {
+   "first1s": -13.5,
+   "first3s": -12.4
+  }
+ },
+ "BTS - Dynamite": {
+  "id": 1564465082,
+  "artist": "BTS",
+  "title": "Dynamite",
+  "dzArtist": "BTS",
+  "dzTitle": "Dynamite",
+  "album": "Dynamite (NightTime Version)",
+  "vol": {
+   "first1s": -10.2,
+   "first3s": -9.5
+  }
+ },
+ "Dave Brubeck Quartet - Take Five": {
+  "id": 1031007,
+  "artist": "Dave Brubeck Quartet",
+  "title": "Take Five",
+  "dzArtist": "Dave Brubeck",
+  "dzTitle": "Take Five",
+  "album": "Dave Brubeck's Greatest Hits",
+  "vol": {
+   "first1s": -22,
+   "first3s": -19.9
+  }
+ },
+ "Van Halen - Jump": {
+  "id": 97098410,
+  "artist": "Van Halen",
+  "title": "Jump",
+  "dzArtist": "Van Halen",
+  "dzTitle": "Jump (2015 Remaster)",
+  "album": "1984 (Remastered)",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -13.6
+  }
+ },
+ "Meghan Trainor - All About That Bass": {
+  "id": 113420702,
+  "artist": "Meghan Trainor",
+  "title": "All About That Bass",
+  "dzArtist": "Meghan Trainor",
+  "dzTitle": "All About That Bass",
+  "album": "Title (Expanded Edition)",
+  "vol": {
+   "first1s": -9.7,
+   "first3s": -9.9
+  }
+ },
+ "ZZ Top - Sharp Dressed Man": {
+  "id": 694980162,
+  "artist": "ZZ Top",
+  "title": "Sharp Dressed Man",
+  "dzArtist": "ZZ Top",
+  "dzTitle": "Sharp Dressed Man (2019 Remaster)",
+  "album": "Goin' 50",
+  "vol": {
+   "first1s": -14.1,
+   "first3s": -13.4
+  }
+ },
+ "Juanes - La Camisa Negra": {
+  "id": 1155001,
+  "artist": "Juanes",
+  "title": "La Camisa Negra",
+  "dzArtist": "Juanes",
+  "dzTitle": "La Camisa Negra",
+  "album": "Mi Sangre",
+  "vol": {
+   "first1s": -11.6,
+   "first3s": -11.3
+  }
+ },
+ "Ritchie Valens - La Bamba": {
+  "id": 104816990,
+  "artist": "Ritchie Valens",
+  "title": "La Bamba",
+  "dzArtist": "Ritchie Valens",
+  "dzTitle": "La Bamba",
+  "album": "Donna",
+  "vol": {
+   "first1s": -21.6,
+   "first3s": -19.4
+  }
+ },
+ "Childish Gambino - Redbone": {
+  "id": 3025966451,
+  "artist": "Childish Gambino",
+  "title": "Redbone",
+  "dzArtist": "Childish Gambino",
+  "dzTitle": "Redbone",
+  "album": "\"Awaken, My Love!\"",
+  "vol": {
+   "first1s": -14.8,
+   "first3s": -14.9
+  }
+ },
+ "Sugababes - Push the Button": {
+  "id": 2509326,
+  "artist": "Sugababes",
+  "title": "Push the Button",
+  "dzArtist": "Sugababes",
+  "dzTitle": "Push The Button",
+  "album": "Taller In More Ways",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -12.5
+  }
+ },
+ "Def Leppard - Pour Some Sugar on Me": {
+  "id": 447552822,
+  "artist": "Def Leppard",
+  "title": "Pour Some Sugar on Me",
+  "dzArtist": "Def Leppard",
+  "dzTitle": "Pour Some Sugar On Me",
+  "album": "Hysteria",
+  "vol": {
+   "first1s": -11.8,
+   "first3s": -11.5
+  }
+ },
+ "Natalie Imbruglia - Torn": {
+  "id": 992131,
+  "artist": "Natalie Imbruglia",
+  "title": "Torn",
+  "dzArtist": "Natalie Imbruglia",
+  "dzTitle": "Torn",
+  "album": "Left Of The Middle",
+  "vol": {
+   "first1s": -11.7,
+   "first3s": -11.8
+  }
+ },
+ "Sisqó - Thong Song": {
+  "id": 2548870,
+  "artist": "Sisqó",
+  "title": "Thong Song",
+  "dzArtist": "Sisqó",
+  "dzTitle": "Thong Song",
+  "album": "Unleash The Dragon",
+  "vol": {
+   "first1s": -12.1,
+   "first3s": -12.3
+  }
+ },
+ "Alanis Morissette - You Oughta Know": {
+  "id": 109843288,
+  "artist": "Alanis Morissette",
+  "title": "You Oughta Know",
+  "dzArtist": "Alanis Morissette",
+  "dzTitle": "You Oughta Know (2015 Remaster)",
+  "album": "Jagged Little Pill (2015 Remaster)",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -14.2
+  }
+ },
+ "Chic - Le Freak": {
+  "id": 72060062,
+  "artist": "Chic",
+  "title": "Le Freak",
+  "dzArtist": "Chic",
+  "dzTitle": "Le Freak",
+  "album": "The Studio Album Collection 1977-1992",
+  "vol": {
+   "first1s": -13.2,
+   "first3s": -12.5
+  }
+ },
+ "Michael Bublé - Haven't Met You Yet": {
+  "id": 4311272,
+  "artist": "Michael Bublé",
+  "title": "Haven't Met You Yet",
+  "dzArtist": "Michael Bublé",
+  "dzTitle": "Haven't Met You Yet",
+  "album": "Crazy Love",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -10.8
+  }
+ },
+ "Wilson Pickett - In the Midnight Hour": {
+  "id": 39056731,
+  "artist": "Wilson Pickett",
+  "title": "In the Midnight Hour",
+  "dzArtist": "Wilson Pickett",
+  "dzTitle": "In the Midnight Hour",
+  "album": "In the Midnight Hour",
+  "vol": {
+   "first1s": -16.1,
+   "first3s": -15.8
+  }
+ },
+ "The Verve - Bitter Sweet Symphony": {
+  "id": 398570642,
+  "artist": "The Verve",
+  "title": "Bitter Sweet Symphony",
+  "dzArtist": "The Verve",
+  "dzTitle": "Bitter Sweet Symphony (Remastered 2016)",
+  "album": "Urban Hymns (Remastered 2016)",
+  "vol": {
+   "first1s": -13.3,
+   "first3s": -12.5
+  }
+ },
+ "Spandau Ballet - True": {
+  "id": 4566248,
+  "artist": "Spandau Ballet",
+  "title": "True",
+  "dzArtist": "Spandau Ballet",
+  "dzTitle": "True",
+  "album": "Once More (Digital Album)",
+  "vol": {
+   "first1s": -12.4,
+   "first3s": -12.5
+  }
+ },
+ "Simon & Garfunkel - Mrs. Robinson": {
+  "id": 16148946,
+  "artist": "Simon & Garfunkel",
+  "title": "Mrs. Robinson",
+  "dzArtist": "Simon & Garfunkel",
+  "dzTitle": "Mrs. Robinson",
+  "album": "Old Friends",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.9
+  }
+ },
+ "Foreigner - Hot Blooded": {
+  "id": 3659571,
+  "artist": "Foreigner",
+  "title": "Hot Blooded",
+  "dzArtist": "Foreigner",
+  "dzTitle": "Hot Blooded",
+  "album": "Double Vision (Expanded)",
+  "vol": {
+   "first1s": -13,
+   "first3s": -12.3
+  }
+ },
+ "Little Richard - Tutti Frutti": {
+  "id": 2203627,
+  "artist": "Little Richard",
+  "title": "Tutti Frutti",
+  "dzArtist": "Little Richard",
+  "dzTitle": "Tutti Frutti",
+  "album": "The Very Best Of \"Little Richard\"",
+  "vol": {
+   "first1s": -19.8,
+   "first3s": -17.9
+  }
+ },
+ "Metallica - Enter Sandman": {
+  "id": 1483825212,
+  "artist": "Metallica",
+  "title": "Enter Sandman",
+  "dzArtist": "Metallica",
+  "dzTitle": "Enter Sandman (Remastered 2021)",
+  "album": "Metallica (Remastered 2021)",
+  "vol": {
+   "first1s": -14.8,
+   "first3s": -14.5
+  }
+ },
+ "John Mellencamp - Hurts So Good": {
+  "id": 2512462,
+  "artist": "John Mellencamp",
+  "title": "Hurts So Good",
+  "dzArtist": "John Mellencamp",
+  "dzTitle": "Hurts So Good",
+  "album": "The Best That I Could Do 1978 - 1988",
+  "vol": {
+   "first1s": -16.4,
+   "first3s": -16.5
+  }
+ },
+ "Gloria Gaynor - I Will Survive": {
+  "id": 1421635422,
+  "artist": "Gloria Gaynor",
+  "title": "I Will Survive",
+  "dzArtist": "Gloria Gaynor",
+  "dzTitle": "I Will Survive (Original 7\" Version)",
+  "album": "I Will Survive (Phil Kelsey Remix)",
+  "vol": {
+   "first1s": -24.6,
+   "first3s": -24
+  }
+ },
+ "The Kingsmen - Louie Louie": {
+  "id": 1601661,
+  "artist": "The Kingsmen",
+  "title": "Louie Louie",
+  "dzArtist": "The Kingsmen",
+  "dzTitle": "Louie Louie",
+  "album": "The Best of The Kingsmen",
+  "vol": {
+   "first1s": -16.2,
+   "first3s": -17
+  }
+ },
+ "New Order - Blue Monday": {
+  "id": 131744046,
+  "artist": "New Order",
+  "title": "Blue Monday",
+  "dzArtist": "New Order",
+  "dzTitle": "Blue Monday (2016 Remaster)",
+  "album": "Singles (2016 Remaster)",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -12
+  }
+ },
+ "Fleetwood Mac - Dreams": {
+  "id": 63480987,
+  "artist": "Fleetwood Mac",
+  "title": "Dreams",
+  "dzArtist": "Fleetwood Mac",
+  "dzTitle": "Dreams (2004 Remaster)",
+  "album": "Rumours",
+  "vol": {
+   "first1s": -15.8,
+   "first3s": -15
+  }
+ },
+ "Clean Bandit - Rather Be": {
+  "id": 73982869,
+  "artist": "Clean Bandit",
+  "title": "Rather Be",
+  "dzArtist": "Clean Bandit",
+  "dzTitle": "Rather Be (feat. Jess Glynne)",
+  "album": "Rather Be (feat. Jess Glynne)",
+  "vol": {
+   "first1s": -15.3,
+   "first3s": -14.2
+  }
+ },
+ "Noah Kahan - Stick Season": {
+  "id": 2310201655,
+  "artist": "Noah Kahan",
+  "title": "Stick Season",
+  "dzArtist": "Noah Kahan",
+  "dzTitle": "Stick Season",
+  "album": "Stick Season (We'll All Be Here Forever)",
+  "vol": {
+   "first1s": -16.6,
+   "first3s": -15.8
+  }
+ },
+ "Edith Piaf - Non, je ne regrette rien": {
+  "id": 3156614,
+  "artist": "Edith Piaf",
+  "title": "Non, je ne regrette rien",
+  "dzArtist": "Édith Piaf",
+  "dzTitle": "Non, je ne regrette rien",
+  "album": "milord",
+  "vol": {
+   "first1s": -14.7,
+   "first3s": -14
+  }
+ },
+ "Macklemore & Ryan Lewis - Thrift Shop": {
+  "id": 61424045,
+  "artist": "Macklemore & Ryan Lewis",
+  "title": "Thrift Shop",
+  "dzArtist": "Macklemore & Ryan Lewis",
+  "dzTitle": "Thrift Shop (feat. Wanz)",
+  "album": "The Heist",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -14.1
+  }
+ },
+ "Evanescence - Bring Me to Life": {
+  "id": 80274512,
+  "artist": "Evanescence",
+  "title": "Bring Me to Life",
+  "dzArtist": "Evanescence",
+  "dzTitle": "Bring Me To Life",
+  "album": "Fallen",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -10.5
+  }
+ },
+ "Post Malone - Circles": {
+  "id": 742744952,
+  "artist": "Post Malone",
+  "title": "Circles",
+  "dzArtist": "Post Malone",
+  "dzTitle": "Circles",
+  "album": "Circles",
+  "vol": {
+   "first1s": -9,
+   "first3s": -8.2
+  }
+ },
+ "Katy Perry - I Kissed a Girl": {
+  "id": 3169161,
+  "artist": "Katy Perry",
+  "title": "I Kissed a Girl",
+  "dzArtist": "Katy Perry",
+  "dzTitle": "I Kissed A Girl",
+  "album": "One Of The Boys",
+  "vol": {
+   "first1s": -9.2,
+   "first3s": -8.6
+  }
+ },
+ "Dua Lipa - Don't Start Now": {
+  "id": 793163542,
+  "artist": "Dua Lipa",
+  "title": "Don't Start Now",
+  "dzArtist": "Dua Lipa",
+  "dzTitle": "Don't Start Now",
+  "album": "Don't Start Now",
+  "vol": {
+   "first1s": -11.4,
+   "first3s": -10.5
+  }
+ },
+ "a-ha - Take On Me": {
+  "id": 664107,
+  "artist": "a-ha",
+  "title": "Take On Me",
+  "dzArtist": "a-ha",
+  "dzTitle": "Take on Me",
+  "album": "Hunting High and Low",
+  "vol": {
+   "first1s": -12.4,
+   "first3s": -12.6
+  }
+ },
+ "Panjabi MC - Mundian To Bach Ke": {
+  "id": 2139840647,
+  "artist": "Panjabi MC",
+  "title": "Mundian To Bach Ke",
+  "dzArtist": "Panjabi MC",
+  "dzTitle": "Mundian To Bach Ke",
+  "album": "The Album",
+  "vol": {
+   "first1s": -18.5,
+   "first3s": -14.9
+  }
+ },
+ "Karol G - Tusa": {
+  "id": 796342592,
+  "artist": "Karol G",
+  "title": "Tusa",
+  "dzArtist": "KAROL G",
+  "dzTitle": "Tusa",
+  "album": "Tusa",
+  "vol": {
+   "first1s": -8.2,
+   "first3s": -8.1
+  }
+ },
+ "Yeah Yeah Yeahs - Heads Will Roll": {
+  "id": 2925107,
+  "artist": "Yeah Yeah Yeahs",
+  "title": "Heads Will Roll",
+  "dzArtist": "Yeah Yeah Yeahs",
+  "dzTitle": "Heads Will Roll",
+  "album": "It's Blitz! (Standard Digital Album)",
+  "vol": {
+   "first1s": -14.7,
+   "first3s": -14.8
+  }
+ },
+ "The Turtles - Happy Together": {
+  "id": 2043943,
+  "artist": "The Turtles",
+  "title": "Happy Together",
+  "dzArtist": "The Turtles",
+  "dzTitle": "Happy Together",
+  "album": "Happy Together",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.3
+  }
+ },
+ "Mary J. Blige - Family Affair": {
+  "id": 1161679,
+  "artist": "Mary J. Blige",
+  "title": "Family Affair",
+  "dzArtist": "Mary J. Blige",
+  "dzTitle": "Family Affair",
+  "album": "Reflections - A Retrospective",
+  "vol": {
+   "first1s": -12.4,
+   "first3s": -11.3
+  }
+ },
+ "The Ronettes - Be My Baby": {
+  "id": 12809317,
+  "artist": "The Ronettes",
+  "title": "Be My Baby",
+  "dzArtist": "The Ronettes",
+  "dzTitle": "Be My Baby",
+  "album": "Be My Baby: The Very Best of The Ronettes",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -14.2
+  }
+ },
+ "Dolly Parton - Jolene": {
+  "id": 114422238,
+  "artist": "Dolly Parton",
+  "title": "Jolene",
+  "dzArtist": "Dolly Parton",
+  "dzTitle": "Jolene",
+  "album": "Jolene",
+  "vol": {
+   "first1s": -16.6,
+   "first3s": -17.6
+  }
+ },
+ "The Kooks - Naive": {
+  "id": 3158004,
+  "artist": "The Kooks",
+  "title": "Naive",
+  "dzArtist": "The Kooks",
+  "dzTitle": "Naive",
+  "album": "Naïve",
+  "vol": {
+   "first1s": -14.3,
+   "first3s": -14.9
+  }
+ },
+ "The Proclaimers - I'm Gonna Be (500 Miles)": {
+  "id": 3109247,
+  "artist": "The Proclaimers",
+  "title": "I'm Gonna Be (500 Miles)",
+  "dzArtist": "The Proclaimers",
+  "dzTitle": "I'm Gonna Be (500 Miles)",
+  "album": "The Best Of",
+  "vol": {
+   "first1s": -13.6,
+   "first3s": -13
+  }
+ },
+ "J Balvin - Mi Gente": {
+  "id": 373362011,
+  "artist": "J Balvin",
+  "title": "Mi Gente",
+  "dzArtist": "J Balvin",
+  "dzTitle": "Mi Gente",
+  "album": "Mi Gente",
+  "vol": {
+   "first1s": -8,
+   "first3s": -7.4
+  }
+ },
+ "Journey - Don't Stop Believin'": {
+  "id": 625643,
+  "artist": "Journey",
+  "title": "Don't Stop Believin'",
+  "dzArtist": "Journey",
+  "dzTitle": "Don't Stop Believin'",
+  "album": "The Essential Journey",
+  "vol": {
+   "first1s": -21.8,
+   "first3s": -21.4
+  }
+ },
+ "Inner Circle - Bad Boys": {
+  "id": 2557399732,
+  "artist": "Inner Circle",
+  "title": "Bad Boys",
+  "dzArtist": "Inner Circle",
+  "dzTitle": "Bad Boys",
+  "album": "Blazzin' Fire",
+  "vol": {
+   "first1s": -17.1,
+   "first3s": -13.8
+  }
+ },
+ "Chaka Khan - I'm Every Woman": {
+  "id": 4091349,
+  "artist": "Chaka Khan",
+  "title": "I'm Every Woman",
+  "dzArtist": "Chaka Khan",
+  "dzTitle": "I'm Every Woman",
+  "album": "Chaka",
+  "vol": {
+   "first1s": -15.8,
+   "first3s": -16.1
+  }
+ },
+ "The Four Seasons - December, 1963 (Oh, What a Night)": {
+  "id": 725715,
+  "artist": "The Four Seasons",
+  "title": "December, 1963 (Oh, What a Night)",
+  "dzArtist": "The Four Seasons",
+  "dzTitle": "December, 1963 (Oh What a Night!)",
+  "album": "The Very Best of Frankie Valli & The 4 Seasons",
+  "vol": {
+   "first1s": -17.2,
+   "first3s": -16.1
+  }
+ },
+ "Bruno Mars - Locked Out of Heaven": {
+  "id": 62724015,
+  "artist": "Bruno Mars",
+  "title": "Locked Out of Heaven",
+  "dzArtist": "Bruno Mars",
+  "dzTitle": "Locked out of Heaven",
+  "album": "Unorthodox Jukebox",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -9.7
+  }
+ },
+ "Bachman-Turner Overdrive - You Ain't Seen Nothing Yet": {
+  "id": 2447245,
+  "artist": "Bachman-Turner Overdrive",
+  "title": "You Ain't Seen Nothing Yet",
+  "dzArtist": "Bachman-Turner Overdrive",
+  "dzTitle": "You Ain't Seen Nothing Yet",
+  "album": "Not Fragile",
+  "vol": {
+   "first1s": -25.1,
+   "first3s": -23.1
+  }
+ },
+ "Ray Parker Jr. - Ghostbusters": {
+  "id": 128547767,
+  "artist": "Ray Parker Jr.",
+  "title": "Ghostbusters",
+  "dzArtist": "Ray Parker, Jr.",
+  "dzTitle": "Ghostbusters",
+  "album": "Ghostbusters (Original Motion Picture Soundtrack) (2016)",
+  "vol": {
+   "first1s": -11,
+   "first3s": -10.7
+  }
+ },
+ "Tate McRae - greedy": {
+  "id": 2444176345,
+  "artist": "Tate McRae",
+  "title": "greedy",
+  "dzArtist": "Tate McRae",
+  "dzTitle": "greedy",
+  "album": "greedy",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -10.3
+  }
+ },
+ "Kiss - I Was Made for Lovin' You": {
+  "id": 2267042,
+  "artist": "Kiss",
+  "title": "I Was Made for Lovin' You",
+  "dzArtist": "KISS",
+  "dzTitle": "I Was Made For Lovin' You",
+  "album": "Dynasty",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -14.4
+  }
+ },
+ "Lykke Li - I Follow Rivers": {
+  "id": 1417422022,
+  "artist": "Lykke Li",
+  "title": "I Follow Rivers",
+  "dzArtist": "Lykke Li",
+  "dzTitle": "I Follow Rivers",
+  "album": "Wounded Rhymes (Anniversary Edition)",
+  "vol": {
+   "first1s": -18.4,
+   "first3s": -18.1
+  }
+ },
+ "Backstreet Boys - I Want It That Way": {
+  "id": 13141170,
+  "artist": "Backstreet Boys",
+  "title": "I Want It That Way",
+  "dzArtist": "Backstreet Boys",
+  "dzTitle": "I Want It That Way",
+  "album": "Millennium",
+  "vol": {
+   "first1s": -15.2,
+   "first3s": -12.8
+  }
+ },
+ "Benny Benassi - Satisfaction": {
+  "id": 3412442321,
+  "artist": "Benny Benassi",
+  "title": "Satisfaction",
+  "dzArtist": "Benny Benassi",
+  "dzTitle": "Satisfaction",
+  "album": "Nostalgic Summer Vibes",
+  "vol": {
+   "first1s": -21.8,
+   "first3s": -21.5
+  }
+ },
+ "Benson Boone - Beautiful Things": {
+  "id": 2610711672,
+  "artist": "Benson Boone",
+  "title": "Beautiful Things",
+  "dzArtist": "Benson Boone",
+  "dzTitle": "Beautiful Things",
+  "album": "Beautiful Things",
+  "vol": {
+   "first1s": -9.3,
+   "first3s": -9.7
+  }
+ },
+ "R.E.M. - Losing My Religion": {
+  "id": 136334560,
+  "artist": "R.E.M.",
+  "title": "Losing My Religion",
+  "dzArtist": "R.E.M.",
+  "dzTitle": "Losing My Religion",
+  "album": "Out Of Time",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -11.8
+  }
+ },
+ "Otis Redding - (Sittin' On) The Dock of the Bay": {
+  "id": 495824392,
+  "artist": "Otis Redding",
+  "title": "(Sittin' On) The Dock of the Bay",
+  "dzArtist": "Otis Redding",
+  "dzTitle": "(Sittin' On) the Dock of the Bay",
+  "album": "Dock of the Bay Sessions",
+  "vol": {
+   "first1s": -18.2,
+   "first3s": -18.4
+  }
+ },
+ "Linkin Park - In the End": {
+  "id": 676183,
+  "artist": "Linkin Park",
+  "title": "In the End",
+  "dzArtist": "Linkin Park",
+  "dzTitle": "In the End",
+  "album": "Hybrid Theory (Bonus Edition)",
+  "vol": {
+   "first1s": -10.8,
+   "first3s": -10.7
+  }
+ },
+ "Rage Against the Machine - Killing in the Name": {
+  "id": 62082829,
+  "artist": "Rage Against the Machine",
+  "title": "Killing in the Name",
+  "dzArtist": "Rage Against the Machine",
+  "dzTitle": "Killing In The Name",
+  "album": "Rage Against The Machine - XX (20th Anniversary Special Edition)",
+  "vol": {
+   "first1s": -13.5,
+   "first3s": -11.6
+  }
+ },
+ "Lynyrd Skynyrd - Sweet Home Alabama": {
+  "id": 24949681,
+  "artist": "Lynyrd Skynyrd",
+  "title": "Sweet Home Alabama",
+  "dzArtist": "Lynyrd Skynyrd",
+  "dzTitle": "Sweet Home Alabama",
+  "album": "Second Helping (Expanded Edition)",
+  "vol": {
+   "first1s": -19,
+   "first3s": -18.9
+  }
+ },
+ "Maroon 5 - Moves Like Jagger": {
+  "id": 107369616,
+  "artist": "Maroon 5",
+  "title": "Moves Like Jagger",
+  "dzArtist": "Maroon 5",
+  "dzTitle": "Moves Like Jagger",
+  "album": "Singles",
+  "vol": {
+   "first1s": -9.5,
+   "first3s": -9.5
+  }
+ },
+ "Alphaville - Big in Japan": {
+  "id": 698260,
+  "artist": "Alphaville",
+  "title": "Big in Japan",
+  "dzArtist": "Alphaville",
+  "dzTitle": "Big in Japan",
+  "album": "Forever Young",
+  "vol": {
+   "first1s": -24.6,
+   "first3s": -23.3
+  }
+ },
+ "Golden Earring - Radar Love": {
+  "id": 60702996,
+  "artist": "Golden Earring",
+  "title": "Radar Love",
+  "dzArtist": "Golden Earring",
+  "dzTitle": "Radar Love",
+  "album": "The Continuing Story Of Radar Love",
+  "vol": {
+   "first1s": -16.5,
+   "first3s": -15.8
+  }
+ },
+ "Kaiser Chiefs - I Predict a Riot": {
+  "id": 26608061,
+  "artist": "Kaiser Chiefs",
+  "title": "I Predict a Riot",
+  "dzArtist": "Kaiser Chiefs",
+  "dzTitle": "I Predict A Riot",
+  "album": "Souvenir : The Singles 2004 - 2012",
+  "vol": {
+   "first1s": -9.3,
+   "first3s": -8.7
+  }
+ },
+ "Frank Sinatra - Fly Me to the Moon": {
+  "id": 71483067,
+  "artist": "Frank Sinatra",
+  "title": "Fly Me to the Moon",
+  "dzArtist": "Frank Sinatra",
+  "dzTitle": "Fly Me To The Moon (2008 Remastered)",
+  "album": "Nothing But The Best (2008 Remastered)",
+  "vol": {
+   "first1s": -16.2,
+   "first3s": -16.7
+  }
+ },
+ "Keane - Somewhere Only We Know": {
+  "id": 2317363,
+  "artist": "Keane",
+  "title": "Somewhere Only We Know",
+  "dzArtist": "Keane",
+  "dzTitle": "Somewhere Only We Know",
+  "album": "Hopes And Fears",
+  "vol": {
+   "first1s": -19.1,
+   "first3s": -17.5
+  }
+ },
+ "Bob Dylan - Like a Rolling Stone": {
+  "id": 14477354,
+  "artist": "Bob Dylan",
+  "title": "Like a Rolling Stone",
+  "dzArtist": "Bob Dylan",
+  "dzTitle": "Like a Rolling Stone",
+  "album": "Highway 61 Revisited",
+  "vol": {
+   "first1s": -14.9,
+   "first3s": -15.1
+  }
+ },
+ "Jimmy Cliff - You Can Get It If You Really Want": {
+  "id": 1106498962,
+  "artist": "Jimmy Cliff",
+  "title": "You Can Get It If You Really Want",
+  "dzArtist": "Jimmy Cliff",
+  "dzTitle": "You Can Get It If You Really Want",
+  "album": "The Harder They Come (Original Motion Picture Soundtrack)",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -15.1
+  }
+ },
+ "Lou Bega - Mambo No. 5 (A Little Bit of...)": {
+  "id": 434625962,
+  "artist": "Lou Bega",
+  "title": "Mambo No. 5 (A Little Bit of...)",
+  "dzArtist": "Lou Bega",
+  "dzTitle": "Mambo No. 5 (a Little Bit of...)",
+  "album": "A Little Bit of Mambo",
+  "vol": {
+   "first1s": -12.1,
+   "first3s": -12.8
+  }
+ },
+ "Maluma - Hawái": {
+  "id": 1032957942,
+  "artist": "Maluma",
+  "title": "Hawái",
+  "dzArtist": "Maluma",
+  "dzTitle": "Hawái",
+  "album": "Hawái",
+  "vol": {
+   "first1s": -7.9,
+   "first3s": -8
+  }
+ },
+ "George Michael - Faith": {
+  "id": 8146779,
+  "artist": "George Michael",
+  "title": "Faith",
+  "dzArtist": "George Michael",
+  "dzTitle": "Faith (Remastered)",
+  "album": "Faith",
+  "vol": {
+   "first1s": -21.7,
+   "first3s": -20.6
+  }
+ },
+ "Lil Wayne - Lollipop": {
+  "id": 884266,
+  "artist": "Lil Wayne",
+  "title": "Lollipop",
+  "dzArtist": "Lil Wayne",
+  "dzTitle": "Lollipop",
+  "album": "Lollipop",
+  "vol": {
+   "first1s": -18.3,
+   "first3s": -13.6
+  }
+ },
+ "Ricky Martin - Livin' la Vida Loca": {
+  "id": 13704591,
+  "artist": "Ricky Martin",
+  "title": "Livin' la Vida Loca",
+  "dzArtist": "Ricky Martin",
+  "dzTitle": "Livin' la Vida Loca",
+  "album": "Ricky Martin",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -10.3
+  }
+ },
+ "Starship - We Built This City": {
+  "id": 602137972,
+  "artist": "Starship",
+  "title": "We Built This City",
+  "dzArtist": "Starship",
+  "dzTitle": "We Built This City",
+  "album": "Knee Deep In The Hoopla",
+  "vol": {
+   "first1s": -13.4,
+   "first3s": -14.3
+  }
+ },
+ "Stromae - Alors on danse": {
+  "id": 7046192,
+  "artist": "Stromae",
+  "title": "Alors on danse",
+  "dzArtist": "Stromae",
+  "dzTitle": "Alors On Danse (Featuring Erik Hassle)",
+  "album": "Alors On Danse",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -10.7
+  }
+ },
+ "Glenn Miller - In the Mood": {
+  "id": 570273,
+  "artist": "Glenn Miller",
+  "title": "In the Mood",
+  "dzArtist": "Glenn Miller",
+  "dzTitle": "In The Mood",
+  "album": "The Essential Glenn Miller",
+  "vol": {
+   "first1s": -21.1,
+   "first3s": -20.7
+  }
+ },
+ "Rammstein - Du hast": {
+  "id": 630595142,
+  "artist": "Rammstein",
+  "title": "Du hast",
+  "dzArtist": "Rammstein",
+  "dzTitle": "Du hast",
+  "album": "Sehnsucht",
+  "vol": {
+   "first1s": -14.1,
+   "first3s": -14.5
+  }
+ },
+ "Eric Prydz - Call on Me": {
+  "id": 340051261,
+  "artist": "Eric Prydz",
+  "title": "Call on Me",
+  "dzArtist": "Eric Prydz",
+  "dzTitle": "Call on Me",
+  "album": "Call On Me (Remixes)",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -15.7
+  }
+ },
+ "The Cardigans - Lovefool": {
+  "id": 910474,
+  "artist": "The Cardigans",
+  "title": "Lovefool",
+  "dzArtist": "The Cardigans",
+  "dzTitle": "Lovefool",
+  "album": "Best Of",
+  "vol": {
+   "first1s": -12.6,
+   "first3s": -12.2
+  }
+ },
+ "Bill Haley & His Comets - Rock Around the Clock": {
+  "id": 1749949,
+  "artist": "Bill Haley & His Comets",
+  "title": "Rock Around the Clock",
+  "dzArtist": "Bill Haley & His Comets",
+  "dzTitle": "Rock Around The Clock",
+  "album": "Rockabilly Original Masters",
+  "vol": {
+   "first1s": -18.7,
+   "first3s": -18.3
+  }
+ },
+ "Soundgarden - Black Hole Sun": {
+  "id": 78631539,
+  "artist": "Soundgarden",
+  "title": "Black Hole Sun",
+  "dzArtist": "Soundgarden",
+  "dzTitle": "Black Hole Sun",
+  "album": "Superunknown (Super Deluxe)",
+  "vol": {
+   "first1s": -14.7,
+   "first3s": -13.7
+  }
+ },
+ "Tina Turner - The Best": {
+  "id": 3142379,
+  "artist": "Tina Turner",
+  "title": "The Best",
+  "dzArtist": "Tina Turner",
+  "dzTitle": "The Best",
+  "album": "Tina!",
+  "vol": {
+   "first1s": -19.4,
+   "first3s": -19
+  }
+ },
+ "Massive Attack - Teardrop": {
+  "id": 3129748,
+  "artist": "Massive Attack",
+  "title": "Teardrop",
+  "dzArtist": "Massive Attack",
+  "dzTitle": "Teardrop",
+  "album": "Mezzanine",
+  "vol": {
+   "first1s": -15.9,
+   "first3s": -12.6
+  }
+ },
+ "Rosalía - Malamente": {
+  "id": 501851822,
+  "artist": "Rosalía",
+  "title": "Malamente",
+  "dzArtist": "ROSALÍA",
+  "dzTitle": "MALAMENTE",
+  "album": "MALAMENTE",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -9.4
+  }
+ },
+ "Los Del Rio - Macarena": {
+  "id": 990761,
+  "artist": "Los Del Rio",
+  "title": "Macarena",
+  "dzArtist": "Los Del Río",
+  "dzTitle": "Macarena",
+  "album": "Fiesta Macarena",
+  "vol": {
+   "first1s": -14.9,
+   "first3s": -14.8
+  }
+ },
+ "The B-52's - Love Shack": {
+  "id": 3929350,
+  "artist": "The B-52's",
+  "title": "Love Shack",
+  "dzArtist": "The B-52's",
+  "dzTitle": "Love Shack",
+  "album": "Cosmic Thing",
+  "vol": {
+   "first1s": -15.3,
+   "first3s": -15.3
+  }
+ },
+ "Carly Rae Jepsen - Call Me Maybe": {
+  "id": 17826508,
+  "artist": "Carly Rae Jepsen",
+  "title": "Call Me Maybe",
+  "dzArtist": "Carly Rae Jepsen",
+  "dzTitle": "Call Me Maybe",
+  "album": "Call Me Maybe",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -10.2
+  }
+ },
+ "Celine Dion - My Heart Will Go On": {
+  "id": 2850969152,
+  "artist": "Celine Dion",
+  "title": "My Heart Will Go On",
+  "dzArtist": "Céline Dion",
+  "dzTitle": "My Heart Will Go On",
+  "album": "I AM: CELINE DION (Original Motion Picture Soundtrack)",
+  "vol": {
+   "first1s": -15.7,
+   "first3s": -15.6
+  }
+ },
+ "Roy Orbison - Oh, Pretty Woman": {
+  "id": 78033230,
+  "artist": "Roy Orbison",
+  "title": "Oh, Pretty Woman",
+  "dzArtist": "Roy Orbison",
+  "dzTitle": "Oh, Pretty Woman",
+  "album": "Oh, Pretty Woman",
+  "vol": {
+   "first1s": -14.2,
+   "first3s": -14.5
+  }
+ },
+ "Alan Walker - Faded": {
+  "id": 140295501,
+  "artist": "Alan Walker",
+  "title": "Faded",
+  "dzArtist": "Alan Walker",
+  "dzTitle": "Faded",
+  "album": "Faded",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -12.1
+  }
+ },
+ "Kenya Grace - Strangers": {
+  "id": 2427437035,
+  "artist": "Kenya Grace",
+  "title": "Strangers",
+  "dzArtist": "Kenya Grace",
+  "dzTitle": "Strangers",
+  "album": "Strangers",
+  "vol": {
+   "first1s": -10.7,
+   "first3s": -10.7
+  }
+ },
+ "Lukas Graham - 7 Years": {
+  "id": 541194142,
+  "artist": "Lukas Graham",
+  "title": "7 Years",
+  "dzArtist": "Lukas Graham",
+  "dzTitle": "7 Years",
+  "album": "Holiday Songs",
+  "vol": {
+   "first1s": -18.2,
+   "first3s": -16.8
+  }
+ },
+ "Des'ree - You Gotta Be": {
+  "id": 866837,
+  "artist": "Des'ree",
+  "title": "You Gotta Be",
+  "dzArtist": "Des'ree",
+  "dzTitle": "You Gotta Be",
+  "album": "Supernatural",
+  "vol": {
+   "first1s": -11.4,
+   "first3s": -11.3
+  }
+ },
+ "Sean Paul - Temperature": {
+  "id": 662729,
+  "artist": "Sean Paul",
+  "title": "Temperature",
+  "dzArtist": "Sean Paul",
+  "dzTitle": "Temperature",
+  "album": "The Trinity",
+  "vol": {
+   "first1s": -15.5,
+   "first3s": -14.4
+  }
+ },
+ "Third Eye Blind - Semi-Charmed Life": {
+  "id": 685709,
+  "artist": "Third Eye Blind",
+  "title": "Semi-Charmed Life",
+  "dzArtist": "Third Eye Blind",
+  "dzTitle": "Semi-Charmed Life (2006 Remaster)",
+  "album": "A Collection",
+  "vol": {
+   "first1s": -10.3,
+   "first3s": -10.6
+  }
+ },
+ "Ellie Goulding - Lights": {
+  "id": 7667349,
+  "artist": "Ellie Goulding",
+  "title": "Lights",
+  "dzArtist": "Ellie Goulding",
+  "dzTitle": "Lights (Single Version)",
+  "album": "Bright Lights (Lights Re-pack / Bonus Version)",
+  "vol": {
+   "first1s": -8.8,
+   "first3s": -8.8
+  }
+ },
+ "Frankie Goes to Hollywood - Relax": {
+  "id": 479307582,
+  "artist": "Frankie Goes to Hollywood",
+  "title": "Relax",
+  "dzArtist": "Frankie Goes to Hollywood",
+  "dzTitle": "Relax",
+  "album": "Maximum Joy",
+  "vol": {
+   "first1s": -15.9,
+   "first3s": -14.5
+  }
+ },
+ "Lady Gaga - Bad Romance": {
+  "id": 4601933,
+  "artist": "Lady Gaga",
+  "title": "Bad Romance",
+  "dzArtist": "Lady Gaga",
+  "dzTitle": "Bad Romance",
+  "album": "Bad Romance",
+  "vol": {
+   "first1s": -10.6,
+   "first3s": -10.3
+  }
+ },
+ "Thin Lizzy - The Boys Are Back in Town": {
+  "id": 1101200,
+  "artist": "Thin Lizzy",
+  "title": "The Boys Are Back in Town",
+  "dzArtist": "Thin Lizzy",
+  "dzTitle": "The Boys Are Back In Town",
+  "album": "Jailbreak",
+  "vol": {
+   "first1s": -16.3,
+   "first3s": -15.7
+  }
+ },
+ "OutKast - Hey Ya!": {
+  "id": 628266,
+  "artist": "OutKast",
+  "title": "Hey Ya!",
+  "dzArtist": "Outkast",
+  "dzTitle": "Hey Ya!",
+  "album": "Speakerboxxx/The Love Below",
+  "vol": {
+   "first1s": -8.8,
+   "first3s": -9
+  }
+ },
+ "Luis Fonsi - Despacito": {
+  "id": 623698142,
+  "artist": "Luis Fonsi",
+  "title": "Despacito",
+  "dzArtist": "Luis Fonsi",
+  "dzTitle": "Despacito",
+  "album": "VIDA",
+  "vol": {
+   "first1s": -16.4,
+   "first3s": -16.5
+  }
+ },
+ "UB40 - Red Red Wine": {
+  "id": 3129568,
+  "artist": "UB40",
+  "title": "Red Red Wine",
+  "dzArtist": "UB40",
+  "dzTitle": "Red Red Wine",
+  "album": "The Very Best Of UB40",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -13.7
+  }
+ },
+ "Damian Marley - Welcome to Jamrock": {
+  "id": 1575375,
+  "artist": "Damian Marley",
+  "title": "Welcome to Jamrock",
+  "dzArtist": "Damian Marley",
+  "dzTitle": "Welcome To Jamrock",
+  "album": "Welcome to Jamrock",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -11.8
+  }
+ },
+ "Lewis Capaldi - Someone You Loved": {
+  "id": 582143242,
+  "artist": "Lewis Capaldi",
+  "title": "Someone You Loved",
+  "dzArtist": "Lewis Capaldi",
+  "dzTitle": "Someone You Loved",
+  "album": "Breach",
+  "vol": {
+   "first1s": -11.4,
+   "first3s": -10
+  }
+ },
+ "Modern Talking - You're My Heart, You're My Soul": {
+  "id": 548507,
+  "artist": "Modern Talking",
+  "title": "You're My Heart, You're My Soul",
+  "dzArtist": "Modern Talking",
+  "dzTitle": "You're My Heart, You're My Soul",
+  "album": "Dieter - the hits",
+  "vol": {
+   "first1s": -15.1,
+   "first3s": -14.7
+  }
+ },
+ "Queen - Don't Stop Me Now": {
+  "id": 4092329741,
+  "artist": "Queen",
+  "title": "Don't Stop Me Now",
+  "dzArtist": "Queen",
+  "dzTitle": "Don't Stop Me Now",
+  "album": "Jazz",
+  "vol": {
+   "first1s": -13.5,
+   "first3s": -13
+  }
+ },
+ "Dr. Alban - It's My Life": {
+  "id": 3783357532,
+  "artist": "Dr. Alban",
+  "title": "It's My Life",
+  "dzArtist": "Dr. Alban",
+  "dzTitle": "It's My Life",
+  "album": "One Love (Second Edition)",
+  "vol": {
+   "first1s": -14.9,
+   "first3s": -14.8
+  }
+ },
+ "Bobby McFerrin - Don't Worry Be Happy": {
+  "id": 3127387,
+  "artist": "Bobby McFerrin",
+  "title": "Don't Worry Be Happy",
+  "dzArtist": "Bobby McFerrin",
+  "dzTitle": "Don't Worry Be Happy",
+  "album": "Simple Pleasures",
+  "vol": {
+   "first1s": -23.7,
+   "first3s": -24.9
+  }
+ },
+ "Vanilla Ice - Ice Ice Baby": {
+  "id": 2397026,
+  "artist": "Vanilla Ice",
+  "title": "Ice Ice Baby",
+  "dzArtist": "Vanilla Ice",
+  "dzTitle": "Ice Ice Baby",
+  "album": "Vanilla Ice Is Back! - Hip Hop Classics",
+  "vol": {
+   "first1s": -9.9,
+   "first3s": -9.5
+  }
+ },
+ "Mika - Grace Kelly": {
+  "id": 953602,
+  "artist": "Mika",
+  "title": "Grace Kelly",
+  "dzArtist": "MIKA",
+  "dzTitle": "Grace Kelly",
+  "album": "Life In Cartoon Motion (UK eDeluxe Album)",
+  "vol": {
+   "first1s": -11,
+   "first3s": -10.9
+  }
+ },
+ "Rick Springfield - Jessie's Girl": {
+  "id": 454843722,
+  "artist": "Rick Springfield",
+  "title": "Jessie's Girl",
+  "dzArtist": "Rick Springfield",
+  "dzTitle": "Jessie's Girl",
+  "album": "Jessie's Girl",
+  "vol": {
+   "first1s": -22.1,
+   "first3s": -23.7
+  }
+ },
+ "Shaboozey - A Bar Song (Tipsy)": {
+  "id": 2729273551,
+  "artist": "Shaboozey",
+  "title": "A Bar Song (Tipsy)",
+  "dzArtist": "Shaboozey",
+  "dzTitle": "A Bar Song (Tipsy)",
+  "album": "A Bar Song (Tipsy)",
+  "vol": {
+   "first1s": -9.5,
+   "first3s": -9.9
+  }
+ },
+ "The Animals - The House of the Rising Sun": {
+  "id": 3155135,
+  "artist": "The Animals",
+  "title": "The House of the Rising Sun",
+  "dzArtist": "The Animals",
+  "dzTitle": "House of the Rising Sun",
+  "album": "The Best of the Animals",
+  "vol": {
+   "first1s": -15.1,
+   "first3s": -16
+  }
+ },
+ "Lady A - Need You Now": {
+  "id": 5902858,
+  "artist": "Lady A",
+  "title": "Need You Now",
+  "dzArtist": "Lady A",
+  "dzTitle": "Need You Now",
+  "album": "Need You Now",
+  "vol": {
+   "first1s": -14.9,
+   "first3s": -12.3
+  }
+ },
+ "Sérgio Mendes - Mas Que Nada": {
+  "id": 1184182,
+  "artist": "Sérgio Mendes",
+  "title": "Mas Que Nada",
+  "dzArtist": "Sergio Mendes & Brasil '66",
+  "dzTitle": "Mas Que Nada",
+  "album": "Mas Que Nada",
+  "vol": {
+   "first1s": -16.5,
+   "first3s": -12.6
+  }
+ },
+ "The Chainsmokers - Closer": {
+  "id": 129310248,
+  "artist": "The Chainsmokers",
+  "title": "Closer",
+  "dzArtist": "The Chainsmokers",
+  "dzTitle": "Closer",
+  "album": "Closer",
+  "vol": {
+   "first1s": -12,
+   "first3s": -12
+  }
+ },
+ "Aretha Franklin - Respect": {
+  "id": 904732,
+  "artist": "Aretha Franklin",
+  "title": "Respect",
+  "dzArtist": "Aretha Franklin",
+  "dzTitle": "Respect",
+  "album": "I Never Loved a Man the Way I Love You",
+  "vol": {
+   "first1s": -13.6,
+   "first3s": -13.7
+  }
+ },
+ "Stardust - Music Sounds Better with You": {
+  "id": 695110932,
+  "artist": "Stardust",
+  "title": "Music Sounds Better with You",
+  "dzArtist": "Stardust",
+  "dzTitle": "Music Sounds Better With You",
+  "album": "Music Sounds Better With You",
+  "vol": {
+   "first1s": -10.5,
+   "first3s": -10.2
+  }
+ },
+ "Lauryn Hill - Doo Wop (That Thing)": {
+  "id": 15194515,
+  "artist": "Lauryn Hill",
+  "title": "Doo Wop (That Thing)",
+  "dzArtist": "Lauryn Hill",
+  "dzTitle": "Doo Wop (That Thing)",
+  "album": "Pop Music: The Modern Era 1976-1999",
+  "vol": {
+   "first1s": -13.1,
+   "first3s": -14.7
+  }
+ },
+ "The Knack - My Sharona": {
+  "id": 3248376,
+  "artist": "The Knack",
+  "title": "My Sharona",
+  "dzArtist": "The Knack",
+  "dzTitle": "My Sharona",
+  "album": "Get The Knack",
+  "vol": {
+   "first1s": -17.4,
+   "first3s": -17.2
+  }
+ },
+ "Chubby Checker - The Twist": {
+  "id": 64638140,
+  "artist": "Chubby Checker",
+  "title": "The Twist",
+  "dzArtist": "Chubby Checker",
+  "dzTitle": "The Twist",
+  "album": "Chubby Checker Classics",
+  "vol": {
+   "first1s": -15.9,
+   "first3s": -15.5
+  }
+ },
+ "The Doobie Brothers - Listen to the Music": {
+  "id": 775032,
+  "artist": "The Doobie Brothers",
+  "title": "Listen to the Music",
+  "dzArtist": "The Doobie Brothers",
+  "dzTitle": "Listen to the Music (Single Version; 2006 Remaster)",
+  "album": "The Very Best Of",
+  "vol": {
+   "first1s": -17.1,
+   "first3s": -16.7
+  }
+ },
+ "Eurythmics - Sweet Dreams (Are Made of This)": {
+  "id": 561836,
+  "artist": "Eurythmics",
+  "title": "Sweet Dreams (Are Made of This)",
+  "dzArtist": "Eurythmics",
+  "dzTitle": "Sweet Dreams (Are Made of This) (2005 Remaster)",
+  "album": "Sweet Dreams (Are Made Of This)",
+  "vol": {
+   "first1s": -17.2,
+   "first3s": -18.4
+  }
+ },
+ "Sly & The Family Stone - Everyday People": {
+  "id": 534508,
+  "artist": "Sly & The Family Stone",
+  "title": "Everyday People",
+  "dzArtist": "Sly & The Family Stone",
+  "dzTitle": "Everyday People",
+  "album": "Stand",
+  "vol": {
+   "first1s": -16.9,
+   "first3s": -17
+  }
+ },
+ "Laura Branigan - Gloria": {
+  "id": 675801,
+  "artist": "Laura Branigan",
+  "title": "Gloria",
+  "dzArtist": "Laura Branigan",
+  "dzTitle": "Gloria",
+  "album": "The Best of Branigan",
+  "vol": {
+   "first1s": -12.6,
+   "first3s": -13.1
+  }
+ },
+ "Faithless - Insomnia": {
+  "id": 15641322,
+  "artist": "Faithless",
+  "title": "Insomnia",
+  "dzArtist": "Faithless",
+  "dzTitle": "Insomnia",
+  "album": "Reverence / Irreverence",
+  "vol": {
+   "first1s": -21.4,
+   "first3s": -21.3
+  }
+ },
+ "Pat Benatar - Hit Me with Your Best Shot": {
+  "id": 3312985,
+  "artist": "Pat Benatar",
+  "title": "Hit Me with Your Best Shot",
+  "dzArtist": "Pat Benatar",
+  "dzTitle": "Hit Me With Your Best Shot",
+  "album": "Crimes Of Passion",
+  "vol": {
+   "first1s": -17.9,
+   "first3s": -17.8
+  }
+ },
+ "Percy Sledge - When a Man Loves a Woman": {
+  "id": 727540,
+  "artist": "Percy Sledge",
+  "title": "When a Man Loves a Woman",
+  "dzArtist": "Percy Sledge",
+  "dzTitle": "When a Man Loves a Woman",
+  "album": "When a Man Loves a Woman",
+  "vol": {
+   "first1s": -21.9,
+   "first3s": -22.6
+  }
+ },
+ "Rihanna - Umbrella": {
+  "id": 925106,
+  "artist": "Rihanna",
+  "title": "Umbrella",
+  "dzArtist": "Rihanna",
+  "dzTitle": "Umbrella",
+  "album": "Good Girl Gone Bad: Reloaded",
+  "vol": {
+   "first1s": -12.2,
+   "first3s": -11.8
+  }
+ },
+ "Tame Impala - The Less I Know the Better": {
+  "id": 103052662,
+  "artist": "Tame Impala",
+  "title": "The Less I Know the Better",
+  "dzArtist": "Tame Impala",
+  "dzTitle": "The Less I Know The Better",
+  "album": "Currents",
+  "vol": {
+   "first1s": -9.3,
+   "first3s": -9.4
+  }
+ },
+ "Gipsy Kings - Bamboleo": {
+  "id": 958647812,
+  "artist": "Gipsy Kings",
+  "title": "Bamboleo",
+  "dzArtist": "Gipsy Kings",
+  "dzTitle": "Bamboléo",
+  "album": "Gipsy Kings",
+  "vol": {
+   "first1s": -18.5,
+   "first3s": -18.4
+  }
+ },
+ "Harry Belafonte - Day-O (The Banana Boat Song)": {
+  "id": 16045403,
+  "artist": "Harry Belafonte",
+  "title": "Day-O (The Banana Boat Song)",
+  "dzArtist": "Harry Belafonte",
+  "dzTitle": "Day-O (The Banana Boat Song)",
+  "album": "Day-O",
+  "vol": {
+   "first1s": -18.5,
+   "first3s": -19.1
+  }
+ },
+ "BLACKPINK - DDU-DU DDU-DU": {
+  "id": 623470292,
+  "artist": "BLACKPINK",
+  "title": "DDU-DU DDU-DU",
+  "dzArtist": "BLACKPINK",
+  "dzTitle": "DDU-DU DDU-DU",
+  "album": "SQUARE UP",
+  "vol": {
+   "first1s": -14.9,
+   "first3s": -12.5
+  }
+ },
+ "Jack Harlow - First Class": {
+  "id": 1711360637,
+  "artist": "Jack Harlow",
+  "title": "First Class",
+  "dzArtist": "Jack Harlow",
+  "dzTitle": "First Class",
+  "album": "First Class",
+  "vol": {
+   "first1s": -9.3,
+   "first3s": -12
+  }
+ },
+ "Bobby Brown - My Prerogative": {
+  "id": 921945582,
+  "artist": "Bobby Brown",
+  "title": "My Prerogative",
+  "dzArtist": "Bobby Brown",
+  "dzTitle": "My Prerogative",
+  "album": "Don't Be Cruel (Expanded Edition)",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -15.4
+  }
+ },
+ "ABBA - Dancing Queen": {
+  "id": 884025,
+  "artist": "ABBA",
+  "title": "Dancing Queen",
+  "dzArtist": "ABBA",
+  "dzTitle": "Dancing Queen",
+  "album": "ABBA Gold",
+  "vol": {
+   "first1s": -14.4,
+   "first3s": -13
+  }
+ },
+ "George Ezra - Budapest": {
+  "id": 71220746,
+  "artist": "George Ezra",
+  "title": "Budapest",
+  "dzArtist": "George Ezra",
+  "dzTitle": "Budapest",
+  "album": "Did You Hear the Rain?",
+  "vol": {
+   "first1s": -20.8,
+   "first3s": -21.6
+  }
+ },
+ "The Notorious B.I.G. - Hypnotize": {
+  "id": 3616651,
+  "artist": "The Notorious B.I.G.",
+  "title": "Hypnotize",
+  "dzArtist": "The Notorious B.I.G.",
+  "dzTitle": "Hypnotize (2007 Remaster)",
+  "album": "Greatest Hits",
+  "vol": {
+   "first1s": -10.2,
+   "first3s": -11.4
+  }
+ },
+ "Frankie Valli - Can't Take My Eyes Off You": {
+  "id": 725689,
+  "artist": "Frankie Valli",
+  "title": "Can't Take My Eyes Off You",
+  "dzArtist": "Frankie Valli",
+  "dzTitle": "Can't Take My Eyes off You",
+  "album": "The Very Best of Frankie Valli & The 4 Seasons",
+  "vol": {
+   "first1s": -15.4,
+   "first3s": -15.8
+  }
+ },
+ "Bee Gees - Stayin' Alive": {
+  "id": 139138743,
+  "artist": "Bee Gees",
+  "title": "Stayin' Alive",
+  "dzArtist": "Bee Gees",
+  "dzTitle": "Stayin Alive",
+  "album": "The Ultimate Bee Gees",
+  "vol": {
+   "first1s": -13.4,
+   "first3s": -11.8
+  }
+ },
+ "P!nk - Get the Party Started": {
+  "id": 655356162,
+  "artist": "P!nk",
+  "title": "Get the Party Started",
+  "dzArtist": "P!nk",
+  "dzTitle": "Get the Party Started",
+  "album": "M!ssundaztood (Expanded Edition)",
+  "vol": {
+   "first1s": -10,
+   "first3s": -10.2
+  }
+ },
+ "Counting Crows - Mr. Jones": {
+  "id": 1138006,
+  "artist": "Counting Crows",
+  "title": "Mr. Jones",
+  "dzArtist": "Counting Crows",
+  "dzTitle": "Mr. Jones",
+  "album": "Films About Ghosts (The Best Of Counting Crows)",
+  "vol": {
+   "first1s": -12.5,
+   "first3s": -12.8
+  }
+ },
+ "Baccara - Yes Sir, I Can Boogie": {
+  "id": 16235816,
+  "artist": "Baccara",
+  "title": "Yes Sir, I Can Boogie",
+  "dzArtist": "Baccara",
+  "dzTitle": "Yes Sir, I Can Boogie",
+  "album": "Yes Sir, I Can Boogie",
+  "vol": {
+   "first1s": -15.8,
+   "first3s": -17
+  }
+ },
+ "House of Pain - Jump Around": {
+  "id": 1584589772,
+  "artist": "House of Pain",
+  "title": "Jump Around",
+  "dzArtist": "House of Pain",
+  "dzTitle": "Jump Around",
+  "album": "Hi-Five: House Of Pain",
+  "vol": {
+   "first1s": -12.1,
+   "first3s": -12.3
+  }
+ },
+ "Kenny Rogers - The Gambler": {
+  "id": 3108438,
+  "artist": "Kenny Rogers",
+  "title": "The Gambler",
+  "dzArtist": "Kenny Rogers",
+  "dzTitle": "The Gambler",
+  "album": "The Gambler",
+  "vol": {
+   "first1s": -24.8,
+   "first3s": -22.9
+  }
+ },
+ "DJ Snake - Turn Down for What": {
+  "id": 73707710,
+  "artist": "DJ Snake",
+  "title": "Turn Down for What",
+  "dzArtist": "DJ Snake",
+  "dzTitle": "Turn Down for What",
+  "album": "Turn Down for What",
+  "vol": {
+   "first1s": -7.9,
+   "first3s": -7.9
+  }
+ },
+ "Justin Timberlake - SexyBack": {
+  "id": 15489383,
+  "artist": "Justin Timberlake",
+  "title": "SexyBack",
+  "dzArtist": "Justin Timberlake",
+  "dzTitle": "SexyBack (feat. Timbaland)",
+  "album": "FutureSex/LoveSounds Deluxe Edition",
+  "vol": {
+   "first1s": -10.4,
+   "first3s": -10.5
+  }
+ },
+ "Patsy Cline - Crazy": {
+  "id": 910546232,
+  "artist": "Patsy Cline",
+  "title": "Crazy",
+  "dzArtist": "Patsy Cline",
+  "dzTitle": "Crazy",
+  "album": "Patsy Cline - Crazy",
+  "vol": {
+   "first1s": -16.3,
+   "first3s": -19.1
+  }
+ },
+ "Al Green - Let's Stay Together": {
+  "id": 97095572,
+  "artist": "Al Green",
+  "title": "Let's Stay Together",
+  "dzArtist": "Al Green",
+  "dzTitle": "Let's Stay Together",
+  "album": "Let's Stay Together",
+  "vol": {
+   "first1s": -15.1,
+   "first3s": -15.4
+  }
+ },
+ "Rush - Tom Sawyer": {
+  "id": 10303625,
+  "artist": "Rush",
+  "title": "Tom Sawyer",
+  "dzArtist": "Rush",
+  "dzTitle": "Tom Sawyer",
+  "album": "Moving Pictures (2011 Remaster)",
+  "vol": {
+   "first1s": -15.6,
+   "first3s": -15.9
+  }
+ },
+ "Panic! At The Disco - I Write Sins Not Tragedies": {
+  "id": 5094040,
+  "artist": "Panic! At The Disco",
+  "title": "I Write Sins Not Tragedies",
+  "dzArtist": "Panic! At the Disco",
+  "dzTitle": "I Write Sins Not Tragedies",
+  "album": "A Fever You Can't Sweat Out",
+  "vol": {
+   "first1s": -10,
+   "first3s": -10.1
+  }
+ },
+ "Pink Floyd - Another Brick in the Wall, Pt. 2": {
+  "id": 116914094,
+  "artist": "Pink Floyd",
+  "title": "Another Brick in the Wall, Pt. 2",
+  "dzArtist": "Pink Floyd",
+  "dzTitle": "Another Brick in the Wall, Pt. 2",
+  "album": "The Wall",
+  "vol": {
+   "first1s": -20.8,
+   "first3s": -21.3
+  }
+ },
+ "Daft Punk - One More Time": {
+  "id": 3157685,
+  "artist": "Daft Punk",
+  "title": "One More Time",
+  "dzArtist": "Daft Punk",
+  "dzTitle": "One More Time (Short Radio Edit)",
+  "album": "One More Time",
+  "vol": {
+   "first1s": -12.9,
+   "first3s": -12.7
+  }
+ },
+ "The Prodigy - Firestarter": {
+  "id": 62126191,
+  "artist": "The Prodigy",
+  "title": "Firestarter",
+  "dzArtist": "The Prodigy",
+  "dzTitle": "Firestarter",
+  "album": "The Fat of the Land - Expanded Edition",
+  "vol": {
+   "first1s": -10.2,
+   "first3s": -10.6
+  }
+ },
+ "The Killers - Mr. Brightside": {
+  "id": 953097,
+  "artist": "The Killers",
+  "title": "Mr. Brightside",
+  "dzArtist": "The Killers",
+  "dzTitle": "Mr. Brightside",
+  "album": "Nu Rock",
+  "vol": {
+   "first1s": -11.1,
+   "first3s": -10.9
+  }
+ },
+ "Wu-Tang Clan - C.R.E.A.M.": {
+  "id": 541322,
+  "artist": "Wu-Tang Clan",
+  "title": "C.R.E.A.M.",
+  "dzArtist": "Wu-Tang Clan",
+  "dzTitle": "C.R.E.A.M. (Cash Rules Everything Around Me)",
+  "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
+  "vol": {
+   "first1s": -20.4,
+   "first3s": -16.5
+  }
+ },
+ "Shaggy - It Wasn't Me": {
+  "id": 2122532,
+  "artist": "Shaggy",
+  "title": "It Wasn't Me",
+  "dzArtist": "Shaggy",
+  "dzTitle": "It Wasn't Me",
+  "album": "The Boombastic Collection - Best Of Shaggy (International Version)",
+  "vol": {
+   "first1s": -12.3,
+   "first3s": -12.6
+  }
+ },
+ "My Chemical Romance - Helena": {
+  "id": 785938,
+  "artist": "My Chemical Romance",
+  "title": "Helena",
+  "dzArtist": "My Chemical Romance",
+  "dzTitle": "Helena",
+  "album": "Three Cheers for Sweet Revenge",
+  "vol": {
+   "first1s": -9.6,
+   "first3s": -9
+  }
+ }
+}

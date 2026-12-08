@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "title": "Example Quiz",
+  "clips": [
+    3,
+    7,
+    15,
+    25
+  ],
+  "songsPerSlide": 5,
+  "songs": [
+    {
+      "id": 4091937401,
+      "title": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "album": "A Night At The Opera",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 884025,
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "album": "ABBA Gold",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 576431,
+      "title": "Eye of the Tiger",
+      "artist": "Survivor",
+      "album": "Rocky IV",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/e66b5d3a40f69690c1633afb73cc590c/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 664107,
+      "title": "Take on Me",
+      "artist": "a-ha",
+      "album": "Hunting High and Low",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 1079668,
+      "title": "Africa",
+      "artist": "Toto",
+      "album": "Toto IV",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/153332e88a14255a8c3d5959a5a21882/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 75981528,
+      "title": "I Wanna Dance with Somebody (Who Loves Me)",
+      "artist": "Whitney Houston",
+      "album": "Whitney",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/3142ddb39a5d0585b62268a3c56a72dc/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 67238735,
+      "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
+      "artist": "Daft Punk",
+      "album": "Random Access Memories",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 13791930,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "album": "Nevermind (Remastered)",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 1124841682,
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "album": "Future Nostalgia",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
+    },
+    {
+      "id": 953097,
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "album": "Nu Rock",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/ecff532dd84c6538099b58baefccb8fb/250x250-000000-80-0-0.jpg"
+    }
+  ]
+}

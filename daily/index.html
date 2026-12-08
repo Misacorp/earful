@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Earful: a daily song guess</title>
+  <meta name="description" content="One song a day. Hear one second, then a little more. How fast can you name it?">
+  <meta property="og:title" content="Earful: a daily song guess">
+  <meta property="og:description" content="One song a day. Hear one second, then a little more. How fast can you name it?">
+  <meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <button class="icon-btn" id="btn-help" type="button" aria-label="How to play">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.3-2.7 4"/><circle cx="12" cy="17.4" r=".6" class="fill"/></svg>
+      </button>
+      <h1 class="logo"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Earful</h1>
+      <button class="icon-btn" id="btn-stats" type="button" aria-label="Statistics">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>
+      </button>
+    </header>
+
+    <p class="day-label" id="day-label"></p>
+
+    <ol class="attempts" id="attempts" aria-label="Your guesses"></ol>
+
+    <section class="player" aria-label="Player">
+      <div class="track" id="track" aria-hidden="true">
+        <div class="unlocked" id="unlocked"></div>
+        <div class="playhead" id="playhead"></div>
+      </div>
+      <div class="track-labels" aria-hidden="true"><span>0 s</span><span id="time-now"></span><span>30 s</span></div>
+      <button class="play" id="btn-play" type="button" disabled>
+        <svg viewBox="0 0 24 24" class="i-play" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg viewBox="0 0 24 24" class="i-stop" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/></svg>
+      </button>
+      <p class="play-label" id="play-label">Loading today's song…</p>
+    </section>
+
+    <section class="guess" id="guess-area">
+      <div class="combo">
+        <input id="guess-input" type="text" autocomplete="off" spellcheck="false" placeholder="Search for an artist or song…"
+          role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list" disabled>
+        <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
+      </div>
+      <div class="guess-actions">
+        <button id="btn-skip" class="btn ghost" type="button" disabled>Skip</button>
+        <button id="btn-submit" class="btn primary" type="button" disabled>Submit</button>
+      </div>
+    </section>
+
+    <section class="result" id="result" hidden aria-live="polite"></section>
+
+    <footer class="foot">
+      Song previews from <a href="https://www.deezer.com" target="_blank" rel="noopener">Deezer</a>. A new song every day at midnight.
+    </footer>
+  </div>
+
+  <dialog id="dlg-help" class="dlg">
+    <form method="dialog">
+      <h2>How to play</h2>
+      <ol class="rules">
+        <li>There's one new song every day, the same for everyone.</li>
+        <li>Press play to hear the first second. Search for the song and submit your guess.</li>
+        <li>A wrong guess or a skip unlocks more of the song: <b>1 → 3 → 7 → 15 → 30</b> seconds.</li>
+        <li>You get five tries. Share your result when you're done.</li>
+      </ol>
+      <p class="legend"><span>🟩 right</span><span>🟨 right artist</span><span>🟥 wrong</span><span>⬛ skipped</span></p>
+      <button class="btn primary wide" value="ok">Let's listen</button>
+    </form>
+  </dialog>
+
+  <dialog id="dlg-stats" class="dlg">
+    <form method="dialog">
+      <h2>Statistics</h2>
+      <div class="stat-grid" id="stat-grid"></div>
+      <h3>Guess distribution</h3>
+      <div class="dist" id="dist"></div>
+      <div class="stats-foot" id="stats-foot"></div>
+      <button class="btn ghost wide" value="close">Close</button>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="deezer.js"></script>
+  <script src="songs.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

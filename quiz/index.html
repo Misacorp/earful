@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Name That Clip</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true">♪</span><span id="brand-title">Name That Clip</span></div>
+    <nav class="tabs">
+      <a href="#setup" data-view="setup">Setup</a>
+      <a href="#play" data-view="play">Quiz</a>
+    </nav>
+    <div id="load-status" class="load-status" hidden></div>
+  </header>
+
+  <main>
+    <!-- SETUP -->
+    <section id="view-setup" class="view" hidden>
+      <div class="setup-grid">
+        <div class="card">
+          <h2>Quiz</h2>
+          <label>Title <input id="f-title" autocomplete="off"></label>
+          <label>Clip lengths, in seconds
+            <input id="f-clips" placeholder="3, 7, 15, 25" autocomplete="off">
+          </label>
+          <p class="hint" id="clips-hint"></p>
+          <label>Songs per slide <input id="f-per-slide" type="number" min="1" max="10"></label>
+          <div class="row">
+            <button id="btn-import" class="ghost" type="button">Import quiz…</button>
+            <button id="btn-export" class="ghost" type="button">Export quiz</button>
+            <input type="file" id="file-import" accept=".json,application/json" hidden>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Songs <span class="count" id="song-count"></span></h2>
+          <label><span>Add songs, one per line: <em>Artist - Title</em>, or a Deezer track link</span>
+            <textarea id="f-songs" rows="5" placeholder="Queen - Bohemian Rhapsody&#10;ABBA - Dancing Queen&#10;https://www.deezer.com/track/3135556"></textarea>
+          </label>
+          <div class="row">
+            <button id="btn-find" class="primary" type="button">Find songs</button>
+            <span id="find-status" class="hint" role="status"></span>
+            <span class="spacer"></span>
+            <button id="btn-shuffle" class="ghost" type="button">Shuffle</button>
+            <button id="btn-clear" class="ghost danger" type="button">Remove all</button>
+          </div>
+          <p class="hint">Check each match with ▶ — it plays the longest clip. Use the dropdown when Deezer picked a cover or live version.</p>
+          <ol id="song-list" class="song-list"></ol>
+        </div>
+      </div>
+      <div class="setup-footer">
+        <button id="btn-start" class="primary big" type="button">Start quiz →</button>
+      </div>
+    </section>
+
+    <!-- DECK -->
+    <section id="view-play" class="view" hidden>
+      <div class="deck-bar">
+        <button id="btn-prev" class="ghost" type="button" aria-label="Previous slide">←</button>
+        <div id="slide-label" class="slide-label"></div>
+        <button id="btn-next" class="ghost" type="button" aria-label="Next slide">→</button>
+        <span class="spacer"></span>
+        <span class="keys hint">← → slides · Esc stops audio</span>
+      </div>
+      <div id="slide" class="slide"></div>
+    </section>
+  </main>
+
+  <script src="deezer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
