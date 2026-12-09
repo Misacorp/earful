@@ -16,6 +16,8 @@ python3 -m http.server 8765
 
 Then open http://localhost:8765/quiz/ or http://localhost:8765/daily/.
 
+Live: Earful is at https://earful.misacorp.dev/ and the quiz deck at https://earful.misacorp.dev/custom-quiz/ (not linked from Earful).
+
 ## Earful (daily game)
 
 - Every day at local midnight there's a new song. Puzzle #1 is 8 December 2026 (`LAUNCH` in `daily/game.js`).
@@ -42,12 +44,12 @@ Then open http://localhost:8765/quiz/ or http://localhost:8765/daily/.
 
   This looks up each new line on Deezer and skips karaoke, tribute and live versions. With `--check-audio` (needs ffmpeg) it also flags songs that start too quietly for a 1-second clip. It reports anything that wasn't found or looks mismatched. Results are cached in `tools/daily-songs.cache.json`, so later runs only look up new lines.
 - `daily/songs.js` contains the list base64-encoded and reversed, so a casual look at the page source doesn't show any answers. Anyone determined can decode it, and the comment above it says so.
-- The deployed site contains only `daily/`, but if the repository is public, `tools/daily-songs.txt` shows the full list in plain text on GitHub. Keep the repository private, or leave that file uncommitted, if that bothers you.
+- The deployed site doesn't include `tools/`, but if the repository is public, `tools/daily-songs.txt` shows the full list in plain text on GitHub. Keep the repository private, or leave that file uncommitted, if that bothers you.
 
 ### Hosting on GitHub Pages
 
 1. Push this project to a GitHub repository. Free accounts need the repository to be public for Pages; paid plans can use a private one.
-2. In **Settings → Pages**, set **Source** to **GitHub Actions**. The workflow in `.github/workflows/pages.yml` publishes `daily/` on every push to `main` that changes it.
+2. In **Settings → Pages**, set **Source** to **GitHub Actions**. The workflow in `.github/workflows/pages.yml` publishes on every push to `main` that changes `daily/` or `quiz/`: Earful at the site root and the quiz at `/custom-quiz/`.
 3. In **Settings → Pages → Custom domain**, enter your subdomain (for example `earful.misacorp.dev`) and tick **Enforce HTTPS** once the certificate is ready.
 4. At your DNS provider, add a `CNAME` record from that subdomain to `<your-github-username>.github.io`. If DNS is on Cloudflare, set the record to **DNS only** (grey cloud) so GitHub can issue the certificate.
 

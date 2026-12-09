@@ -1,11 +1,13 @@
-# Publishes the daily game (the daily/ folder) to GitHub Pages on every push to main.
+# Publishes the site to GitHub Pages on every push to main:
+#   /             -> daily/  (Earful, the daily game)
+#   /custom-quiz/ -> quiz/   (Name That Clip, the live quiz deck; not linked from Earful)
 # One-time setup: repo Settings → Pages → Source: "GitHub Actions", then set the custom domain there.
-name: Deploy daily game
+name: Deploy site
 
 on:
   push:
     branches: [main]
-    paths: ['daily/**', '.github/workflows/pages.yml']
+    paths: ['daily/**', 'quiz/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -26,8 +28,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Assemble site
+        run: |
+          mkdir -p _site/custom-quiz
+          cp -R daily/. _site/
+          cp quiz/index.html quiz/app.js quiz/app.css quiz/deezer.js _site/custom-quiz/
+          cp -R quiz/quizzes _site/custom-quiz/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: daily
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
