@@ -42,6 +42,22 @@
         <svg viewBox="0 0 24 24" class="i-stop" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/></svg>
       </button>
       <p class="play-label" id="play-label">Loading today's song…</p>
+      <div class="volume" id="volume">
+        <button class="vol-btn" id="btn-mute" type="button" aria-label="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="spk" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/>
+            <path class="w1" d="M15.5 9.2a4 4 0 0 1 0 5.6"/>
+            <path class="w2" d="M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/>
+            <path class="x" d="M16 9.5l5 5M21 9.5l-5 5"/>
+          </svg>
+        </button>
+        <input type="range" id="volume-slider" min="0" max="100" step="1" aria-label="Volume">
+        <span class="vol-val" id="volume-val" aria-hidden="true"></span>
+        <button class="sand-btn" id="btn-sand" type="button" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 9h13l-1.6 11a1.5 1.5 0 0 1-1.5 1.3H8.6A1.5 1.5 0 0 1 7.1 20z"/><path d="M6.5 9a5.5 5.5 0 0 1 11 0"/></svg>
+          <span>Volume <b id="sand-val"></b></span>
+        </button>
+      </div>
     </section>
 
     <section class="guess" id="guess-area">

@@ -49,6 +49,8 @@
     try { const v = JSON.parse(localStorage.getItem(STORE)); if (v && v.days) return v; } catch { /* ignore */ }
     return { v: 1, days: {}, seenHelp: false };
   }
+  let hadSavedData = false;
+  try { hadSavedData = localStorage.getItem(STORE) !== null; } catch { /* storage blocked */ }
   const data = load();
   const save = () => { try { localStorage.setItem(STORE, JSON.stringify(data)); } catch { /* private mode */ } };
 
@@ -62,15 +64,28 @@
   const unlocked = () => (done() ? 30 : CLIPS[clamp(day.guesses.length, 0, TRIES - 1)]);
 
   /* ---------- audio ---------- */
+  // Volume 0–100, persisted. Squared so the slider feels even to the ear (50% ≈ -12 dB).
+  if (typeof data.volume !== 'number') data.volume = 50;
+  // Remember, once, whether this player was here before the volume control shipped.
+  // Returning players get the easter-egg volume control by default; new players get the plain slider.
+  if (!data.volumeUi) { data.volumeUi = hadSavedData ? 'fancy' : 'classic'; save(); }
+  const gainFor = (v) => (clamp(v, 0, 100) / 100) ** 2;
+
   const audio = {
-    ctx: null, buffer: null, cur: null, raf: 0,
+    ctx: null, master: null, buffer: null, cur: null, raf: 0,
     context() {
       if (!this.ctx) {
         // iOS mutes Web Audio when the ring/silent switch is off unless the session is "playback".
         try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { /* unsupported */ }
         this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+        this.master = this.ctx.createGain();
+        this.master.gain.value = gainFor(data.volume);
+        this.master.connect(this.ctx.destination);
       }
       return this.ctx;
+    },
+    setVolume(v) {
+      if (this.master) this.master.gain.setTargetAtTime(gainFor(v), this.ctx.currentTime, 0.02);
     },
     async play(seconds) {
       this.stop();
@@ -80,7 +95,7 @@
       const src = ctx.createBufferSource();
       const gain = ctx.createGain();
       src.buffer = this.buffer;
-      src.connect(gain).connect(ctx.destination);
+      src.connect(gain).connect(this.master);
       const t0 = ctx.currentTime + 0.03;
       const fade = Math.min(0.05, dur / 4); // tiny fade so the cut doesn't click; ends exactly at the mark
       gain.gain.setValueAtTime(1, t0);
@@ -342,6 +357,95 @@
     addGuess({ kind: judge(selected), text: `${selected.artist} — ${selected.title}`, key });
   }
 
+  /* ---------- volume ---------- */
+  let volumeSaveTimer;
+  function setVolume(v, { persist = true } = {}) {
+    data.volume = Math.round(clamp(v, 0, 100));
+    if (data.volume > 0) data.lastVolume = data.volume;
+    audio.setVolume(data.volume);
+    renderVolume();
+    if (persist) { clearTimeout(volumeSaveTimer); volumeSaveTimer = setTimeout(save, 150); }
+  }
+  function renderVolume() {
+    const v = data.volume;
+    const slider = $('#volume-slider');
+    if (Number(slider.value) !== v) slider.value = String(v);
+    slider.style.setProperty('--fill', `${v}%`);
+    slider.setAttribute('aria-valuetext', `${v}%`);
+    $('#volume-val').textContent = `${v}%`;
+    const vol = $('#volume');
+    vol.classList.toggle('muted', v === 0);
+    vol.classList.toggle('low', v > 0 && v < 50);
+    $('#btn-mute').setAttribute('aria-label', v === 0 ? 'Unmute' : 'Mute');
+    $('#sand-val').textContent = `${v}%`;
+    $('#btn-sand').setAttribute('aria-label', `Volume ${v}%. Open the sand bucket`);
+  }
+
+  /* ---------- volume easter egg: the sand bucket ---------- */
+  let sand = null;
+  let sandLoading = null;
+  function loadSand() {
+    if (window.EarfulSand) return Promise.resolve();
+    return sandLoading || (sandLoading = new Promise((resolve, reject) => {
+      const s = h('script', { src: 'sand-volume.js' });
+      s.onload = resolve;
+      s.onerror = () => { sandLoading = null; reject(new Error("Couldn't load the sand bucket")); };
+      document.head.append(s);
+    }));
+  }
+
+  async function applyVolumeUi() {
+    const fancy = data.volumeUi === 'fancy';
+    for (const el of [$('#btn-mute'), $('#volume-slider'), $('#volume-val')]) el.hidden = fancy;
+    $('#btn-sand').hidden = !fancy;
+    if (fancy && !sand) {
+      try { await loadSand(); } catch (err) { toast(err.message); return; }
+      if (data.volumeUi !== 'fancy' || sand) return;
+      sand = window.EarfulSand.mount({ volume: data.volume, onChange: (v) => setVolume(v) });
+      attachToggleGestures(sand.el, sand.panel);
+    } else if (!fancy && sand) {
+      sand.destroy();
+      sand = null;
+    }
+  }
+
+  function toggleVolumeUi() {
+    data.volumeUi = data.volumeUi === 'fancy' ? 'classic' : 'fancy';
+    save();
+    applyVolumeUi();
+    toast(data.volumeUi === 'fancy' ? '🪣 Sand mode' : 'Back to the boring slider');
+  }
+
+  // Secret switch: five right-clicks in quick succession, or a 10-second press on touch screens.
+  function attachToggleGestures(el, feedbackEl = el) {
+    let clicks = [];
+    el.addEventListener('contextmenu', (e) => {
+      e.preventDefault();
+      const now = performance.now();
+      clicks = clicks.filter((t) => now - t < 2500);
+      clicks.push(now);
+      if (clicks.length >= 5) { clicks = []; toggleVolumeUi(); }
+    });
+    let hold = null;
+    const cancel = () => {
+      if (!hold) return;
+      clearTimeout(hold.timer);
+      feedbackEl.classList.remove('holding');
+      hold = null;
+    };
+    el.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse') return;
+      cancel();
+      hold = { x: e.clientX, y: e.clientY, timer: setTimeout(() => { cancel(); toggleVolumeUi(); }, 10000) };
+      feedbackEl.classList.add('holding');
+    }, true);
+    el.addEventListener('pointermove', (e) => {
+      if (hold && Math.hypot(e.clientX - hold.x, e.clientY - hold.y) > 14) cancel();
+    }, true);
+    el.addEventListener('pointerup', cancel, true);
+    el.addEventListener('pointercancel', cancel, true);
+  }
+
   /* ---------- misc ---------- */
   let toastTimer;
   function toast(msg) {
@@ -358,6 +462,10 @@
     $('#btn-submit').addEventListener('click', submit);
     $('#btn-help').addEventListener('click', () => $('#dlg-help').showModal());
     $('#btn-stats').addEventListener('click', openStats);
+    $('#volume-slider').addEventListener('input', (e) => setVolume(Number(e.target.value)));
+    $('#btn-mute').addEventListener('click', () => setVolume(data.volume > 0 ? 0 : (data.lastVolume || 50)));
+    $('#btn-sand').addEventListener('click', () => { if (sand) sand.open(); });
+    attachToggleGestures($('#volume'));
 
     const input = $('#guess-input');
     input.addEventListener('input', () => {
@@ -389,6 +497,8 @@
   }
 
   bind();
+  renderVolume();
+  applyVolumeUi();
   render();
   if (!data.seenHelp) { data.seenHelp = true; save(); $('#dlg-help').showModal(); }
 
